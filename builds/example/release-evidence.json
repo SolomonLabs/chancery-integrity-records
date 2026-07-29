@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "hash_algorithm": "sha256",
+    "generated_at": "YYYY-MM-DDTHH:MM:SSZ",
+    "source_revision": "FULL_GIT_COMMIT_SHA",
+    "source_release": "RELEASE_TAG_OR_BUILD_ID",
+    "release_control_sha256": "SHA256_OF_RELEASE_CONTROL",
+    "program_identity": "mainnet",
+    "sbf_target_cluster": "mainnet-beta",
+    "production_release": true,
+    "artifact": {
+        "elf_path": "target/deploy/chancery.so",
+        "elf_sha256": "SHA256_OF_DEPLOYED_ELF",
+        "manifest_path": "artifacts/sbf-artifact.json",
+        "manifest_sha256": "SHA256_OF_SBF_ARTIFACT_MANIFEST",
+        "source_hash": "SHA256_OF_SOURCE_TREE"
+    },
+    "formal_verification": {
+        "path": "artifacts/formal-verification-evidence.json",
+        "sha256": "SHA256_OF_FORMAL_VERIFICATION_EVIDENCE",
+        "qed_readiness_sha256": "SHA256_OF_QED_READINESS",
+        "qedspec_sha256": "SHA256_OF_QEDSPEC",
+        "proofs_sha256": "SHA256_OF_PROOFS"
+    },
+    "test_receipt": {
+        "path": "artifacts/release-test-receipt.json",
+        "sha256": "SHA256_OF_RELEASE_TEST_RECEIPT",
+        "generated_at": "YYYY-MM-DDTHH:MM:SSZ",
+        "command": "yarn release:local:mainnet"
+    },
+    "inputs": {
+        "releaseAttestationPolicy": "SHA256_OF_CONFIG_RELEASE_ARTIFACT_ATTESTATION_POLICY",
+        "audit": "SHA256_OF_DOCS_AUDIT",
+        "auditManifest": "SHA256_OF_AUDITS_MANIFEST",
+        "auditProvenance": "SHA256_OF_AUDITS_PROVENANCE",
+        "auditRemediationLedger": "SHA256_OF_AUDITS_REMEDIATION_LEDGER",
+        "generatedArtifacts": "SHA256_OF_GENERATED_ARTIFACTS_INVENTORY",
+        "issuedTokenLaunch": "SHA256_OF_ISSUED_TOKEN_LAUNCH",
+        "license": "SHA256_OF_LICENSE",
+        "selectedBuildProfile": "SHA256_OF_CONFIG_BUILDS_MAINNET",
+        "selectedNetworkIdentity": "SHA256_OF_CONFIG_NETWORKS_MAINNET",
+        "selectedRuntimeTemplate": "SHA256_OF_CONFIG_RUNTIME_MAINNET_EXAMPLE",
+        "ceremonyPlanTemplate": "SHA256_OF_CONFIG_MAINNET_PLAN_EXAMPLE",
+        "ceremonyActivationPlanTemplate": "SHA256_OF_CONFIG_MAINNET_ACTIVATION_PLAN_EXAMPLE",
+        "releaseReadiness": "SHA256_OF_RELEASE_READINESS",
+        "securityMetadata": "SHA256_OF_SECURITY_METADATA",
+        "canonicalIdl": "SHA256_OF_CANONICAL_IDL",
+        "formalVerificationResults": "SHA256_OF_FORMAL_VERIFICATION_RESULTS",
+        "formalVerificationReadme": "SHA256_OF_FORMAL_VERIFICATION_README"
+    },
+    "test_suites": {
+        "rust_workspace": true,
+        "typescript_unit": true,
+        "litesvm_e2e": true,
+        "cross_chain_local": true,
+        "generated_client": true,
+        "alignment": true,
+        "state_safety": true,
+        "fv_validity": true,
+        "fv_model_parity": true,
+        "fv_remediation_parity": true,
+        "fv_regeneration": true,
+        "fv_readiness": true
+    },
+    "ci": {
+        "provider": "local",
+        "run_id": "RELEASE_RUN_ID",
+        "run_attempt": "RUN_ATTEMPT",
+        "workflow_ref": "local-release/mainnet"
+    }
+}

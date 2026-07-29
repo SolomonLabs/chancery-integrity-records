@@ -1,0 +1,15 @@
+{
+    "schema_version": 1,
+    "hash_algorithm": "sha256",
+    "program_identity": "mainnet",
+    "sbf_target_cluster": "mainnet-beta",
+    "production_release": true,
+    "embed_metadata": true,
+    "source_hash": "SHA256_OF_SOURCE_TREE",
+    "build_profile_path": "config/builds/mainnet.json",
+    "build_profile_sha256": "SHA256_OF_BUILD_PROFILE",
+    "source_provenance_path": ".release/source-provenance.json",
+    "source_provenance_sha256": "SHA256_OF_SOURCE_PROVENANCE",
+    "artifact_path": "target/deploy/chancery.so",
+    "artifact_sha256": "SHA256_OF_DEPLOYED_ELF"
+}

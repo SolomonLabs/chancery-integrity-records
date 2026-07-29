@@ -1,0 +1,8 @@
+target/
+node_modules
+.yarn
+*.tsbuildinfo
+*.log
+.DS_Store
+.env
+.env.*

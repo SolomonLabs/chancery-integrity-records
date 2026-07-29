@@ -1,0 +1,17 @@
+{
+    "schema_version": 1,
+    "source_revision": "FULL_GIT_COMMIT_SHA",
+    "source_release": "RELEASE_TAG_OR_BUILD_ID",
+    "ci": {
+        "provider": "local",
+        "run_id": "RELEASE_RUN_ID",
+        "run_attempt": "RUN_ATTEMPT",
+        "workflow_ref": "local-release/mainnet"
+    },
+    "build": {
+        "tool": "solana-verify",
+        "base_image": "solanafoundation/solana-verifiable-build@sha256:BASE_IMAGE_DIGEST",
+        "library_name": "chancery",
+        "cargo_features": ["embed-metadata"]
+    }
+}

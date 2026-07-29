@@ -1,0 +1,11 @@
+{
+    "schema_version": 1,
+    "tool": "solana-verify",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "source_revision": "FULL_GIT_COMMIT_SHA",
+    "source_release": "RELEASE_TAG_OR_BUILD_ID",
+    "executable_hash": "SOLANA_VERIFY_PROGRAM_HASH",
+    "on_chain_program_hash": "SOLANA_VERIFY_PROGRAM_HASH",
+    "hashes_match": true,
+    "verified_at_utc": "YYYY-MM-DDTHH:MM:SSZ"
+}

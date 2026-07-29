@@ -1,0 +1,33 @@
+{
+    "schema_version": 1,
+    "network": "mainnet",
+    "cluster": "mainnet-beta",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "programdata_address": "BWgWFgZxxF2ndC9PgKS5Fa8c2Nv3PUS34mGbvuBw95Ln",
+    "issued_token_mint": "USDvUSpnhCr9yBgj3UyVrD239HRUv4RsHwH2FxsWuMk",
+    "ceremony_lookup_table": "5axj81KGJp18dsEq4kH22B7MvkossN8GfHXUVKaeSFUq",
+    "deployer": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+    "ceremony_approver": "Auth1vhLrYyx3wELRP21HJMdER9AEZQvm7enNKRnTpq8",
+    "roles": {
+        "program_upgrade_authority": {
+            "multisig_address": "4hFbN3HSmz4vBVNsv3MP8DfaKJKjAunrfzaXmQ4x1pQP",
+            "vault_address": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L"
+        },
+        "governance": {
+            "multisig_address": "69EGL7EnwL5gGCGsf1m4Rp5tzi6dm5TmfCL32WgjRWzD",
+            "vault_address": "5XW6L6Qde5ppeB82rZ9aUW1DqyXh3bknmz5WEc15jWq9"
+        },
+        "operations": {
+            "multisig_address": "5xhpNfxUtFYDn4A4d1FhcCWP8E52JQJf9iwCmip78axG",
+            "vault_address": "AyAL6ujt1v2mJSQuUptvTDC3UySecqBMoY7Z1D1bXZhV"
+        },
+        "emergency": {
+            "multisig_address": "uRd4UGLznc2YW2N6bVvVxwaRCCKwEfuG2VuokRfajNQ",
+            "vault_address": "32W3GbcTPb8J1mhrqrZrUETQkKv5FeigZpAmcoitNxkk"
+        },
+        "treasury": {
+            "multisig_address": "AqSWejgnsyE7N32TKiaVgtqiBMxRQP5vm5bCDkejaePQ",
+            "vault_address": "9TY8Wy4SMfrisMUfPK27sA4JysCdAYuNb7KAT45dCvMv"
+        }
+    }
+}
