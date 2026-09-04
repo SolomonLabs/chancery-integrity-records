@@ -1,0 +1,145 @@
+{
+    "schema": "chancery-program-upgrade-plan/v1",
+    "programAddress": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "release": {
+        "current": {
+            "version": "1.0.0",
+            "idl": {
+                "path": "deployment-batches/DEP-00001-chancery-mainnet-initial-deployment/records/DEP-00001-chancery-mainnet-initial-deployment/payload/interface/idl.json",
+                "programAddressJsonPointer": "/address",
+                "versionJsonPointer": "/metadata/version"
+            },
+            "securityEvidence": [
+                {
+                    "label": "current-program-metadata-evidence",
+                    "path": "deployment-batches/DEP-00001-chancery-mainnet-initial-deployment/records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/pmp-final-evidence.json"
+                }
+            ]
+        },
+        "candidate": {
+            "version": "1.0.1",
+            "programBinary": {
+                "path": "../target/deploy/chancery.so"
+            },
+            "idl": {
+                "path": "../programs/chancery/idl/idl.json",
+                "programAddressJsonPointer": "/address",
+                "versionJsonPointer": "/metadata/version"
+            },
+            "securityEvidence": [
+                {
+                    "label": "upgrade-compatibility",
+                    "path": "../config/upgrade-compatibility.json"
+                },
+                {
+                    "label": "audit-provenance",
+                    "path": "../audits/PROVENANCE.json"
+                },
+                {
+                    "label": "audit-manifest",
+                    "path": "../audits/MANIFEST.sha256"
+                },
+                {
+                    "label": "a26sol1-remediation",
+                    "path": "../audits/accretion/a26sol1/REMEDIATION_LEDGER.json"
+                },
+                {
+                    "label": "a26sol2-remediation",
+                    "path": "../audits/accretion/a26sol2/REMEDIATION_LEDGER.json"
+                },
+                {
+                    "label": "post-audit-findings",
+                    "path": "../audits/POST_AUDIT_FINDINGS.json"
+                },
+                {
+                    "label": "post-audit-remediation-provenance",
+                    "path": "../audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md"
+                },
+                {
+                    "label": "security-metadata",
+                    "path": "../artifacts/security.json"
+                },
+                {
+                    "label": "release-readiness",
+                    "path": "../artifacts/release-readiness.json"
+                },
+                {
+                    "label": "mainnet-build-profile",
+                    "path": "../config/builds/mainnet.json"
+                },
+                {
+                    "label": "source-provenance",
+                    "path": "../.release/source-provenance.json"
+                },
+                {
+                    "label": "release-evidence",
+                    "path": "../artifacts/release-evidence.json"
+                },
+                {
+                    "label": "release-evidence-digest",
+                    "path": "../artifacts/release-evidence.sha256"
+                },
+                {
+                    "label": "release-artifact-attestation",
+                    "path": "../artifacts/release-artifact-attestation.json"
+                },
+                {
+                    "label": "release-artifact-attestation-digest",
+                    "path": "../artifacts/release-artifact-attestation.sha256"
+                },
+                {
+                    "label": "agave-version",
+                    "path": "../.agave-version"
+                },
+                {
+                    "label": "agave-release-digest",
+                    "path": "../.agave-release.sha256"
+                },
+                {
+                    "label": "generated-artifact-manifest",
+                    "path": "../artifacts/generated-artifacts.sha256.json"
+                },
+                {
+                    "label": "formal-verification-evidence",
+                    "path": "../formal_verification/archive/pass8/formal-verification-evidence.json"
+                },
+                {
+                    "label": "formal-verification-evidence-digest",
+                    "path": "../formal_verification/archive/pass8/formal-verification-evidence.sha256"
+                }
+            ],
+            "verifiedBuildEvidence": [
+                {
+                    "label": "mainnet-verifiable-build",
+                    "path": "../artifacts/sbf-artifact.json",
+                    "format": "chancery-sbf-artifact-manifest/v1",
+                    "programSha256JsonPointer": "/artifact_sha256"
+                }
+            ],
+            "releaseGateEvidence": [
+                {
+                    "label": "mainnet-release-test-receipt",
+                    "path": "../artifacts/release-test-receipt.json",
+                    "format": "chancery-release-test-receipt/v1",
+                    "programSha256JsonPointer": "/artifact/elf_sha256"
+                }
+            ]
+        }
+    },
+    "upgradeAuthority": {
+        "kind": "squads-v4-vault",
+        "vaultAddress": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L",
+        "squadsProgramAddress": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf"
+    },
+    "rpcObservations": [
+        {
+            "name": "primary",
+            "endpointEnvironmentVariable": "CHANCERY_UPGRADE_RPC_PRIMARY"
+        },
+        {
+            "name": "secondary",
+            "endpointEnvironmentVariable": "CHANCERY_UPGRADE_RPC_SECONDARY"
+        }
+    ],
+    "workspace": "upgrade-v1.0.1"
+}

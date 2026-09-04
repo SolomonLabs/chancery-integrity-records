@@ -1,0 +1,11 @@
+{
+    "schema_version": 1,
+    "source_revision": "84a4669bca5e0071bab61e7fb3c7a3d8f84c2625",
+    "source_release": "v1.0.0",
+    "ci": {
+        "provider": "local",
+        "run_id": "v1.0.0",
+        "run_attempt": "1",
+        "workflow_ref": "local-release/mainnet"
+    }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "network": "mainnet",
+  "cluster": "mainnet-beta",
+  "programId": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+  "rpcEndpoint": "https://mainnet.helius-rpc.com/<redacted>",
+  "phase": "deployed",
+  "initialized": false,
+  "initializedAt": "2026-07-28T02:22:48.279Z",
+  "initializedAtSlot": "435656818",
+  "addresses": {
+    "program": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "programdata": "BWgWFgZxxF2ndC9PgKS5Fa8c2Nv3PUS34mGbvuBw95Ln",
+    "issuedTokenMint": "USDvUSpnhCr9yBgj3UyVrD239HRUv4RsHwH2FxsWuMk"
+  },
+  "authorities": {
+    "upgrade": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+    "feePayer": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+    "setup": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d"
+  },
+  "chanceryConfig": {
+    "version": 1,
+    "statusFlags": "1",
+    "eventSequenceNonce": "1",
+    "eventAuthorityBump": 253
+  },
+  "updatedAt": "2026-07-30T17:23:24.303Z",
+  "deployedAt": "2026-07-30T17:23:24.289Z",
+  "loader": "bpf-loader-upgradeable-v3",
+  "artifact": {
+    "path": "/mnt/f/solomon-labs/labs-code/chancery/target/deploy/chancery.so",
+    "sha256": "74ab2723e0f02c5e23fa9a4f201f5f3e6db53874392a1212d7449c332193191f",
+    "releaseEvidencePath": "/mnt/f/solomon-labs/labs-code/chancery/artifacts/release-evidence.json",
+    "releaseEvidenceSha256": "766e5d37025fa40b15869773e7716a90223b00b3732ca758827bb25a70ebb199"
+  },
+  "program": {
+    "programId": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+    "programdataAddress": "BWgWFgZxxF2ndC9PgKS5Fa8c2Nv3PUS34mGbvuBw95Ln",
+    "authority": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+    "lastDeploySlot": 436193686,
+    "dataLen": 1029072,
+    "lamports": 7163545200
+  },
+  "programMetadata": {
+    "evidencePath": "/mnt/f/solomon-labs/labs-code/chancery/.mainnet/pmp-redeploy-evidence.json",
+    "evidenceSha256": "d047a4a5859225124e21fd95be83a492a638914ac4ebca3fde93dc02b6cd074c",
+    "records": [
+      {
+        "seed": "idl",
+        "sourcePath": "/mnt/f/solomon-labs/labs-code/chancery/programs/chancery/idl/idl.json",
+        "sourceSha256": "7ac84ca1ef41d68d3b8b947c428cf3f0f0b4db89dad1023411fc71d06054daa0",
+        "fetchedPath": "/mnt/f/solomon-labs/labs-code/chancery/.mainnet/pmp-idl-readback-idl.json",
+        "fetchedSha256": "7ac84ca1ef41d68d3b8b947c428cf3f0f0b4db89dad1023411fc71d06054daa0",
+        "canonicalContentSha256": "c51e52dabca154e531e2cb228bacecefe71ac59bba51053d31f50d533f94ca9a"
+      },
+      {
+        "seed": "security",
+        "sourcePath": "/mnt/f/solomon-labs/labs-code/chancery/artifacts/security.json",
+        "sourceSha256": "f62e6b1c1c833ff501653cfacf440bddbe05baaeafcdc623252bd7b3f8a5d457",
+        "fetchedPath": "/mnt/f/solomon-labs/labs-code/chancery/.mainnet/pmp-security-readback-security.json",
+        "fetchedSha256": "f62e6b1c1c833ff501653cfacf440bddbe05baaeafcdc623252bd7b3f8a5d457",
+        "canonicalContentSha256": "f85f1a4413e9312dabef92875d80f0c2a35dbb4e0fc05dd7bcf3ec3b51897cc6"
+      }
+    ],
+    "writtenAndReadBackAt": "2026-07-30T17:23:24.301Z"
+  },
+  "operationalStatus": "deployed; settlement not activated"
+}

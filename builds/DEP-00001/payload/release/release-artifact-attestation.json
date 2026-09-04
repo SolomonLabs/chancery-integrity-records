@@ -1,0 +1,127 @@
+{
+    "schema": "chancery-release-artifact-attestation",
+    "schema_version": 1,
+    "hash_algorithm": "sha256",
+    "signature_scheme": "ed25519",
+    "digest_domain": "chancery:release-artifact-attestation:v1",
+    "generated_at": "2026-07-30T17:12:24.986Z",
+    "source_revision": "84a4669bca5e0071bab61e7fb3c7a3d8f84c2625",
+    "source_release": "v1.0.0",
+    "release_control_sha256": "9aba5c247d617341aed0fbeaf4fef1fc98237805104380ca33e7a4bdf0f1ff1c",
+    "program_identity": "mainnet",
+    "sbf_target_cluster": "mainnet-beta",
+    "production_release": true,
+    "runner": {
+        "provider": "local",
+        "run_id": "v1.0.0",
+        "run_attempt": "1",
+        "workflow_ref": "local-release/mainnet"
+    },
+    "subjects": [
+        {
+            "path": ".release/source-provenance.json",
+            "sha256": "ec54c70bc0ebf2dc663111552d8f32684b9d1932a1b75aa10c7f4471cba07f24",
+            "size_bytes": 279
+        },
+        {
+            "path": "target/deploy/chancery.so",
+            "sha256": "74ab2723e0f02c5e23fa9a4f201f5f3e6db53874392a1212d7449c332193191f",
+            "size_bytes": 1029064
+        },
+        {
+            "path": "artifacts/sbf-artifact.json",
+            "sha256": "2cc52d366f9bf8ea3ab13d9785fb30d4ef96663e10da960a8c95d500b422a1ae",
+            "size_bytes": 742
+        },
+        {
+            "path": "artifacts/release-test-receipt.json",
+            "sha256": "f81d5a87d7dc28eb5ec511796a9c49f036bc225c98edef8ca03ff1afb3fa9eef",
+            "size_bytes": 10107
+        },
+        {
+            "path": "artifacts/release-test-receipt.sha256",
+            "sha256": "9400723ae77884652bcfa7b7195101c9c477b484a6ad34bc8a85fb6b189ae9fb",
+            "size_bytes": 102
+        },
+        {
+            "path": "artifacts/release-evidence.json",
+            "sha256": "766e5d37025fa40b15869773e7716a90223b00b3732ca758827bb25a70ebb199",
+            "size_bytes": 3937
+        },
+        {
+            "path": "artifacts/release-evidence.sha256",
+            "sha256": "dd09672b16e6694be98a868a22beed96a6a7ad0668e5779944a2ccf08b1a643a",
+            "size_bytes": 98
+        },
+        {
+            "path": "artifacts/formal-verification-evidence.json",
+            "sha256": "718cc7fdb042b59867b8e9cf6eefad12ff18dac4ec4d6a7f56704aa9efb61a83",
+            "size_bytes": 13820
+        },
+        {
+            "path": "artifacts/formal-verification-evidence.sha256",
+            "sha256": "05ad8e5dabb697b28a705070690c45d34703d605bcaa57deb1d78247970c4c59",
+            "size_bytes": 110
+        },
+        {
+            "path": "artifacts/formal-verification-results.md",
+            "sha256": "c034589e5d115d24db6546ac7ffafdce87dd2607cd7ece8bb1ca84f3cdbb0cb7",
+            "size_bytes": 1761
+        },
+        {
+            "path": "artifacts/formal-verification-executions.json",
+            "sha256": "251e5d289c7da6de60f4348455d6a00b60d77d2db849a898942fc8790aa2c1ab",
+            "size_bytes": 1391
+        },
+        {
+            "path": "artifacts/qed-readiness.json",
+            "sha256": "0162e2f9bdb6217b9de030c4e79f3e5442c461ba6d6d85b037a735cd0d1d6232",
+            "size_bytes": 9145
+        },
+        {
+            "path": "artifacts/qed-readiness.sha256",
+            "sha256": "63d8a35569803a4b46e626ca46b94bad1b910e1f2538ba1b749eb713c4032c5e",
+            "size_bytes": 95
+        },
+        {
+            "path": "artifacts/generated-artifacts.sha256.json",
+            "sha256": "4a581d887dbe2e64357fc0946c77c9e6ddf21ca15dbd775ccad55a5956f9d6d3",
+            "size_bytes": 37734
+        },
+        {
+            "path": "artifacts/release-readiness.json",
+            "sha256": "53d5386fa436b03ca7e1801b797e4b70333778b862edd6279a963d3d8b63642d",
+            "size_bytes": 8127
+        },
+        {
+            "path": "legal/PROVENANCE.json",
+            "sha256": "a50a4a7f21db93358fd8dae1fe0e5cdf642c88f1cec636f52f7f28e1dc991651",
+            "size_bytes": 887
+        },
+        {
+            "path": "vendor/PROVENANCE.json",
+            "sha256": "3efee4fe3b681ede7a921a31216136cfab33207bfabb90012704e68015365ff5",
+            "size_bytes": 1889
+        },
+        {
+            "path": "bin/PROVENANCE.json",
+            "sha256": "a3e7c2673524a03aa9d51d8c594bcce36417217c621cc0ca8fe07278a5f73c93",
+            "size_bytes": 821
+        },
+        {
+            "path": "audits/PROVENANCE.json",
+            "sha256": "ff5d8188bbeabcbc8357e0ec8dfde79715499b528f9c0c9c4095bf8dce718999",
+            "size_bytes": 27013
+        },
+        {
+            "path": "audits/MANIFEST.sha256",
+            "sha256": "4b2b9ff300856ee311b365d7f33ca1c7f2125ed012f360218f3194ff044acd76",
+            "size_bytes": 1891
+        }
+    ],
+    "signer": {
+        "id": "local-primary",
+        "public_key": "8jAdjhS8HanVzfNWnUgBGrRPjfXoAQ54yKqSurHpFbQ3",
+        "signature": "iDw5pVAfmJU5HC3bK1VyeRtXeXNEo6ShTn5v8SveEuDSfCz1p2pQEUd7timvVBWPGcRzfSn6q6eZEnpzAvgsBLv"
+    }
+}

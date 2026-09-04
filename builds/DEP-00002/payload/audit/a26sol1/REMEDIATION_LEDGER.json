@@ -1,0 +1,2148 @@
+{
+  "schema_version": 2,
+  "audit_id": "A26SOL1",
+  "audit_repository": "accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1",
+  "summary": {
+    "total_records": 73,
+    "closed_actionable_findings": 69,
+    "open_tracker_or_general_note_records": 4,
+    "closed_findings_fixed_or_strengthened_by_source_review": 69,
+    "closed_findings_accepted_risk": 0,
+    "closed_findings_declined_no_change": 0,
+    "confirmed_reversions": 0,
+    "severity_distribution": {
+      "high": 9,
+      "low": 19,
+      "medium": 29,
+      "info": 6,
+      "critical": 2
+    }
+  },
+  "issues": [
+    {
+      "issue_number": 1,
+      "title": "AUDIT PROGRESS TRACKER: mahdi",
+      "severity": null,
+      "audit_state": "open",
+      "audit_labels": [],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/1",
+      "created_at": "2026-05-13T11:56:56Z",
+      "updated_at": "2026-05-13T16:55:43Z",
+      "closed_at": null,
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "tracker_or_general_note",
+        "disposition": null,
+        "evidence_summary": null,
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "excluded from closed actionable finding count"
+      },
+      "audit_state_reason": null
+    },
+    {
+      "issue_number": 2,
+      "title": "General Notes",
+      "severity": null,
+      "audit_state": "open",
+      "audit_labels": [],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/2",
+      "created_at": "2026-05-13T13:06:36Z",
+      "updated_at": "2026-05-13T16:28:27Z",
+      "closed_at": null,
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "tracker_or_general_note",
+        "disposition": null,
+        "evidence_summary": null,
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "excluded from closed actionable finding count"
+      },
+      "audit_state_reason": null
+    },
+    {
+      "issue_number": 3,
+      "title": "System Program Create Account Usage Leads to Lamport Transfer DoS",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/3",
+      "created_at": "2026-05-13T13:27:53Z",
+      "updated_at": "2026-06-25T10:52:05Z",
+      "closed_at": "2026-06-25T10:52:05Z",
+      "audit_remediation_text": "Fixed in commit 01848ea1a12c47a7ffa869a05e55cfd9bcf47a94.",
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Shared PDA creation uses transfer/top-up + allocate + assign and accepts pre-funded system-owned PDAs.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Regression-checked deployed-to-current during the A26SOL2 intake because this upgrade modifies its evidence surface: shared PDA creation is unchanged on the paths this finding cites; the overlap is `freeze_issued_token_account.rs`, changed by A26SOL2 #16's already-frozen guard, which gates a CPI rather than altering account creation. The invariant holds."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 4,
+      "title": "Global Pause Flag Cannot Be Activated",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/4",
+      "created_at": "2026-05-13T16:42:23Z",
+      "updated_at": "2026-07-08T14:43:09Z",
+      "closed_at": "2026-07-08T14:43:09Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/3",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/3",
+      "exported_comment_count": 2,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/4#issuecomment-4482602084",
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/4#issuecomment-4488499629"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "All material token-moving paths take and verify canonical `PauseState`; containment freeze remains intentionally available.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 5,
+      "title": "AUDIT PROGRESS TRACKER: Robert",
+      "severity": null,
+      "audit_state": "open",
+      "audit_labels": [],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/5",
+      "created_at": "2026-05-15T17:04:38Z",
+      "updated_at": "2026-06-01T12:21:22Z",
+      "closed_at": null,
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "tracker_or_general_note",
+        "disposition": null,
+        "evidence_summary": null,
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "excluded from closed actionable finding count"
+      },
+      "audit_state_reason": null
+    },
+    {
+      "issue_number": 6,
+      "title": "Incorrect Discriminator Checks",
+      "severity": "info",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "info",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/6",
+      "created_at": "2026-05-15T17:19:59Z",
+      "updated_at": "2026-06-25T10:54:20Z",
+      "closed_at": "2026-06-25T10:54:20Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/41/changes/f8c4768e3f03d1e768bccdc6fdbb1b8e5163e17c .",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/41/changes/f8c4768e3f03d1e768bccdc6fdbb1b8e5163e17c",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Central state loader validates owner, length, alignment, discriminator, version, and initialized state.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 7,
+      "title": "Token Accounts Unchecked On Mint Direct",
+      "severity": "critical",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "critical",
+        "fixed",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/7",
+      "created_at": "2026-05-15T18:04:39Z",
+      "updated_at": "2026-06-25T10:58:58Z",
+      "closed_at": "2026-06-25T10:58:58Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/43/changes/ec0114ea7a96ce9fd59358d46a24e8560abefa5a",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/43/changes/ec0114ea7a96ce9fd59358d46a24e8560abefa5a",
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/7#issuecomment-4462687393"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Token-account checks apply to all six settlement flows, not only mint-direct.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: all six settlement handlers carry `assert_spl_token_account_binding`."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 8,
+      "title": "Operations Key Can Create Reserve Destination and Withdraw",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/8",
+      "created_at": "2026-05-15T18:42:18Z",
+      "updated_at": "2026-06-25T11:10:37Z",
+      "closed_at": "2026-06-25T11:10:37Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/6/changes/682c65e88c4597cc8e292eda3c6ee2b87d8907fe",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/6/changes/682c65e88c4597cc8e292eda3c6ee2b87d8907fe",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Reserve registration/status changes use governance ceremony; withdrawal is separately role/scope/limit gated.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 9,
+      "title": "Slots Are Used As Measure of Time",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/9",
+      "created_at": "2026-05-15T18:48:27Z",
+      "updated_at": "2026-06-25T11:11:13Z",
+      "closed_at": "2026-06-25T11:11:13Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/6/changes/4d325b40b75cbe3440fa38e8c901a90a0d335f53",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/6/changes/4d325b40b75cbe3440fa38e8c901a90a0d335f53",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Configuration and intent timing use Unix timestamps; slot use is confined to slot-native freshness/evidence semantics.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 10,
+      "title": "Pause state check bypassable by supplying empty account at PAUSE_STATE index",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/10",
+      "created_at": "2026-05-15T19:24:34Z",
+      "updated_at": "2026-06-25T11:13:53Z",
+      "closed_at": "2026-06-25T11:13:53Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/23",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/23",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Pause accounts are mandatory and canonical-PDA verified before use.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 11,
+      "title": "AUDIT PROGRESS TRACKER: brymko",
+      "severity": null,
+      "audit_state": "open",
+      "audit_labels": [],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/11",
+      "created_at": "2026-05-16T06:24:31Z",
+      "updated_at": "2026-06-16T09:52:22Z",
+      "closed_at": null,
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "tracker_or_general_note",
+        "disposition": null,
+        "evidence_summary": null,
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "excluded from closed actionable finding count"
+      },
+      "audit_state_reason": null
+    },
+    {
+      "issue_number": 12,
+      "title": "AssetConfig.asset_mint not cross-checked in 5 of 6 settlement handlers - wrong-asset rate substitution",
+      "severity": "critical",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "critical",
+        "fixed",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/12",
+      "created_at": "2026-05-18T21:22:15Z",
+      "updated_at": "2026-06-25T11:21:22Z",
+      "closed_at": "2026-06-25T11:21:22Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/8",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/8",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Every settlement path cross-checks `AssetConfig.asset_mint` and stored token program.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: `redeem_direct.rs` asserts both `pathway.asset_mint` and `asset_config.asset_mint` against the passed mint account, and every settlement handler references the binding."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 13,
+      "title": "UsageWindow PDA not verified - limit policy enforcement bypassable",
+      "severity": "high",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "high",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/13",
+      "created_at": "2026-05-18T21:30:11Z",
+      "updated_at": "2026-07-07T07:45:28Z",
+      "closed_at": "2026-07-07T07:45:28Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/23",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/23",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Required windows are canonical-PDA verified, writable, and fail closed when omitted.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: `UsageWindow::verify_pda` is applied and a required window that is absent or non-writable is rejected with `MissingAccount`."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 14,
+      "title": "Fees are never routed to `fee_recipient` - spec 5.4 economic invariant violated",
+      "severity": "high",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "high",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/14",
+      "created_at": "2026-05-18T21:32:44Z",
+      "updated_at": "2026-06-25T11:37:23Z",
+      "closed_at": "2026-06-25T11:37:23Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/14/",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/14/",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Net fees are routed to validated recipient token accounts where routing policy requires it.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: `mint_direct.rs` gates routing on `route_fee_to_recipient` (non-zero net fee and `routes_fee_to_recipient()`), requires the `fee_recipient_token_account` when a non-zero fee is charged, and transfers `net_fee_output_amount`."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 15,
+      "title": "PermissionRecord scope not verified in settlement handlers",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/15",
+      "created_at": "2026-05-18T21:38:59Z",
+      "updated_at": "2026-07-08T14:43:38Z",
+      "closed_at": "2026-07-08T14:43:38Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/15",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/15",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Settlement permission records bind subject, role, scope kind, and exact scope key.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 16,
+      "title": "SettlementIntent PDA not verified and settlement_mode not cross-checked - cross-mode intent reuse",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/16",
+      "created_at": "2026-05-18T21:46:08Z",
+      "updated_at": "2026-07-08T14:44:05Z",
+      "closed_at": "2026-07-08T14:44:05Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/15",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/15",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Intent PDA, stored bump, settlement mode, parties, executor, mint, and terms are bound.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 17,
+      "title": "`gross_in_u128() as u64` truncation defeats large-volume window cap",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/17",
+      "created_at": "2026-05-18T21:47:59Z",
+      "updated_at": "2026-06-26T09:00:05Z",
+      "closed_at": "2026-06-26T09:00:05Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/23",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/23",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Window totals remain checked wide integers with explicit conversion failure.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 18,
+      "title": "Cross-chain inbound mint ignores global pause state",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/18",
+      "created_at": "2026-05-18T21:56:28Z",
+      "updated_at": "2026-06-26T09:00:48Z",
+      "closed_at": "2026-06-26T09:00:48Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/11",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/11",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Inbound cross-chain mint checks canonical global pause before mutation/CPI.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 19,
+      "title": "`assert_action_count` enforcement is inconsistent across settlement handlers",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/19",
+      "created_at": "2026-05-18T21:57:32Z",
+      "updated_at": "2026-06-26T09:02:49Z",
+      "closed_at": "2026-06-26T09:02:49Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/15",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/15",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Action-count enforcement is shared across direct, delegated, and trilateral paths.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 20,
+      "title": "Cross-chain `mode` and `remote_asset` never persisted - asset_binding enforcement is dead code",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/20",
+      "created_at": "2026-05-18T21:59:44Z",
+      "updated_at": "2026-06-26T09:03:28Z",
+      "closed_at": "2026-06-26T09:03:28Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/20",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/20",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Remote mode and remote asset are stored and checked against the message/corridor.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 21,
+      "title": "`withdraw_reserve` ignores `PauseState::RESERVE` bit",
+      "severity": "high",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "high",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/21",
+      "created_at": "2026-05-18T22:01:32Z",
+      "updated_at": "2026-07-08T14:44:38Z",
+      "closed_at": "2026-07-08T14:44:38Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/9",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/9",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Reserve withdrawal checks canonical global and asset pause state before transfer.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: `withdraw_reserve.rs` checks the global `PauseState` and the per-asset `AssetPauseState` for `pause_bit::RESERVE` before transfer."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 22,
+      "title": "Cross-chain signer set revocation has no escalated authority",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/22",
+      "created_at": "2026-05-18T22:04:36Z",
+      "updated_at": "2026-07-08T14:45:15Z",
+      "closed_at": "2026-07-08T14:45:15Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/33",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/33",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Signer-set revocation/rotation retains escalated authority and transition controls.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 23,
+      "title": "`initialize_chancery` is front-runnable post-deploy",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/23",
+      "created_at": "2026-05-18T22:07:11Z",
+      "updated_at": "2026-06-26T09:04:06Z",
+      "closed_at": "2026-06-26T09:04:06Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/25",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/25",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Initialization remains bound to the intended deployment authority and one-time canonical state.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 24,
+      "title": "`initialize_chancery` accepts user-supplied PDA keys without verifying canonical derivation",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/24",
+      "created_at": "2026-05-18T22:19:33Z",
+      "updated_at": "2026-06-26T09:15:35Z",
+      "closed_at": "2026-06-26T09:15:35Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/21",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/21",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Initialization validates canonical PDAs and stored bumps.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 25,
+      "title": "`propose_authority_transfer` accepts `timelock_slots == 0` for any role, including GOVERNANCE",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/25",
+      "created_at": "2026-05-18T22:22:23Z",
+      "updated_at": "2026-06-26T09:05:14Z",
+      "closed_at": "2026-06-26T09:05:14Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/17",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/17",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Authority transfers retain non-zero role-appropriate delay requirements.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 26,
+      "title": "`create_settlement_intent` accepts any caller as executor without permission check",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/26",
+      "created_at": "2026-05-18T22:26:53Z",
+      "updated_at": "2026-07-08T14:45:33Z",
+      "closed_at": "2026-07-08T14:45:33Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/13",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/13",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Settlement-intent executor creation is permission and scope constrained.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 27,
+      "title": "`upsert_permission` grantor scope hardcoded to GLOBAL, allowing fan-out escalation",
+      "severity": "high",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "high",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/27",
+      "created_at": "2026-05-18T22:29:48Z",
+      "updated_at": "2026-07-08T14:46:50Z",
+      "closed_at": "2026-07-08T14:46:50Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/16",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/16",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Permission grants no longer fan out from an assumed global grantor scope.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: `assert_permission_mutation_authority` in `permissions/mutation.rs` loads the grantor's own canonical record, binds `grantor.subject` to the signer, and passes `grantor.scope_kind`/`grantor.scope_key` into `assert_permission_grant_constraints` while requiring `proposed_roles` to be a subset of the grantor's own roles."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 28,
+      "title": "`migrate_legacy_to_token2022` ignores `pause_bit::MIGRATION` and `pause_bit::MINT`",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/28",
+      "created_at": "2026-05-18T22:32:23Z",
+      "updated_at": "2026-06-26T09:23:23Z",
+      "closed_at": "2026-06-26T09:23:23Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/10",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/10",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Migration takes canonical `PauseState` and enforces `pause_bit::MIGRATION`; the issue’s optional MINT coupling remains intentionally omitted.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 29,
+      "title": "Config-change family does not emit evidence",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/29",
+      "created_at": "2026-05-18T22:34:10Z",
+      "updated_at": "2026-06-26T09:14:34Z",
+      "closed_at": "2026-06-26T09:14:34Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/22",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/22",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Proposal/accept/cancel/consume configuration flows emit sequenced evidence.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 30,
+      "title": "`propose_authority_transfer` silently overwrites a live pending proposal",
+      "severity": "info",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "info",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/30",
+      "created_at": "2026-05-18T22:37:12Z",
+      "updated_at": "2026-06-26T09:14:08Z",
+      "closed_at": "2026-06-26T09:14:08Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/17",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/17",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Live authority-transfer proposals cannot be silently overwritten.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 31,
+      "title": "`FeePolicy::compute` is unit-blind, mixing asset and issued-token denominations",
+      "severity": "high",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "high",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/31",
+      "created_at": "2026-05-18T22:42:20Z",
+      "updated_at": "2026-07-08T14:50:45Z",
+      "closed_at": "2026-07-08T14:50:45Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/14",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/14",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Asset-denominated and issued-token-denominated fee computations are separate APIs.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: `FeePolicy` exposes `compute_asset_fee`/`compute_asset_fee_with_input` and `compute_issued_token_fee`/`compute_issued_token_fee_with_input` as separate denomination-specific APIs."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 32,
+      "title": "`register_fee_policy` / `update_fee_policy` accept unbounded bps, no parameter sanity",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/32",
+      "created_at": "2026-05-18T22:44:34Z",
+      "updated_at": "2026-06-26T09:13:48Z",
+      "closed_at": "2026-06-26T09:13:48Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/18",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/18",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Fee basis points, caps, floors, rebate parameters, flags, and recipient policy are sanity checked.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 33,
+      "title": "`register_limit_policy` / `update_limit_policy` have no parameter sanity checks",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/33",
+      "created_at": "2026-05-18T22:45:42Z",
+      "updated_at": "2026-06-26T09:23:17Z",
+      "closed_at": "2026-06-26T09:23:17Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/18",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/18",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Limit parameters and cross-period coherence are validated.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 34,
+      "title": "Policy update handlers can rewrite rates / fees / limits in the same slot as user settlement - No slippage protection for Direct Path",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/34",
+      "created_at": "2026-05-18T22:47:56Z",
+      "updated_at": "2026-06-26T09:23:02Z",
+      "closed_at": "2026-06-26T09:23:02Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/24",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/24",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Widening policy updates use pending-change ceremony and direct settlement has explicit minimum-output protection.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 35,
+      "title": "`update_asset_config` does not cross-check `observed_extension_mask` against `forbidden_extension_mask`",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/35",
+      "created_at": "2026-05-18T23:04:22Z",
+      "updated_at": "2026-06-26T09:12:55Z",
+      "closed_at": "2026-06-26T09:12:55Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/19",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/19",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Observed/approved/forbidden extension masks are cross-checked on registration, update, verification, refresh, and settlement.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 36,
+      "title": "Cross-chain `message_hash` does not bind `pathway_id` - relayer can substitute pathways within the same (asset_mint, issued_token_mint) pair",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/36",
+      "created_at": "2026-05-18T23:07:40Z",
+      "updated_at": "2026-07-08T14:51:30Z",
+      "closed_at": "2026-07-08T14:51:30Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/12",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/12",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Cross-chain message preimage binds pathway/corridor semantics.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 37,
+      "title": "Emergency authority can defeat active pauses via `expires_at_slot` rewrite",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/37",
+      "created_at": "2026-05-25T20:52:06Z",
+      "updated_at": "2026-06-26T09:12:24Z",
+      "closed_at": "2026-06-26T09:12:24Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/26",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/26",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Pause transitions prevent expiry rewrites from weakening an active pause outside the required ceremony.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 38,
+      "title": "`register_reserve_destination` accepts arbitrary `destination_owner` and does not validate the token account",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/38",
+      "created_at": "2026-05-25T20:55:02Z",
+      "updated_at": "2026-06-26T09:23:11Z",
+      "closed_at": "2026-06-26T09:23:11Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/27",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/27",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Reserve destination registration validates owner, mint, token program, purpose, and canonical destination state.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 39,
+      "title": "Delegated and trilateral settlement handlers do not bind `destination_*_token_account` to the intent's `principal_b`",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/39",
+      "created_at": "2026-05-25T20:59:33Z",
+      "updated_at": "2026-07-08T14:51:44Z",
+      "closed_at": "2026-07-08T14:51:44Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Delegated/trilateral destination token accounts bind to intent `principal_b`.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 40,
+      "title": "Token-extension validation is operator-asserted, never derived from the on-chain mint TLV, and never re-checked",
+      "severity": "high",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "high",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/40",
+      "created_at": "2026-05-25T21:06:56Z",
+      "updated_at": "2026-07-08T14:51:58Z",
+      "closed_at": "2026-07-08T14:51:58Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/28",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/28",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Extension masks are live-TLV-derived and refreshable; stale observations fail closed.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: `parse_mint_extension_mask_full` derives the mask from live TLV in `verify_issued_token_deployment.rs`, `refresh_issued_token_extension_observation.rs` and `refresh_asset_extension_observation.rs`, and `assert_extensions_fresh` rejects a stale observation against `max_extension_observation_age_slots`."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 41,
+      "title": "`UsageWindow` accounts cannot be created by any on-chain instruction; the limits subsystem is functionally cosmetic",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/41",
+      "created_at": "2026-05-25T21:22:08Z",
+      "updated_at": "2026-07-08T14:57:59Z",
+      "closed_at": "2026-07-08T14:57:59Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/23",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/23",
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/41#issuecomment-4555166392"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Strengthened: `UsageWindow` accounts are creatable on chain, so the limits subsystem is not cosmetic. Creation is `create_usage_window_if_missing` in `programs/chancery/src/modules/limits/state/usage_window.rs`, invoked at policy-binding time rather than by a dedicated instruction: from `programs/chancery/src/modules/limits/instructions/register_limit_policy.rs`, `programs/chancery/src/modules/limits/instructions/update_limit_policy.rs`, `programs/chancery/src/modules/permissions/instructions/upsert_permission_with_pending_change.rs` and `programs/chancery/src/modules/cross_chain/instructions/register_remote_domain_policy.rs`. Creation is idempotent by existence and never resets a live accumulator.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Evidence corrected during the A26SOL2 intake. The prior text named a `register_usage_window` instruction, which was accurate against the post-first-audit tree but not the current one: the instruction was removed in formal-verification pass 8 in favour of binding-time creation. The remediation holds throughout - only the mechanism changed - but a reviewer following the old citation against this tree would have concluded the fix had been reverted. The replacement is documented in `CHANGELOG.md`, which records the stable-PDA window redesign and the removal of `register_usage_window`, role bit 45, the keeper permission and the recurring runner together."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 42,
+      "title": "Token CPIs use legacy `Transfer` / `Burn` discriminants - incompatible with Token-2022 transfer fees, no decimals binding",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/42",
+      "created_at": "2026-05-26T08:45:19Z",
+      "updated_at": "2026-07-08T14:52:12Z",
+      "closed_at": "2026-07-08T14:52:12Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/30",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/30",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "TransferChecked/MintToChecked/BurnChecked are used with live decimals and owner checks.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 43,
+      "title": "`emit_outbound_message` silently drops the `rebate` returned by `FeePolicy::compute`",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/43",
+      "created_at": "2026-05-26T08:56:20Z",
+      "updated_at": "2026-06-26T09:11:33Z",
+      "closed_at": "2026-06-26T09:11:33Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/31",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/31",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Outbound cross-chain routing preserves rebate economics and routes only net fee.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Regression-checked deployed-to-current during the A26SOL2 intake because this upgrade modifies its evidence surface: outbound routing still computes `effective_rebate` and routes only `net_fee_output_amount`; the changed lines are A26SOL2 #5's minimum-remote-amount floor and #7's `AssetConfig` gates. The invariant holds."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 44,
+      "title": "`PathwayPolicy` contains six unused policy fields that look enforced but are dead state",
+      "severity": "info",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "info",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/44",
+      "created_at": "2026-05-26T09:01:35Z",
+      "updated_at": "2026-06-26T09:24:02Z",
+      "closed_at": "2026-06-26T09:24:02Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/40",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/40",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Unsupported/dead pathway policy fields cannot be operator-populated; registration forces them to zero and runtime support checks reject unsupported semantics.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 45,
+      "title": "`IssuedTokenControl.READY_FOR_SETTLEMENT` flag is never consulted by settlement or cross-chain handlers",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/45",
+      "created_at": "2026-05-26T09:07:50Z",
+      "updated_at": "2026-07-08T14:52:57Z",
+      "closed_at": "2026-07-08T14:52:57Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Settlement, migration, and cross-chain issuance gates consume `READY_FOR_SETTLEMENT` and observation freshness.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 46,
+      "title": "`ModuleActivationState::assert_active` is consulted by only a handful of handlers - most modules cannot be disabled",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/46",
+      "created_at": "2026-05-26T09:16:18Z",
+      "updated_at": "2026-06-26T09:22:54Z",
+      "closed_at": "2026-06-26T09:22:54Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/32",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/32",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Module activation is centralized at dispatch and covers all disableable module handlers, subject to F-01.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 47,
+      "title": "Legacy migration ignores the dedicated migration permission role",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/47",
+      "created_at": "2026-06-01T11:50:07Z",
+      "updated_at": "2026-07-08T14:54:28Z",
+      "closed_at": "2026-07-08T14:54:25Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/34",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/34",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Migration requires the dedicated migration permission role for non-admin callers.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Regression-checked deployed-to-current during the A26SOL2 intake because this upgrade modifies its evidence surface: `migrate_legacy_to_token2022.rs` requires `role::CAN_EXECUTE_LEGACY_MIGRATION` and is byte-identical between the deployed and current trees. The invariant holds."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 48,
+      "title": "Legacy migration mints 1:1 raw base units without decimal normalization",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/48",
+      "created_at": "2026-06-01T11:51:10Z",
+      "updated_at": "2026-07-08T14:54:55Z",
+      "closed_at": "2026-07-08T14:54:55Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/34",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/34",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Migration converts base units using checked decimal normalization.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 49,
+      "title": "Settlement trusts pathway-issued mints instead of the singleton issued-token mint",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/49",
+      "created_at": "2026-06-01T11:54:21Z",
+      "updated_at": "2026-07-08T14:55:28Z",
+      "closed_at": "2026-07-08T14:55:28Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Settlement paths require the singleton configured issued-token mint.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Regression-checked deployed-to-current during the A26SOL2 intake because this upgrade modifies its evidence surface: `assert_canonical_issued_token_mint` is present twice in each redeem handler in the current tree. The invariant holds."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 50,
+      "title": "Outbound cross-chain redeem burns non-canonical pathway mints",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/50",
+      "created_at": "2026-06-01T11:55:16Z",
+      "updated_at": "2026-07-08T14:55:59Z",
+      "closed_at": "2026-07-08T14:55:59Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/50#issuecomment-4592335461"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Outbound burn requires the canonical singleton issued mint and canonical pathway binding.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Regression-checked deployed-to-current during the A26SOL2 intake because this upgrade modifies its evidence surface: `assert_canonical_issued_token_mint` is present twice in `emit_outbound_message`, alongside the corridor asset binding added by A26SOL2 #26. The invariant holds."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 51,
+      "title": "Asset pause writes an account that settlement never enforces",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/51",
+      "created_at": "2026-06-01T11:57:04Z",
+      "updated_at": "2026-07-08T14:56:17Z",
+      "closed_at": "2026-07-08T14:56:17Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/39",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/39",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Settlement and reserve flows enforce asset-specific pause state.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Regression-checked deployed-to-current during the A26SOL2 intake because this upgrade modifies its evidence surface: asset-pause enforcement is present in all six settlement handlers and `withdraw_reserve`, and the block is byte-identical between the deployed and current trees. The trilateral handlers express it as a chained `?.assert_not_paused_for(pause_bit::MINT, clock.slot)` on the loaded state rather than through a bound variable. The invariant holds."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 52,
+      "title": "Cross-chain attestations do not bind the signer-set epoch",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/52",
+      "created_at": "2026-06-01T11:58:03Z",
+      "updated_at": "2026-07-08T14:56:36Z",
+      "closed_at": "2026-07-08T14:56:36Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/35",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/35",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Cross-chain attestation payload/quorum binds signer-set epoch.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 53,
+      "title": "Remote-domain finality and expiry policy fields are inert",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/53",
+      "created_at": "2026-06-01T11:59:34Z",
+      "updated_at": "2026-07-08T14:57:08Z",
+      "closed_at": "2026-07-08T14:57:08Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/commit/c6e234ffb4fccbc81fc477ff880fd76b8e59b308",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/commit/c6e234ffb4fccbc81fc477ff880fd76b8e59b308",
+      "exported_comment_count": 2,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/53#issuecomment-4832583856",
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/53#issuecomment-4848945547"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Expiry is enforced on-chain. Finality depth is an attestor-enforced external control documented in the mandatory SOP; Solana does not observe remote confirmation depth, and attestors retain the corresponding remote-height evidence.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Regression-checked deployed-to-current during the A26SOL2 intake because this upgrade modifies its evidence surface: expiry enforcement and the remote-domain policy fields were checked; the changed lines are A26SOL2 #26's `local_asset_mint` threading, which adds a binding rather than removing one. The invariant holds."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 54,
+      "title": "set_executor_pause and set_counterparty_pause flip the pause flag on any PermissionRecord without binding",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/54",
+      "created_at": "2026-06-01T12:00:07Z",
+      "updated_at": "2026-06-26T09:20:21Z",
+      "closed_at": "2026-06-26T09:20:21Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/42",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/42",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Executor/counterparty pause handlers verify the exact canonical permission-record PDA and subject.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Regression-checked deployed-to-current during the A26SOL2 intake because this upgrade modifies its evidence surface: both pause handlers still route through `load_canonical_permission_record_mut`; the six changed lines are A26SOL2 #9's operational-pause separation, which narrows rather than widens the check. The invariant holds."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 55,
+      "title": "revoke_permission zeroes the supplied account without verifying type or PDA derivation",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/55",
+      "created_at": "2026-06-01T12:00:18Z",
+      "updated_at": "2026-07-08T14:58:08Z",
+      "closed_at": "2026-07-08T14:58:08Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/37",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/37",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Revocation verifies account type, canonical PDA, subject/scope, and stored bump before mutation.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Regression-checked deployed-to-current during the A26SOL2 intake because this upgrade modifies its evidence surface: `revoke_permission` still loads through `load_canonical_permission_record_mut` and the discriminator check; the changed lines are the `permission_generation` advance from A26SOL2 #27. The invariant holds."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 56,
+      "title": "Stubbed-module state types omit owner check in load* helpers",
+      "severity": "info",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "info",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/56",
+      "created_at": "2026-06-01T12:01:57Z",
+      "updated_at": "2026-06-26T09:20:05Z",
+      "closed_at": "2026-06-26T09:20:05Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/38",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/38",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "All state loaders are routed through centralized owner/shape validation; unsafe escaped references were removed.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 57,
+      "title": "Eight ix-id constants in permissions/pathway/limits/reserve have no handler and no dispatch arm",
+      "severity": "info",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "info",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/57",
+      "created_at": "2026-06-01T12:02:09Z",
+      "updated_at": "2026-06-26T09:19:22Z",
+      "closed_at": "2026-06-26T09:19:22Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/38",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/38",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Rust dispatch, IDL, generated clients, and constants are alignment-validated; no orphan instruction constants remain.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 58,
+      "title": "30 emit_* wrappers defined but never invoked from any handler",
+      "severity": "info",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "info",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/58",
+      "created_at": "2026-06-01T12:02:23Z",
+      "updated_at": "2026-06-26T09:19:03Z",
+      "closed_at": "2026-06-26T09:18:59Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/44",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/44",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Alignment validation reports 65/65 material handlers as event-emitting.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 59,
+      "title": "enable_legacy_migration writes irreversible state but emits no evidence",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/59",
+      "created_at": "2026-06-01T12:02:35Z",
+      "updated_at": "2026-07-08T14:58:21Z",
+      "closed_at": "2026-07-08T14:58:21Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/34",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/34",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Legacy-migration enablement emits sequenced evidence.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 60,
+      "title": "LegacyMigrationConfig::accumulate_migrated uses saturating_add instead of checked_add",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/60",
+      "created_at": "2026-06-01T12:03:01Z",
+      "updated_at": "2026-06-26T09:17:13Z",
+      "closed_at": "2026-06-26T09:17:13Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/34",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/34",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Migration accumulation uses checked arithmetic rather than saturation.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 61,
+      "title": "emit_outbound_message does not allocate a CrossChainMessage PDA – spec mandates outbound replay record",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/61",
+      "created_at": "2026-06-01T12:03:16Z",
+      "updated_at": "2026-07-08T14:58:40Z",
+      "closed_at": "2026-07-08T14:58:40Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/35",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/35",
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/61#issuecomment-4916144927"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Outbound replay is enforced by a monotonic corridor counter, not a per-message record. `programs/chancery/src/modules/cross_chain/instructions/emit_outbound_message.rs` verifies the canonical `RemoteNonce` PDA (`programs/chancery/src/modules/cross_chain/state/remote_nonce.rs`) and bumps `next_outbound_nonce` to obtain this message's `source_nonce` before the burn. The counter is created once at `programs/chancery/src/modules/cross_chain/instructions/register_remote_domain_policy.rs`, not allocated per message.",
+        "acceptance_rationale": null,
+        "residual_risk": "The finding asked for an outbound replay record of the `CrossChainMessage` kind; no such account type exists in the tree and none is allocated: no per-message PDA exists on the emission path. The only per-message account in the outbound direction is `programs/chancery/src/modules/cross_chain/state/outbound_reclaim_record.rs`, written on the reclaim path rather than at emission. A strictly increasing corridor nonce prevents a remote consumer replaying a message, which is the security property, but it leaves no durable per-message artifact on the source chain. Whether that satisfies the spec's mandated outbound replay record was not resolved here and needs a reading of `spec/10_Cross_Chain_Mint_Redeem.md` and `spec/15_Cross_Chain_Expiry_and_Reclaim.md` against the implemented design.",
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Evidence corrected during the A26SOL2 intake. The prior text claimed outbound messages 'allocate and populate a canonical replay/durability PDA before burn'. That was accurate against the post-first-audit tree, where `emit_outbound_message` called `create_pda_account` and `modules/cross_chain/replay.rs` existed; both are gone from the current tree, which uses the corridor nonce instead. Found by cross-checking the finding's reported source locations against the tree."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 62,
+      "title": "Cross-chain signer-set rotation and registration emit no evidence",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/62",
+      "created_at": "2026-06-01T12:03:37Z",
+      "updated_at": "2026-06-26T09:34:03Z",
+      "closed_at": "2026-06-26T09:34:03Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/35",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/35",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Signer-set registration and rotation emit evidence with policy provenance.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 63,
+      "title": "Token-2022 TLV tag – Chancery bit registry is misaligned with spl-token-2022 ExtensionType",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/63",
+      "created_at": "2026-06-01T12:09:58Z",
+      "updated_at": "2026-06-26T09:32:49Z",
+      "closed_at": "2026-06-26T09:32:49Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Canonical Token-2022 tag values match the vendored registry through PermissionedBurn and unknown tags fail closed.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 64,
+      "title": "verify_issued_token_deployment ignores asset_config.forbidden_extension_mask – only the compile-time default set is enforced",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/64",
+      "created_at": "2026-06-01T12:11:25Z",
+      "updated_at": "2026-06-26T09:30:31Z",
+      "closed_at": "2026-06-26T09:30:31Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "Issued deployment applies both protocol defaults and `AssetConfig.forbidden_extension_mask`.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Regression-checked deployed-to-current during the A26SOL2 intake because this upgrade modifies its evidence surface: `verify_issued_token_deployment.rs` still applies both `ctrl.assert_observed_mint_mask_valid` and `asset_config.assert_forbidden_extensions_absent`, and is byte-identical between the deployed and current trees. The invariant holds."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 65,
+      "title": "verify_issued_token_deployment reads issued-mint bytes without verifying the mint account owner",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/65",
+      "created_at": "2026-06-01T12:15:52Z",
+      "updated_at": "2026-06-26T09:25:37Z",
+      "closed_at": "2026-06-26T09:25:37Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/29",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Issued mint owner is checked before any raw SPL layout read.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 66,
+      "title": "verify_attestation_quorum does not enforce low-s ECDSA signature normalization",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/66",
+      "created_at": "2026-06-01T12:17:11Z",
+      "updated_at": "2026-06-26T09:16:07Z",
+      "closed_at": "2026-06-26T09:16:07Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/38",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/38",
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "ECDSA verification rejects non-normalized high-s signatures.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 67,
+      "title": "withdraw_reserve ignores permission scope - narrowly-scoped CAN_WITHDRAW_RESERVE grant usable for any approved destination/asset",
+      "severity": null,
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/67",
+      "created_at": "2026-06-30T21:59:05Z",
+      "updated_at": "2026-07-08T14:59:49Z",
+      "closed_at": "2026-07-08T14:59:49Z",
+      "audit_remediation_text": "Remediated in programs/chancery/src/modules/reserve/instructions/withdraw_reserve.rs; regression coverage in tests/e2e/12_reserve.test.ts proves a CAN_WITHDRAW_RESERVE grant is bound to the exact ReserveDestination PDA.",
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Non-admin reserve permission must be scoped to the exact reserve-destination PDA; replay against another destination is tested.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 68,
+      "title": "Rebate double-counted in all fee-applying settlement paths - over-mint / reserve over-payout",
+      "severity": null,
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/68",
+      "created_at": "2026-07-03T09:38:36Z",
+      "updated_at": "2026-07-08T14:59:50Z",
+      "closed_at": "2026-07-08T14:59:50Z",
+      "audit_remediation_text": "Remediated across the six settlement handlers by routing only net fee (fee minus rebate); conservation and recipient routing coverage is retained in tests/e2e/08_fees.test.ts and tests/unit/fee_routing_source.test.ts.",
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Principal plus recipient conservation is `gross`; the recipient receives only `fee - rebate`.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 69,
+      "title": "Weekly/monthly limit caps (per_seven_day_maximum / per_thirty_day_maximum) are settable but never enforced in any hot path",
+      "severity": null,
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/69",
+      "created_at": "2026-07-06T09:56:30Z",
+      "updated_at": "2026-07-08T14:59:51Z",
+      "closed_at": "2026-07-08T14:59:51Z",
+      "audit_remediation_text": "Remediated across settlement and cross-chain hot paths by requiring, checking, and recording weekly and monthly windows when configured; regression coverage is retained in tests/e2e/07b_limits_windows.test.ts.",
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Seven-day and thirty-day windows are required, checked, recorded, and tested when their caps are enabled.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction"
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 70,
+      "title": "ADMIN_ONLY module state is non-functional (blanket assert_active makes it behave like DISABLED)",
+      "severity": null,
+      "audit_state": "closed",
+      "audit_labels": [
+        "bug"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/70",
+      "created_at": "2026-07-06T11:50:47Z",
+      "updated_at": "2026-07-08T14:59:51Z",
+      "closed_at": "2026-07-08T14:59:51Z",
+      "audit_remediation_text": "Remediated in programs/chancery/src/modules/control/auth.rs and programs/chancery/src/modules/issuance/instructions/verify_issued_token_deployment.rs; tests/e2e/23_module_admin_only_gate.test.ts proves admin-tier access remains available under ADMIN_ONLY while hot paths remain blocked.",
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Strengthened: `verify_issued_token_deployment` is classified as an admin-tier instruction, and `programs/chancery/src/modules/control/auth.rs` dispatches that tier to `assert_admin_or_active` (defined in `programs/chancery/src/modules/control/state/module_activation_state.rs`) rather than the hot-path `assert_active`. `tests/e2e/23_module_admin_only_gate.test.ts` proves the administrative verification path succeeds under `ISSUED_TOKEN_CONTROL = ADMIN_ONLY` while settlement hot paths remain blocked.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Citation corrected during the A26SOL2 intake: the prior text named the handler, but the mechanism is applied by the shared activation dispatch, not written in the handler file."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 71,
+      "title": "Collateral asset registration accepts arbitrary token programs, enabling unbacked issued-token minting",
+      "severity": "high",
+      "audit_state": "closed",
+      "audit_labels": [
+        "fixed",
+        "high",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/71",
+      "created_at": "2026-07-09T19:22:02Z",
+      "updated_at": "2026-07-14T09:39:15Z",
+      "closed_at": "2026-07-14T09:39:15Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/51",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/51",
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/71#issuecomment-4959754812"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Collateral registration accepts only SPL Token or Token-2022 and verifies mint owner/decimals.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: `register_asset.rs` rejects a token program outside `token_program::is_accepted`, requires the mint account owner to equal the declared program, and derives decimals via `read_spl_base_mint_decimals` rather than accepting them from args."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 72,
+      "title": "Issued Token-2022 deployment verification accepts attacker-controlled reserved extension authorities",
+      "severity": "high",
+      "audit_state": "closed",
+      "audit_labels": [
+        "fixed",
+        "high",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/72",
+      "created_at": "2026-07-09T19:22:32Z",
+      "updated_at": "2026-07-14T09:39:53Z",
+      "closed_at": "2026-07-14T09:39:53Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/50",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/50",
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/72#issuecomment-4959677326"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Known authorities are value-bound; unbound authority-bearing reserved extensions named in the review comment fail closed.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: `assert_mint_extension_authorities` in `tlv/tlv_parser.rs` defines `UNBOUND_AUTHORITY_BEARING_EXTENSION_MASK` and fails closed on those families because no canonical Chancery authority is stored for them, with the issue-#72 rationale in source."
+      },
+      "audit_state_reason": "completed"
+    },
+    {
+      "issue_number": 73,
+      "title": "Token-2022 transfer-fee collateral is credited at the gross amount",
+      "severity": "high",
+      "audit_state": "closed",
+      "audit_labels": [
+        "fixed",
+        "high",
+        "reviewed once",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/73",
+      "created_at": "2026-07-09T19:22:57Z",
+      "updated_at": "2026-07-14T09:42:45Z",
+      "closed_at": "2026-07-14T09:42:45Z",
+      "audit_remediation_text": "Fixed in https://github.com/SolomonLabs/chancery-audits/pull/49",
+      "audit_remediation_url": "https://github.com/SolomonLabs/chancery-audits/pull/49",
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1/issues/73#issuecomment-4959157739"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Mint output is computed after transfer from measured spendable reserve balance delta; slippage uses the resulting net output.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level main-vs-next review plus issue #70 follow-up correction. Re-verified against the bundled tree during the A26SOL2 intake: the claim holds as written. Specifically: `mint_direct.rs` computes `gross_output_amount` from the value `cpi_transfer_asset_in` reports as actually received, not from `args.asset_amount`."
+      },
+      "audit_state_reason": "completed"
+    }
+  ]
+}

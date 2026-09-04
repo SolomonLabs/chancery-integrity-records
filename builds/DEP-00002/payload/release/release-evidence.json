@@ -1,0 +1,75 @@
+{
+    "schema_version": 1,
+    "hash_algorithm": "sha256",
+    "generated_at": "2026-09-03T14:54:36.162Z",
+    "source_revision": "0dafa95d1aded954de098208f0f515d436aa496c",
+    "source_hash": "4274b791d3f644aa2c3eb4e33ac13c8c1954546426011ea678dcec0cd2eeee1e",
+    "source_release": "chancery-v1.0.1",
+    "release_control_sha256": "1588b0bbf2c8973e03b20a2bfe865a6741695fb0072e0a4ec1672e72d43e6f22",
+    "program_identity": "mainnet",
+    "sbf_target_cluster": "mainnet-beta",
+    "production_release": true,
+    "artifact": {
+        "elf_path": "target/deploy/chancery.so",
+        "elf_sha256": "1460e69a8e0330a67d73556e6c7690a1b449d54e7e1c3f3f6ab638768c714830",
+        "manifest_path": "artifacts/sbf-artifact.json",
+        "manifest_sha256": "bd18e97432df9261ccc3a34f3cc68c88e92419cb85e055b7f596c69059b327d6",
+        "source_hash": "4274b791d3f644aa2c3eb4e33ac13c8c1954546426011ea678dcec0cd2eeee1e"
+    },
+    "formal_verification": {
+        "path": "artifacts/formal-verification-evidence.json",
+        "sha256": "f6f21d12d6b3855d42c90679184512eef712073c59469c7f350970ec64602407",
+        "qed_readiness_sha256": "bc0652e7a8c71bd3263ae3564bc795fbd9ae7536ae17986738a67195d4515a22",
+        "qedspec_sha256": "eb7867a804b9aeb91e8a06999b63cbddd5ecf36722672a35a0a9ef7f8655f91e",
+        "proofs_sha256": "57c2b8e44b3168438ba862d404924bb0b62be9c2cb8c491cf0a6bed7a1671617"
+    },
+    "test_receipt": {
+        "path": "artifacts/release-test-receipt.json",
+        "sha256": "e90316a77e4d81acaa794ffc2662a74e88526b746051441a603e7997582594fd",
+        "generated_at": "2026-09-03T14:54:27.041Z",
+        "command": "node scripts/release/RunReleaseSuite.mjs mainnet"
+    },
+    "inputs": {
+        "releaseAttestationPolicy": "3f6206bbd84bdd1336dea90b133f3aa934a6a1758919ea163071dc09930a3b13",
+        "audit": "f6faf4f37bcdc29a5339bc61079e75f82d4d77b84d0b2067ef56f8f679ab6fef",
+        "ceremonyToolingDelta": "3d8f688065271adf552ebab186ab3d2e8238844a8ecdb9fa3e3d5d559be78c79",
+        "auditManifest": "001f6bafda0cbf951c8520512b6270e5e37a9c455f776ed5d5a76d716fffd320",
+        "auditProvenance": "38f688ff7b3f55b2f98d5378d57914ef783c3cd2af74b48a4adbb69f565536c2",
+        "auditRemediationLedgerA26SOL1": "a1f99df026ecb191abcc7e848d07fcd17fa9f00b93a1070b39fcd954ee6f425b",
+        "auditRemediationLedgerA26SOL2": "5d28747562c753e93db0a4e428094d12347dc09b4355182c6b02bb980867e560",
+        "auditPostAuditFindings": "6713fb93c5314f4e8a8eff58d9c66859458ad5cacf1957bb257fb41b2b16a9f3",
+        "generatedArtifacts": "7e3f0186cf93aa166cd64740ebc56afe26c7a73be7f5f39a87a13cfc3ce38d8d",
+        "issuedTokenLaunch": "6d89da8748f17ef2cd9b32f5d3448d61337a7473e0b4c3f7bcbdf247a14cc960",
+        "license": "8b58a36c258a4c3ce7f02a2984340514d06c6401bfd9e9f0f8d346cfde2ac617",
+        "selectedBuildProfile": "c4feef50e97d470f601e54c28f2135700d12f87b7a77167c2f797a2283841b65",
+        "selectedNetworkIdentity": "fca896c9c1508183eb9f0ddb3f7704236dff3b0eec789d1c75a331393e0b924f",
+        "selectedRuntimeTemplate": "ffaf410ddb8f0124c7e1e83d2bb9340a8ecd6793965d11a8c7fc3b18ba2552ea",
+        "ceremonyPlanTemplate": "6bc937861dadda1fa731d6abd2ce02dcae986e74dd0db887660c9bd3de0b76e0",
+        "ceremonyActivationPlanTemplate": "2e0ab4f0f042f51f45767a7c9ca1b07e649fc8c7bd3330474fe327f93463fc7f",
+        "releaseReadiness": "53d5386fa436b03ca7e1801b797e4b70333778b862edd6279a963d3d8b63642d",
+        "securityMetadata": "f62e6b1c1c833ff501653cfacf440bddbe05baaeafcdc623252bd7b3f8a5d457",
+        "canonicalIdl": "8a0bf05c739af32cb15dfec02be5680b9e28813185afebd0f90b4237019e1002",
+        "formalVerificationResults": "a62087008f74a6b1ab9be6c86b9861b0ab0a109a0ee3b2acb2767857f9da31e9",
+        "formalVerificationReadme": "e7574f4b0fedb1841a8a6aef7e35e4e0f3f658c5dd469cee8461f37648a4a551"
+    },
+    "test_suites": {
+        "rust_workspace": true,
+        "typescript_unit": true,
+        "litesvm_e2e": true,
+        "cross_chain_local": true,
+        "generated_client": true,
+        "alignment": true,
+        "state_safety": true,
+        "fv_validity": true,
+        "fv_model_parity": true,
+        "fv_remediation_parity": true,
+        "fv_regeneration": true,
+        "fv_readiness": true
+    },
+    "ci": {
+        "provider": "local",
+        "run_id": "chancery-v1.0.1",
+        "run_attempt": "1",
+        "workflow_ref": "local-release/mainnet"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "schema_version": 1,
+    "hash_algorithm": "sha256",
+    "program_identity": "mainnet",
+    "sbf_target_cluster": "mainnet-beta",
+    "production_release": true,
+    "embed_metadata": true,
+    "source_hash": "4274b791d3f644aa2c3eb4e33ac13c8c1954546426011ea678dcec0cd2eeee1e",
+    "build_profile_path": "config/builds/mainnet.json",
+    "build_profile_sha256": "70d34e7595f84e2405b65b01f3528b5138db4309ee71908a7c2bc384b9dad9f3",
+    "source_provenance_path": ".release/source-provenance.json",
+    "source_provenance_sha256": "b949827cdd32d912b8f0f7c3e0506dfc5280eadc56317610c8b3eb4afc133aea",
+    "artifact_path": "target/deploy/chancery.so",
+    "artifact_sha256": "1460e69a8e0330a67d73556e6c7690a1b449d54e7e1c3f3f6ab638768c714830"
+}

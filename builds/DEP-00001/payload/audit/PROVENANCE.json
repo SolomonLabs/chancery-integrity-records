@@ -1,0 +1,611 @@
+{
+    "schema_version": 3,
+    "generated_at_utc": "2026-07-30T16:56:18.928Z",
+    "audit_repository": "accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1",
+    "assessment": {
+        "total_exported_records": 73,
+        "closed_actionable_findings": 69,
+        "open_tracker_or_general_note_records": 4,
+        "closed_findings_fixed_or_strengthened_by_source_review": 69,
+        "incomplete_remediations_remaining": 0,
+        "confirmed_reversions": 0,
+        "basis": [
+            "byte-preserved Accretion issue and comment exports",
+            "complete audit-directory checksum inventory from canonical Git blobs",
+            "closed-record source and regression-evidence validation",
+            "deterministic prospective-index or committed-HEAD source-tree digest excluding generated audit outputs and release-runtime source provenance"
+        ],
+        "execution_boundary": "Source-level audit closure does not replace the pinned Rust, SBF, LiteSVM, TypeScript, QED, Lean, release-attestation, live-RPC, and authority-ceremony executions required before production."
+    },
+    "input_artifacts": [
+        {
+            "name": "chancery-main.zip",
+            "sha256": "dd2e899bd34515586204b2c6ebda0bb35f8ee552357b923d6c5e5f41050cf760",
+            "role": "review-session export of the audited baseline",
+            "git_tree_commit": "d8c0c5dc2b4d33e9e50ad26692733ec144d77a42",
+            "in_source_control": false
+        },
+        {
+            "name": "issues(1).json",
+            "repository_path": "audits/accretion/issues.json",
+            "sha256": "5b9944afe57fac6db12a48b648ca412b579429ad20193d9d6027691f44fcc4c5",
+            "role": "byte-preserved Accretion issue export"
+        },
+        {
+            "name": "comments(1).json",
+            "repository_path": "audits/accretion/comments.json",
+            "sha256": "014e0e23370bd1fb0fed821166d666b599344fdfd22c693d65f6dfa1c850b35d",
+            "role": "byte-preserved Accretion comment export"
+        }
+    ],
+    "current_evidence": [
+        {
+            "path": ".gitattributes",
+            "sha256": "861f762f732f48e4623d02525abacb78d213595b502fe9d20d6e0fd1883ca61c",
+            "size_bytes": 1783
+        },
+        {
+            "path": ".release/README.md",
+            "sha256": "b8d277fbf268da22ffa6b525993a6662684179af5d6b1a856df90e052f57a5a2",
+            "size_bytes": 2260
+        },
+        {
+            "path": "config/release-artifact-attestation-policy.json",
+            "sha256": "88bc9101250152749face943f730ac15d8838070134287e1579a5a756b1171e0",
+            "size_bytes": 1745
+        },
+        {
+            "path": "config/mainnet-plan.example.json",
+            "sha256": "8136ca62648dec977578d3c2f3db87deb33f28c3463e6c85055b7982c899a2a6",
+            "size_bytes": 10879
+        },
+        {
+            "path": "audits/REMEDIATION_LEDGER.json",
+            "sha256": "eb9a4977e2cf2f12f45e658a13281cc0f7b22b92c1ed2acb3ee1448eefedc21c",
+            "size_bytes": 84450
+        },
+        {
+            "path": "docs/AUDIT.md",
+            "sha256": "45adbc5e5b927970b5679c458e377f0d113e4e9294f8b699fbd290b315e24108",
+            "size_bytes": 11960
+        },
+        {
+            "path": "docs/deployment/LOCAL_RELEASE_CEREMONY.md",
+            "sha256": "b9a13d8a50fedc65b03d93eb65c7ce89a564052600f0c8d91ebdc6c71ac6388e",
+            "size_bytes": 22551
+        },
+        {
+            "path": "docs/deployment/SQUADS_V4_OWNER_HANDOFF.md",
+            "sha256": "6d38241a9a4f3c1ca716cee6bdc100b742acf213733eee46818a526e21f4437d",
+            "size_bytes": 13340
+        },
+        {
+            "path": "docs/reviews/2026-07-18-remediation-review.md",
+            "sha256": "a0536e00134586771975d74e00da3efef40ff878cfd361bf56d9f14bba7e48d1",
+            "size_bytes": 14463
+        },
+        {
+            "path": "docs/testing/SOURCE_REVIEW_AND_VALIDATION.md",
+            "sha256": "391345cce7ce40355d62c061be741c28406b38c29b50d9a1e3f2f55909f58bf4",
+            "size_bytes": 14695
+        },
+        {
+            "path": "package.json",
+            "sha256": "e22ead5a5ae21a0bcb6e5f1f2339f51707f29810bc73f4f963dccf19b126f84c",
+            "size_bytes": 37233
+        },
+        {
+            "path": "programs/chancery/src/modules/cross_chain/instructions/reclaim_expired_outbound.rs",
+            "sha256": "58bc355981bbeec93edd380beda1745ddf661bac6abe07f89ec617ae6ccd7fb0",
+            "size_bytes": 34308
+        },
+        {
+            "path": "programs/chancery/src/modules/cross_chain/instructions/update_remote_domain_policy.rs",
+            "sha256": "959b00d93b7b3abb74292c125a1c207e1af69b6aba20cd2aaa43e4fd954bdb17",
+            "size_bytes": 17010
+        },
+        {
+            "path": "programs/chancery/src/modules/cross_chain/state/outbound_reclaim_record.rs",
+            "sha256": "3386d73a2edb0fee955ad3c491460baf050de041f76028667f1bd2d00b3fc954",
+            "size_bytes": 9093
+        },
+        {
+            "path": "programs/chancery/src/modules/evidence/emit/cross_chain.rs",
+            "sha256": "1ccdd7fada3d514f95ad8fdf927012d67e3b5d800ede3a3e4ee1380916f2f86a",
+            "size_bytes": 20536
+        },
+        {
+            "path": "programs/chancery/src/modules/issuance/instructions/verify_issued_token_deployment.rs",
+            "sha256": "1900b20e621489d2540a3e181898fadacbe434f32dbffd8346c360dfd19b5832",
+            "size_bytes": 13943
+        },
+        {
+            "path": "programs/chancery/src/modules/limits/state/usage_window.rs",
+            "sha256": "c2fb53809ce63235460e1ea43dd09e6d5c7d91459d0282e447336fc17e0171a2",
+            "size_bytes": 27618
+        },
+        {
+            "path": "programs/chancery/src/state_loader.rs",
+            "sha256": "733bd8df059fa0e322fa56e732f4ea077b17f7939ca072370164516a0fb9d282",
+            "size_bytes": 10402
+        },
+        {
+            "path": "scripts/audit/AuditEvidence.mjs",
+            "sha256": "0247b4280e195a7b1a0df244bcbf32fecf86d763380aac046b1ffdff92ded500",
+            "size_bytes": 17653
+        },
+        {
+            "path": "scripts/audit/AuditEvidenceConfig.mjs",
+            "sha256": "55e89a2963eb351874828d01aa2e4296d2d64b6f559758c184c9bcfbf66b3e9f",
+            "size_bytes": 7851
+        },
+        {
+            "path": "scripts/audit/ValidateAuditEvidence.mjs",
+            "sha256": "5d0147ead7683c821b696abf253563f1b0c233f209bcb93f8cdd127800e4f5c8",
+            "size_bytes": 760
+        },
+        {
+            "path": "scripts/core/ArchivePathPolicy.mjs",
+            "sha256": "279e4ca888e91256d2ce443bc188762da4a3af98e531691ce993b1d761414742",
+            "size_bytes": 2594
+        },
+        {
+            "path": "scripts/core/ChecksumEvidence.mjs",
+            "sha256": "4996cad64d80fa9e81832e58cec3c104563317094b4aaa97678e29a66328aef9",
+            "size_bytes": 3090
+        },
+        {
+            "path": "scripts/core/CommandRunner.mjs",
+            "sha256": "48ab740a8a214a9ca2de701aa6049cf8546f0e38535f200b98b6f60022224e9f",
+            "size_bytes": 1126
+        },
+        {
+            "path": "scripts/core/Ed25519.mjs",
+            "sha256": "bf1f123737fa902edea233b8c4d43156e90d6b19e663f968e6448b1b6bb64bfd",
+            "size_bytes": 7437
+        },
+        {
+            "path": "scripts/core/FileSystem.mjs",
+            "sha256": "c59f587e50075b080645835272d4f56249adeedd73b41588113d2925513db741",
+            "size_bytes": 7100
+        },
+        {
+            "path": "scripts/core/GitContent.mjs",
+            "sha256": "42963085eaa8c7c5a19b840b41be835e166eb80e1ece2ef769d38de06f9c5ac8",
+            "size_bytes": 11711
+        },
+        {
+            "path": "scripts/core/NetworkIdentity.mjs",
+            "sha256": "9dd2dd593c7de9cfb9249b610111cc4ad1e63f85fff30e2361463c943ccc0ac3",
+            "size_bytes": 2997
+        },
+        {
+            "path": "scripts/core/ProcessEnvironment.mjs",
+            "sha256": "def67aeb7f6b422e9cf15483cc7e09210b207d3ac0d49b87220774d3cfe98df3",
+            "size_bytes": 3466
+        },
+        {
+            "path": "scripts/core/ReleaseControl.mjs",
+            "sha256": "9ea66281b367e89fcb79c21b6e54b4b719158c1399111a765fdc40ade35a16f0",
+            "size_bytes": 2967
+        },
+        {
+            "path": "scripts/core/Ordering.ts",
+            "sha256": "616abdfaa593bd1b39f87540d0b4ea2bccf9f10b95875c5e97b25a622ea909aa",
+            "size_bytes": 160
+        },
+        {
+            "path": "scripts/core/PublicKeyUtil.ts",
+            "sha256": "d9d7fc07ca59ed3eb96039caff45738201317b41371fa5998d9aed57af6b6f3a",
+            "size_bytes": 2056
+        },
+        {
+            "path": "scripts/core/RepositoryCli.mjs",
+            "sha256": "4f342f5e463fd098bedaf67c2e158581f820d4fc42d3e4f14bd24fb6a34db72c",
+            "size_bytes": 3722
+        },
+        {
+            "path": "scripts/core/RepositoryOutputs.mjs",
+            "sha256": "bffed45cd9108f90c140ca22eafe8f87312e16d1ba35be64b02973f49850bcfb",
+            "size_bytes": 390
+        },
+        {
+            "path": "scripts/core/ScriptValueAssertions.ts",
+            "sha256": "b10c2d0dc978fc9c6b5e3c4f0eace1be60beb7bbf15c86354dc2a137d373f631",
+            "size_bytes": 952
+        },
+        {
+            "path": "scripts/core/SolanaKeypairFile.mjs",
+            "sha256": "ef2ec68184d49c1c49f8b285fd009a174618fcba4c4d99208b2666375d7da1cd",
+            "size_bytes": 5062
+        },
+        {
+            "path": "scripts/core/StrictJson.mjs",
+            "sha256": "677d99c8551dc8efd73672ff24f9e785ac9b923942628733f0e8de2f84a6568c",
+            "size_bytes": 6620
+        },
+        {
+            "path": "scripts/core/Validation.mjs",
+            "sha256": "7eafe716b838fad2b633ac1c9e74a628de87d553a2897dd5fac5f88304c2f95a",
+            "size_bytes": 3601
+        },
+        {
+            "path": "scripts/deployment/PrepareMainnetWorkspace.mjs",
+            "sha256": "4ac32a83c019cba592b370fa3bfa5e5ae93a16360ed83ed6b826fa51f670b844",
+            "size_bytes": 2051
+        },
+        {
+            "path": "scripts/deployment/lib/InputValidation.ts",
+            "sha256": "5814a9a0f5c042e882373e687cd6db662cec681134e0da2de710ffdb3c3e5646",
+            "size_bytes": 1201
+        },
+        {
+            "path": "scripts/deployment/lib/ceremonyGateBindings.ts",
+            "sha256": "cbe5781b2242dbcee853c06a92187abe39fa9185c44a48bf82467f85d7bb63ad",
+            "size_bytes": 30630
+        },
+        {
+            "path": "scripts/deployment/lib/deploymentBatch.ts",
+            "sha256": "6a8688510f3ca92dbaddd0004450b8f6503429d144303474aa75bddc3b576b83",
+            "size_bytes": 99965
+        },
+        {
+            "path": "scripts/deployment/lib/mainnetAuthorityApproval.ts",
+            "sha256": "9dee164c5b82ad71a6f84b57a5eb6c61b9329bc4009f1413742c95970b50bab7",
+            "size_bytes": 10899
+        },
+        {
+            "path": "scripts/deployment/lib/programAuthorityControl.ts",
+            "sha256": "1a95c4188587b92c4d979696b31476a9152621ff46f63701e878f1a3b0920da6",
+            "size_bytes": 32965
+        },
+        {
+            "path": "scripts/deployment/lib/mainnetPlan.ts",
+            "sha256": "eaae1b1620e4aeea0f9b4fcccf712a9b23f9c75f751ce8531c5fbcac968d62c9",
+            "size_bytes": 46875
+        },
+        {
+            "path": "scripts/deployment/lib/squadsV4.ts",
+            "sha256": "ed6d07ac5e046d1b6bfd182518046cd017c322fe20b5367149da01808d043f5f",
+            "size_bytes": 86366
+        },
+        {
+            "path": "scripts/deployment/lib/squadsV4AuthorityTransaction.ts",
+            "sha256": "8892130ba05131b48c8d47cc89b115788f57615342e0b4e91362b75b62d2c223",
+            "size_bytes": 52689
+        },
+        {
+            "path": "scripts/evidence/ReleaseArtifactAttestation.mjs",
+            "sha256": "5d50247fcca20147c2feb2109e3981731fa2a994c1457c2c7a470f647ae382aa",
+            "size_bytes": 25876
+        },
+        {
+            "path": "scripts/evidence/ReleaseArtifactAttestation.d.mts",
+            "sha256": "a9d574860acb65ec70ece6a87bdf795bd837e0d00b19d88cc19f328f922f8ac6",
+            "size_bytes": 4849
+        },
+        {
+            "path": "scripts/evidence/WriteReleaseArtifactAttestation.mjs",
+            "sha256": "593d89eafc0409d6e4f4f9538053d92845c3bda25917ecff9ef1ea7683ff8b2d",
+            "size_bytes": 1249
+        },
+        {
+            "path": "scripts/evidence/ValidateReleaseArtifactAttestation.mjs",
+            "sha256": "6387b5b9b9fd9e653a2bcde13e5803e73bb2f50e6a68a2b216517713ccf531cf",
+            "size_bytes": 906
+        },
+        {
+            "path": "scripts/release/InitializeReleaseSigner.mjs",
+            "sha256": "d6bceeed817b2f918797e343a3a0008b812d23b7f7541f371db7181609f3a030",
+            "size_bytes": 2584
+        },
+        {
+            "path": "scripts/release/RunLocalProductionRelease.mjs",
+            "sha256": "a50b96c0e56cbb9cbdd47b1bb4495aba8a6193735140b744f7b81de404ed4224",
+            "size_bytes": 2294
+        },
+        {
+            "path": "scripts/release/RequireLiveDevnetEnabled.mjs",
+            "sha256": "b77ff6258c1e65c2441dc7a811ba706f8066bcf7b7e9a775eb10f2e5d79fd373",
+            "size_bytes": 1014
+        },
+        {
+            "path": "scripts/evidence/EvidenceSchema.mjs",
+            "sha256": "f00c8f96588a24e7b3d546d21d1a484fbd46ca5ca2d7353f092b9c1c9ac4e982",
+            "size_bytes": 5246
+        },
+        {
+            "path": "scripts/evidence/GeneratedArtifactInventory.mjs",
+            "sha256": "0ca509307cc922d523043fcb3c5cb3f3ae20b098e33d22f72b444d7ebdbf8388",
+            "size_bytes": 1696
+        },
+        {
+            "path": "scripts/evidence/ReleaseEvidence.mjs",
+            "sha256": "23d0bb5d9560fbc1737891555e01a7643e691fee5191956f325bf109d424f64d",
+            "size_bytes": 18154
+        },
+        {
+            "path": "scripts/evidence/ReleaseTestReceipt.mjs",
+            "sha256": "19fa4877fc75abc2ca2015c6c489cf4b2055b94ab3273c2f0cb8a5ae62a6687d",
+            "size_bytes": 11082
+        },
+        {
+            "path": "scripts/evidence/SbfArtifactManifest.mjs",
+            "sha256": "2eb1c224a527290f9f72d9f15365b380c657b468079210f9a7110fc930ef04a9",
+            "size_bytes": 13404
+        },
+        {
+            "path": "scripts/evidence/WriteGeneratedArtifactManifest.mjs",
+            "sha256": "4ca483af75d112c12b8b1b84eedb688d7528a061e472973e57cdfa9dc58e4cb3",
+            "size_bytes": 916
+        },
+        {
+            "path": "scripts/formal_verification/FormalVerificationGate.mjs",
+            "sha256": "05a8cd01aec03a02e3ba43e32e7c0afee7008d8a9e3bd62ed0353972049334b5",
+            "size_bytes": 5003
+        },
+        {
+            "path": "scripts/mainnet/FinalizeProgramUpgradeAuthority.ts",
+            "sha256": "19faff3f1504b0954029f941f2d9fee73b1d0a950b31609b4f286067ee6273d2",
+            "size_bytes": 47002
+        },
+        {
+            "path": "scripts/mainnet/InspectSquadsV4Owner.ts",
+            "sha256": "f60020259f2753399ffbdb81f2a75165b8932def5517b7ef7c20b3df866f95c9",
+            "size_bytes": 10182
+        },
+        {
+            "path": "scripts/mainnet/MainnetAuthorityCeremony.ts",
+            "sha256": "ae126549ac11508c9f871299ccb49178a019b8ee56c1de1d7678a0b85d2b4905",
+            "size_bytes": 55059
+        },
+        {
+            "path": "scripts/mainnet/MainnetFinalizeAuthorities.ts",
+            "sha256": "495afa8094d1e6c826e745198d27b8ff0c481c41a23114d26370f99814aaa2ec",
+            "size_bytes": 2290
+        },
+        {
+            "path": "scripts/mainnet/MainnetFinalizeProgramData.ts",
+            "sha256": "af3e950a1de9f8b717d5c272a616ef26a89abe33f6084f9829943c1e7100d831",
+            "size_bytes": 1875
+        },
+        {
+            "path": "scripts/mainnet/MainnetPreflight.ts",
+            "sha256": "c39089704c279e2d9fea20ac06cce5a780b206eaa15cfd774209c0b51ab67ef2",
+            "size_bytes": 21844
+        },
+        {
+            "path": "scripts/mainnet/SquadsV4AuthorityTransaction.ts",
+            "sha256": "1a2ed0a29d5b6023ab09609f1bd3705e127c68ee72ce1c435c05e383df2a1dd7",
+            "size_bytes": 3756
+        },
+        {
+            "path": "scripts/mainnet/VerifyMainnetDeployment.ts",
+            "sha256": "a89631649a29386e05ffc08b24951b770d5e12bca1cc879401435e79a48eaf4f",
+            "size_bytes": 46200
+        },
+        {
+            "path": "scripts/provenance/RepositoryProvenance.mjs",
+            "sha256": "78990799e309fef71cf1592885a07e76c6e104e635c5455c3ce5315bbd565e14",
+            "size_bytes": 1510
+        },
+        {
+            "path": "scripts/provenance/SourceProvenance.mjs",
+            "sha256": "e05957b9da2babcb937fa4f4e0b52f95db073c948b47a69618f3f3f3978445f0",
+            "size_bytes": 6371
+        },
+        {
+            "path": "scripts/provenance/ValidateProductionSourceTree.mjs",
+            "sha256": "3d09143f442115dccd987be6b62c7d4e62c95109e31c607e4f2fdb7b36e62e8f",
+            "size_bytes": 2159
+        },
+        {
+            "path": "scripts/provenance/ValidateRepositoryProvenance.mjs",
+            "sha256": "a936cd1a5c58f89602f315a0d3ed5b23c22b92383200dbb4d01bd1b5a196faaa",
+            "size_bytes": 958
+        },
+        {
+            "path": "scripts/provenance/WriteLocalSourceProvenance.mjs",
+            "sha256": "79ef9e8a9c6e9a62c01d2032a2ad3706632094b17df7b5c9da0b0f553c2d1d8c",
+            "size_bytes": 1810
+        },
+        {
+            "path": "scripts/provenance/WriteProductionSourceProvenance.mjs",
+            "sha256": "6d50d453add3b3379fa044022119d2b96232ed31d0e80eadee06bd06e77eee4a",
+            "size_bytes": 4337
+        },
+        {
+            "path": "scripts/provenance/WriteRepositoryProvenance.mjs",
+            "sha256": "fa3b7c9f115f7d721dfe4a8543fb77a9a6e367b7f9b4137804897e4642482406",
+            "size_bytes": 1436
+        },
+        {
+            "path": "scripts/README.md",
+            "sha256": "3274dfe5644cf0eda5a46dedcaa0b8bc9b6f7dae38a54ba8b20a0961f4d4b9b3",
+            "size_bytes": 6054
+        },
+        {
+            "path": "scripts/release/IssuedTokenLaunchConfig.mjs",
+            "sha256": "d2cc0de156544fb3a8618a0978eb79bb16774905aeffb7a462a21813bd95fe34",
+            "size_bytes": 7033
+        },
+        {
+            "path": "scripts/release/RunLocalE2E.mjs",
+            "sha256": "1b68acb3e5d1eb5c0d8e9cc1c29fef8d2b722edfb3de89ff8b0f8d7668b68de6",
+            "size_bytes": 6308
+        },
+        {
+            "path": "scripts/release/RunReleaseSuite.mjs",
+            "sha256": "f3e8995efc8a33fe15535cf3ca523cb10d91240c1d113dc529425fd058d4bcd9",
+            "size_bytes": 9696
+        },
+        {
+            "path": "scripts/release/SelectNetworkIdentity.mjs",
+            "sha256": "e5c7520fa63817221e012aaf8b1a19926de38f328f84ebd02373e33b500ef94f",
+            "size_bytes": 6209
+        },
+        {
+            "path": "scripts/validation/ValidateAlignment.mjs",
+            "sha256": "806f9201e31282238631873a75ed38968cafda32c1c3ad880d90be3cf3bc9d9f",
+            "size_bytes": 55486
+        },
+        {
+            "path": "scripts/validation/ValidateArchiveHygiene.mjs",
+            "sha256": "053d775234eb9ebb604b65cdb737479ce386487539988caac1a329356ff6bedd",
+            "size_bytes": 8957
+        },
+        {
+            "path": "scripts/validation/ValidateAssuranceSurfaceCounts.mjs",
+            "sha256": "268ffb2eb39760120a8d368e5eeff8e3cf4b75c1605b806d6d965d89959a1296",
+            "size_bytes": 8718
+        },
+        {
+            "path": "scripts/validation/ValidateGeneratedTreeClean.mjs",
+            "sha256": "2b3472c9af4aa028a80d342f5821ca4eac0b3249dfba67fafea4e86cfb44541e",
+            "size_bytes": 4361
+        },
+        {
+            "path": "scripts/validation/ValidateMainnetRuntimeEvidence.mjs",
+            "sha256": "92eac126906b31b04011bc0803ab56b0465aef517ac1f583ae58cef2ff31dd5b",
+            "size_bytes": 234077
+        },
+        {
+            "path": "scripts/validation/ValidateNetworkIdentity.mjs",
+            "sha256": "bcadc14f078f35d82c227700fcc78aafcebe085210c258633c52b678552e969d",
+            "size_bytes": 10137
+        },
+        {
+            "path": "scripts/validation/ValidateNoEnvironmentConfiguration.mjs",
+            "sha256": "580db49220a7407db765b59edbe3f2f5a2e68921d05355efb87e414c401e7b83",
+            "size_bytes": 4739
+        },
+        {
+            "path": "scripts/validation/ValidateReleaseReadiness.mjs",
+            "sha256": "76fd2bb515d53d224cf05f770faf225a350180bb41221a7a5ad3c497ec2fb1a1",
+            "size_bytes": 5484
+        },
+        {
+            "path": "tests/cross_chain/cross_chain_attestation_merkle.json",
+            "sha256": "e35b36aea37edbc1b77ec021831d2f8f81014790852f908cda989bf1bc1e5a37",
+            "size_bytes": 1263
+        },
+        {
+            "path": "tests/cross_chain/cross_chain_merkle.test.ts",
+            "sha256": "7658bff1684a82a937ca4d390730c2b84947cd5fa2dcc80f46a12395a3061024",
+            "size_bytes": 7245
+        },
+        {
+            "path": "tests/e2e/23_module_admin_only_gate.test.ts",
+            "sha256": "cd6927bdeb8cfeacfb6e1dddbe76c40e7891c94169fe7da9492d0b667700ae49",
+            "size_bytes": 7814
+        },
+        {
+            "path": "tests/e2e/36_cross_chain_expiry_reclaim.test.ts",
+            "sha256": "b3fd46639b6e003bf779317fcfe2fdabf1b3853fccf6dd5556343f0fb551cfa5",
+            "size_bytes": 66232
+        },
+        {
+            "path": "tests/unit/deployment_batch.test.ts",
+            "sha256": "484dcfc9d1301c2559462f080b769c7c9c2643ffe01d1a8134207081e8b228c9",
+            "size_bytes": 23087
+        },
+        {
+            "path": "tests/unit/evidence_schema_refactor.test.mjs",
+            "sha256": "e471ecd10f1242f3505e9016d3f125665e71636121ad9fa6238e0c97ae37206a",
+            "size_bytes": 7620
+        },
+        {
+            "path": "tests/unit/formal_verification_pipeline.test.ts",
+            "sha256": "6f4ae15dcfa80a185cbe99b77c7010fbc2b90c3e4bf627cd9beec3b839afb79e",
+            "size_bytes": 15717
+        },
+        {
+            "path": "tests/unit/local_e2e_profile.test.ts",
+            "sha256": "05fcdca1e10ca3b5ab3753b863949b61ade0473a5584fbb107b4d32f65df82f6",
+            "size_bytes": 6936
+        },
+        {
+            "path": "tests/unit/mainnet_authority_approval.test.ts",
+            "sha256": "15e89c5c211666c8ff3afc0ad2471ff147ed3bcb078c52f064433c44ab127530",
+            "size_bytes": 6904
+        },
+        {
+            "path": "tests/unit/mainnet_plan.test.ts",
+            "sha256": "4ce1b07396efe840e36526a4a5ec859c2a4cdc7e8cc213f0ede2363e07283b05",
+            "size_bytes": 11273
+        },
+        {
+            "path": "tests/unit/network_identity_separation.test.ts",
+            "sha256": "c2e7f411f43dc1abcbddbd7c952b92a4eb99e57be792e628da4b7573e8415125",
+            "size_bytes": 2897
+        },
+        {
+            "path": "tests/unit/prelaunch_release_gates.test.ts",
+            "sha256": "e2b6fe0b59f8e4d3612d81badcbc0d1f46618cc65c9e315d21f1569d0d919cab",
+            "size_bytes": 6628
+        },
+        {
+            "path": "tests/unit/preproduction_assurance_regressions.test.ts",
+            "sha256": "44211fe81ed7f1bfaf8b080001c06cc7500cda76cf4d4904003cf4cb547230e4",
+            "size_bytes": 21486
+        },
+        {
+            "path": "tests/unit/program_authority_control.test.ts",
+            "sha256": "e21438ab6042b869648b787190ec348fed3504d9315fbe09999fdb4ead8ac23b",
+            "size_bytes": 3279
+        },
+        {
+            "path": "tests/unit/sbf_artifact_manifest.test.ts",
+            "sha256": "c190c28b384df74df90c675109514c0df8db4fdc59e611d375cf6acfd67da6d5",
+            "size_bytes": 12012
+        },
+        {
+            "path": "tests/unit/script_architecture_refactor.test.mjs",
+            "sha256": "a472e011e06f851cb15e2c74855c842b589d5b17b212792e64a9f4db848bd6de",
+            "size_bytes": 6303
+        },
+        {
+            "path": "tests/unit/provenance_pipeline.test.mjs",
+            "sha256": "09c7ce4dad8e698fde27a07e6198e6807b28d09e086044e04b5840c7628a23dd",
+            "size_bytes": 14424
+        },
+        {
+            "path": "tests/unit/release_artifact_attestation.test.mjs",
+            "sha256": "1dc703636486e7c7f32f99192ef8085175b6d29be7c90da8ffac2dff0e60df98",
+            "size_bytes": 5908
+        },
+        {
+            "path": "tests/unit/release_runtime_hardening.test.mjs",
+            "sha256": "8ac242f65527b071dfb9cb391dcb0e49c09adcca4f9fe376dc1af4176170c7cf",
+            "size_bytes": 8622
+        },
+        {
+            "path": "tests/unit/source_provenance_writer.test.mjs",
+            "sha256": "c128fc6f4ac5006e1efc739ef998cda81ff8f74d5bd6438cd20a1bcfdc7a331f",
+            "size_bytes": 5088
+        },
+        {
+            "path": "tests/unit/squads_v4_multisig.test.ts",
+            "sha256": "cdc22173414ddb99bae455326bdce2fcbf14b753d0578e8b5bc99b819cfad336",
+            "size_bytes": 37973
+        },
+        {
+            "path": "tests/unit/squads_v4_multisig_source.test.mjs",
+            "sha256": "dc4e61f16fbd28e60ea52c64ca2f1a40a746c330fbfa42850cff268390385964",
+            "size_bytes": 16599
+        },
+        {
+            "path": "vendor/squads-v4/package.json",
+            "sha256": "18e55b6c3e650c74f45c182988c154c62a5d699758c7be9883f0613eda86f062",
+            "size_bytes": 206
+        }
+    ],
+    "manifest": "audits/MANIFEST.sha256",
+    "manifest_sha256": "4b2b9ff300856ee311b365d7f33ca1c7f2125ed012f360218f3194ff044acd76",
+    "assessed_tree": {
+        "binding": "sha256-of-sorted-sha256-manifest-v1",
+        "source_tree_sha256": "6dd07e397ed211b24d9060bdd614cfe424fb4aa79640bf348ba8756569dc7c9a",
+        "included_file_count": 882
+    },
+    "revision_note": "Audit evidence regenerated from canonical Git index or clean committed HEAD blobs after replacing hosted release assumptions with a local clean-commit production runner and exact offline Ed25519 subject attestation; separating tracked pending formal status from machine-generated release results; enforcing independent RPC provider identities and HTTPS ceremony endpoints; binding the attestation digest into preflight and every downstream ceremony gate; rejecting devnet aggregate writes until live execution is explicitly enabled; hardening Upgradeable Loader state-tag and executable checks; protecting staging, mainnet, and release-private runtime paths; adding local workspace preparation; retaining prospective-index and committed-HEAD provenance validation; and integrating a checksum-bound Squads v4 client with four independent role multisigs, exact 3-of-5/3-of-5/1-of-5/1-of-5 thresholds, a Squads timelock only for ProgramData, dual-RPC policy verification, resumable proposal execution, and a vault control proof before the irreversible ProgramData authority transfer. Runtime, SBF, LiteSVM, formal proof, release-receipt, vendor-source, authorised legal, live Squads-account, and authority-ceremony evidence remain independently freshness-gated."
+}

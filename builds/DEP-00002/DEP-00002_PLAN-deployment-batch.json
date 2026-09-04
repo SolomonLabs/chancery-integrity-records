@@ -1,0 +1,332 @@
+{
+    "schema": "deployment-release-batch-plan",
+    "schema_version": 1,
+    "batch_id": "DEP-00002",
+    "record_id": "DEP-00002",
+    "record_slug": "chancery-mainnet-program-upgrade-v1-0-1",
+    "sequence": 2,
+    "batch_kind": "program_upgrade",
+    "title": "Chancery Mainnet Program Upgrade v1.0.1 and Release Batch",
+    "network": "mainnet",
+    "cluster": "mainnet-beta",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "expected_deployer_public_key": "Auth1vhLrYyx3wELRP21HJMdER9AEZQvm7enNKRnTpq8",
+    "source_release": "chancery-v1.0.1",
+    "source_revision": "0dafa95d1aded954de098208f0f515d436aa496c",
+    "final_execution_evidence_path": ".mainnet/upgrade-records/v1.0.1/upgrade-v1.0.1/releases/2RKLV7iXyCUHVrfWxABeARcjukHV6W7qxED1WSRvY3PoeVyNxuEniPThwcACsQ7Gc3eGVugBRKJNrYpw21RM7qCU.json",
+    "previous_batch": {
+        "record_id": "DEP-00001",
+        "directory_name": "DEP-00001-chancery-mainnet-initial-deployment",
+        "manifest_sha256": "8514399a778535c47a6cff2fde5e980b97fa507e78bc2b7c45dbd8485d380353",
+        "attestation_sha256": "0b602ef5f8c6a94cac3f2f7f6a81a0dccc222a99c170aec84d9a83b6441eda44",
+        "verification_sha256": "50b2767d2b7fa366e9aabfddf8bfe53550df8b2837ffe1d5022ea66c54dd4ad7"
+    },
+    "artifact_bindings": [
+        {
+            "source_path": ".mainnet/deployment-batch-plan.json.sha256",
+            "archive_path": "payload/deployment/deployment-batch-plan.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "batch-plan",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/deployment-batch-preparation.json",
+            "archive_path": "payload/deployment/deployment-batch-preparation.json",
+            "artifact_type": "deployment-batch-preparation",
+            "stage": "preflight",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/deployment-batch-preparation.json.sha256",
+            "archive_path": "payload/deployment/deployment-batch-preparation.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "preflight",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".release/source-provenance.json",
+            "archive_path": "payload/release/source-provenance.json",
+            "artifact_type": "source-provenance",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "artifacts/release-test-receipt.json",
+            "archive_path": "payload/release/release-test-receipt.json",
+            "artifact_type": "release-test-receipt",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "artifacts/release-test-receipt.sha256",
+            "archive_path": "payload/release/release-test-receipt.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "release",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": "artifacts/release-evidence.json",
+            "archive_path": "payload/release/release-evidence.json",
+            "artifact_type": "release-evidence",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "artifacts/release-evidence.sha256",
+            "archive_path": "payload/release/release-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "release",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": "artifacts/release-artifact-attestation.json",
+            "archive_path": "payload/release/release-artifact-attestation.json",
+            "artifact_type": "release-artifact-attestation",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "hash_only",
+            "required": true
+        },
+        {
+            "source_path": "artifacts/release-artifact-attestation.sha256",
+            "archive_path": "payload/release/release-artifact-attestation.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "release",
+            "media_type": "text/plain",
+            "report_detail": "summary",
+            "required": true
+        },
+        {
+            "source_path": "artifacts/sbf-artifact.json",
+            "archive_path": "payload/release/sbf-artifact.json",
+            "artifact_type": "sbf-artifact-manifest",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/upgrade-v1.0.1/artifacts/candidate/program.so",
+            "archive_path": "payload/release/chancery.so",
+            "artifact_type": "solana-sbf-elf",
+            "stage": "release",
+            "media_type": "application/x-elf",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": "artifacts/formal-verification-evidence.json",
+            "archive_path": "payload/assurance/formal-verification-evidence.json",
+            "artifact_type": "formal-verification-evidence",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "artifacts/formal-verification-evidence.sha256",
+            "archive_path": "payload/assurance/formal-verification-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "assurance",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": "artifacts/qed-readiness.json",
+            "archive_path": "payload/assurance/qed-readiness.json",
+            "artifact_type": "formal-readiness-receipt",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "artifacts/qed-readiness.sha256",
+            "archive_path": "payload/assurance/qed-readiness.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "assurance",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": "artifacts/release-readiness.json",
+            "archive_path": "payload/assurance/release-readiness.json",
+            "artifact_type": "release-readiness",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "artifacts/generated-artifacts.sha256.json",
+            "archive_path": "payload/assurance/generated-artifacts.sha256.json",
+            "artifact_type": "generated-artifact-digests",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/upgrade-v1.0.1/artifacts/candidate/idl.json",
+            "archive_path": "payload/interface/idl.json",
+            "artifact_type": "canonical-program-idl",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "audits/PROVENANCE.json",
+            "archive_path": "payload/audit/PROVENANCE.json",
+            "artifact_type": "audit-provenance",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "audits/accretion/a26sol1/REMEDIATION_LEDGER.json",
+            "archive_path": "payload/audit/a26sol1/REMEDIATION_LEDGER.json",
+            "artifact_type": "audit-remediation-ledger",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "audits/accretion/a26sol2/REMEDIATION_LEDGER.json",
+            "archive_path": "payload/audit/a26sol2/REMEDIATION_LEDGER.json",
+            "artifact_type": "audit-remediation-ledger",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "audits/POST_AUDIT_FINDINGS.json",
+            "archive_path": "payload/audit/POST_AUDIT_FINDINGS.json",
+            "artifact_type": "audit-post-audit-findings",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "audits/MANIFEST.sha256",
+            "archive_path": "payload/audit/MANIFEST.sha256",
+            "artifact_type": "audit-manifest",
+            "stage": "assurance",
+            "media_type": "text/plain",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/upgrade-release-plan.json",
+            "archive_path": "payload/upgrade/upgrade-release-plan.json",
+            "artifact_type": "program-upgrade-plan",
+            "stage": "upgrade-plan",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/RECORD.json",
+            "archive_path": "payload/upgrade/RECORD.json",
+            "artifact_type": "program-upgrade-record-index",
+            "stage": "upgrade-record",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/upgrade-v1.0.1/candidate.json",
+            "archive_path": "payload/upgrade/candidate.json",
+            "artifact_type": "program-upgrade-candidate",
+            "stage": "upgrade-candidate",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/upgrade-v1.0.1/pre-upgrade-anchor.json",
+            "archive_path": "payload/upgrade/pre-upgrade-anchor.json",
+            "artifact_type": "pre-upgrade-anchor",
+            "stage": "upgrade-preflight",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/upgrade-v1.0.1/current-program-data.bin",
+            "archive_path": "payload/upgrade/current-program-data.bin",
+            "artifact_type": "current-program-data-image",
+            "stage": "upgrade-preflight",
+            "media_type": "application/octet-stream",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/upgrade-v1.0.1/squads-instructions/14dha8fEKiAw1KTjJbCsuczuUxXjbGkZ6hVwoBE77s2M-Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d.json",
+            "archive_path": "payload/upgrade/squads-instruction.json",
+            "artifact_type": "upgrade-loader-instruction",
+            "stage": "upgrade-approval",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/upgrade-v1.0.1/buffer-bindings/14dha8fEKiAw1KTjJbCsuczuUxXjbGkZ6hVwoBE77s2M-Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d.json",
+            "archive_path": "payload/upgrade/buffer-binding.json",
+            "artifact_type": "upgrade-buffer-binding",
+            "stage": "upgrade-approval",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/squads-binding-evidence.json",
+            "archive_path": "payload/upgrade/squads-binding-evidence.json",
+            "artifact_type": "squads-binding-evidence",
+            "stage": "upgrade-approval",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-records/v1.0.1/upgrade-v1.0.1/releases/2RKLV7iXyCUHVrfWxABeARcjukHV6W7qxED1WSRvY3PoeVyNxuEniPThwcACsQ7Gc3eGVugBRKJNrYpw21RM7qCU.json",
+            "archive_path": "payload/upgrade/upgrade-release.json",
+            "artifact_type": "program-upgrade-final-evidence",
+            "stage": "upgrade-execution",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "required": true
+        },
+        {
+            "source_path": ".mainnet/upgrade-v1.0.1/metadata/program-metadata-evidence.json",
+            "archive_path": "payload/upgrade/program-metadata-evidence.json",
+            "artifact_type": "program-metadata-evidence",
+            "stage": "final-readback",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-v1.0.1/metadata/program-metadata-evidence.json.sha256",
+            "archive_path": "payload/upgrade/program-metadata-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "final-readback",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/upgrade-v1.0.1/metadata/verified-build-evidence.json",
+            "archive_path": "payload/upgrade/verified-build-evidence.json",
+            "artifact_type": "verified-build-evidence",
+            "stage": "final-verification",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/upgrade-v1.0.1/metadata/verified-build-evidence.json.sha256",
+            "archive_path": "payload/upgrade/verified-build-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "final-verification",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        }
+    ],
+    "report": {
+        "entity_name": "DEPLOYING ENTITY",
+        "title": "Chancery Mainnet Program Upgrade v1.0.1 Evidence",
+        "author": "Chancery Release Engineering",
+        "confidentiality": "Controlled deployment record"
+    },
+    "created_at_utc": "2026-09-03T18:53:16.628Z"
+}

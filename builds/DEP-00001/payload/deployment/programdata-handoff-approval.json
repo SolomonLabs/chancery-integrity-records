@@ -1,0 +1,110 @@
+{
+    "schema_version": 1,
+    "stage": "PROGRAMDATA_HANDOFF",
+    "approved": true,
+    "approved_by": "Joshua",
+    "approved_at_utc": "2026-08-06T14:13:50.661Z",
+    "network": "mainnet",
+    "cluster": "mainnet-beta",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "bindings": [
+        {
+            "name": "activation_evidence_sha256",
+            "value": "617f22971656047da3d3d974d79b511966e24f6257895ccc6c89e346f88a8a1f"
+        },
+        {
+            "name": "activation_plan_file_sha256",
+            "value": "0aa1aba5a47411046572afbce203afc1cadec6ee63129a3b447bd993756b68f0"
+        },
+        {
+            "name": "activation_plan_sha256",
+            "value": "88f1c9101f6b062be719dbe4342b9272aae60d7643d49a372c4765cc130306d4"
+        },
+        {
+            "name": "authority_ceremony_completed_at",
+            "value": "2026-08-06T14:10:53.446Z"
+        },
+        {
+            "name": "authority_ceremony_completed_at_slot",
+            "value": "437597880"
+        },
+        {
+            "name": "authority_ceremony_progress_sha256",
+            "value": "315f6d675b6b1b10639c7cfd132fe269f45f0a276163439e64b09c63d7479a91"
+        },
+        {
+            "name": "authority_ceremony_sha256",
+            "value": "3d5b40b43cfef9415446fc9e28d5106f57a769aeecedfa1b400b061a578e7cbb"
+        },
+        {
+            "name": "authority_handoff_approval_file_sha256",
+            "value": "140308f4620df2c7656302478ad1d9c27da63d7a7e69885e12dcc93638e73337"
+        },
+        {
+            "name": "authority_handoff_approval_sha256",
+            "value": "43dc1a91d8935a2c3cb82a0ccdc5fa938591041827d95a04aedd2e38721c1f41"
+        },
+        {
+            "name": "bootstrap_plan_file_sha256",
+            "value": "cbed1f6326439d520c90e12324febd654be587d200a0ce77a78d170057f80261"
+        },
+        {
+            "name": "bootstrap_plan_sha256",
+            "value": "d063dbd4a4d1a5529afcc77474037fa43937bf125515418760b8e40982914800"
+        },
+        {
+            "name": "control_proof_nonce",
+            "value": "573af5f6de10df7270e6c4e80a198ea80db102da197d2ca93978ec1d30412132"
+        },
+        {
+            "name": "final_programdata_authority",
+            "value": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L"
+        },
+        {
+            "name": "release_evidence_sha256",
+            "value": "766e5d37025fa40b15869773e7716a90223b00b3732ca758827bb25a70ebb199"
+        },
+        {
+            "name": "runtime_config_sha256",
+            "value": "4854e3c010eb47683e33af655327f9e6ab436dc67893ff2596ef12be1c424127"
+        },
+        {
+            "name": "source_revision",
+            "value": "84a4669bca5e0071bab61e7fb3c7a3d8f84c2625"
+        },
+        {
+            "name": "squads_v4_emergency_multisig_address",
+            "value": "uRd4UGLznc2YW2N6bVvVxwaRCCKwEfuG2VuokRfajNQ"
+        },
+        {
+            "name": "squads_v4_emergency_policy_sha256",
+            "value": "d6e1a820d444c7f02bdabd0707a1459f2e6cf8fd426f2e535cdab0272fbdc697"
+        },
+        {
+            "name": "squads_v4_governance_multisig_address",
+            "value": "69EGL7EnwL5gGCGsf1m4Rp5tzi6dm5TmfCL32WgjRWzD"
+        },
+        {
+            "name": "squads_v4_governance_policy_sha256",
+            "value": "c5d0169925dfeaa22fcaca6861b585d0c0f85a2c6ed75da4dc8ce1b3f18f214a"
+        },
+        {
+            "name": "squads_v4_operations_multisig_address",
+            "value": "5xhpNfxUtFYDn4A4d1FhcCWP8E52JQJf9iwCmip78axG"
+        },
+        {
+            "name": "squads_v4_operations_policy_sha256",
+            "value": "ef60891bbc7b8f489e786e8d0f8a8584491b596f844b44b7002108583824565d"
+        },
+        {
+            "name": "squads_v4_program_upgrade_authority_multisig_address",
+            "value": "4hFbN3HSmz4vBVNsv3MP8DfaKJKjAunrfzaXmQ4x1pQP"
+        },
+        {
+            "name": "squads_v4_program_upgrade_authority_policy_sha256",
+            "value": "5f9fbaafe5f0c83b75fa59ce920cda135aeebcfdbe5768031a5e0487dea123ed"
+        }
+    ],
+    "approver_public_key": "Auth1vhLrYyx3wELRP21HJMdER9AEZQvm7enNKRnTpq8",
+    "approval_signature": "4gxQJ7G6wpPeZDNchbwu9MJ9nswg76LGp81P52NCW5Y3gvyeSBzcRKT9CfY7oTsupT9gyAksv44zkJgAVp88Qf7r"
+}

@@ -1,0 +1,22 @@
+{
+    "schema": "deployment-release-batch-verification",
+    "schema_version": 1,
+    "batch_id": "DEP-00001",
+    "record_id": "DEP-00001",
+    "verified": true,
+    "cryptographically_valid": true,
+    "verified_at_utc": "2026-08-06T18:15:32.129Z",
+    "manifest_sha256": "8514399a778535c47a6cff2fde5e980b97fa507e78bc2b7c45dbd8485d380353",
+    "attestation_sha256": "0b602ef5f8c6a94cac3f2f7f6a81a0dccc222a99c170aec84d9a83b6441eda44",
+    "signer_public_key": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+    "signature_valid": true,
+    "artifact_root_valid": true,
+    "all_artifacts_valid": true,
+    "checksum_claims_valid": true,
+    "temporal_order_valid": true,
+    "cryptographic_summary_valid": true,
+    "report_pdf_valid": true,
+    "record_schema_valid": true,
+    "artifact_count": 279,
+    "errors": []
+}

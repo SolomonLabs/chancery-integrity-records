@@ -1,0 +1,22 @@
+{
+    "schema": "deployment-release-batch-verification",
+    "schema_version": 1,
+    "batch_id": "DEP-00002",
+    "record_id": "DEP-00002",
+    "verified": true,
+    "cryptographically_valid": true,
+    "verified_at_utc": "2026-09-03T19:05:39.644Z",
+    "manifest_sha256": "3f91c515f3c7997720a1dad218b9411841fdf14d3f7e35fbd5c40df14824ec96",
+    "attestation_sha256": "c8e724ef225d16413f6251ba361e43a30cfef48eb7a271228d73d31598e514c3",
+    "signer_public_key": "Auth1vhLrYyx3wELRP21HJMdER9AEZQvm7enNKRnTpq8",
+    "signature_valid": true,
+    "artifact_root_valid": true,
+    "all_artifacts_valid": true,
+    "checksum_claims_valid": true,
+    "temporal_order_valid": true,
+    "cryptographic_summary_valid": true,
+    "report_pdf_valid": true,
+    "record_schema_valid": true,
+    "artifact_count": 272,
+    "errors": []
+}

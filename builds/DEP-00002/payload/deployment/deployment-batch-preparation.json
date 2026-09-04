@@ -1,0 +1,23 @@
+{
+    "schema": "deployment-release-batch-preparation",
+    "schema_version": 1,
+    "prepared_at_utc": "2026-09-03T19:05:15.394Z",
+    "batch_id": "DEP-00002",
+    "record_id": "DEP-00002",
+    "batch_kind": "program_upgrade",
+    "sequence": 2,
+    "network": "mainnet",
+    "cluster": "mainnet-beta",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "prepared_batch_directory": ".mainnet/deployment-batches/.prepared/DEP-00002-chancery-mainnet-program-upgrade-v1-0-1",
+    "record_directory": ".mainnet/deployment-batches/.prepared/DEP-00002-chancery-mainnet-program-upgrade-v1-0-1/records/DEP-00002-chancery-mainnet-program-upgrade-v1-0-1",
+    "plan_path": ".mainnet/deployment-batch-plan.json",
+    "plan_sha256": "fb7308297759ccae8803855e34817a591886d253b36b8c6850e4bb2d5e9869d8",
+    "plan_file_sha256": "55a3f1535a0e247dfa665ab108feed19cd2b623dcf69596db35a597d981d85ce",
+    "expected_deployer_public_key": "Auth1vhLrYyx3wELRP21HJMdER9AEZQvm7enNKRnTpq8",
+    "source_release": "chancery-v1.0.1",
+    "source_revision": "0dafa95d1aded954de098208f0f515d436aa496c",
+    "release_evidence_sha256": "c6f2f45d181e6e4ef7580441d0b43ff19ed9cf57f0c7fabcd9d379fc487a10d7",
+    "previous_batch_packet_retained": true,
+    "network_writes_performed": false
+}

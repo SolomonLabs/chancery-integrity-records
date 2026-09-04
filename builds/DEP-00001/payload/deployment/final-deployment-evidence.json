@@ -1,0 +1,93 @@
+{
+    "schema_version": 2,
+    "verified_at": "2026-08-06T18:15:07.658Z",
+    "verified_at_slot": "437632594",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "programdata_address": "BWgWFgZxxF2ndC9PgKS5Fa8c2Nv3PUS34mGbvuBw95Ln",
+    "live_elf_sha256": "74ab2723e0f02c5e23fa9a4f201f5f3e6db53874392a1212d7449c332193191f",
+    "live_upgrade_authority": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L",
+    "bootstrap_plan_sha256": "d063dbd4a4d1a5529afcc77474037fa43937bf125515418760b8e40982914800",
+    "activation_plan_sha256": "88f1c9101f6b062be719dbe4342b9272aae60d7643d49a372c4765cc130306d4",
+    "source_revision": "84a4669bca5e0071bab61e7fb3c7a3d8f84c2625",
+    "release_evidence_sha256": "766e5d37025fa40b15869773e7716a90223b00b3732ca758827bb25a70ebb199",
+    "sbf_manifest_sha256": "2cc52d366f9bf8ea3ab13d9785fb30d4ef96663e10da960a8c95d500b422a1ae",
+    "release_test_receipt_sha256": "f81d5a87d7dc28eb5ec511796a9c49f036bc225c98edef8ca03ff1afb3fa9eef",
+    "release_control_sha256": "9aba5c247d617341aed0fbeaf4fef1fc98237805104380ca33e7a4bdf0f1ff1c",
+    "final_state_digest": "f998dc9c3256029e4ec818df611026a22b42b1a6c38b49f3cbb6f7e30e7b2322",
+    "final_state_account_count": 25,
+    "bootstrap_pmp_evidence_sha256": "bf173fee1cd6ebd193fa82f2150b00be79a25926a336894526987fbdbf73cb94",
+    "final_pmp_evidence_sha256": "90b36b28c5049cb433cf972f26915a0a31aac233100f783eae43f921f196db9e",
+    "inert_binary_deployment_approval_sha256": "4f23fd8265cb116c6fec19c9ef1e23ee206599d8aeada4201898ac5018d57724",
+    "inert_binary_deployment_approval_file_sha256": "b9e81a8d0bc93e2f5af9b4c83cbc7779cabc988c1f068eaab2685cd3770e83a3",
+    "inert_binary_deployment_evidence_sha256": "68a0ca969f2228582437f281b9d1073a9be989ab7a47f0b6538c1c0bb7bc78c0",
+    "bootstrap_evidence_sha256": "2f0a2454806b122eef0760f0b456cf0c8f67dbb8636a197ad8c9020dcf25a278",
+    "activation_preflight_evidence_sha256": "32201e2a761f1b5b3364256b560049a426991e422d26af4e76e79c1114fa0786",
+    "activation_preparation_evidence_sha256": "0adb71e4ab158014a4eb0544a82f10cb5a304453f1d9a0c68208a2280d7ed5d1",
+    "activation_approval_sha256": "aef490a778f824fb39d89a5b672d40705deb002aa2b98a503fbd242363e9c62e",
+    "activation_approval_file_sha256": "9c21bbd0f1b493d461c4f16cc965931e99d22bed241a7c9edbde5b4876d5c0dc",
+    "canary_approval_sha256": "13d5151fb9b5b70b43ccc9f5cee5791e3a2f8047719a17dd53406ecb5a554046",
+    "canary_approval_file_sha256": "8a181a40b2ee136ce1fc6459e61f07bd15b798f3c9b8aa30d9ebcf8772aa1fd9",
+    "canary_execution_evidence_sha256": "45e6d52185bbf62b70e7e9864304a48baa4b905283e4a8b1e21229603a822c49",
+    "canary_independent_verification_evidence_sha256": "2df826f575d321f809d4becfb3f75391faecd40c9a66642861136abd5ca546dc",
+    "canary_transaction_journal_sha256": "52a03ada2bfab05068496979b487c34bcd639bef685c12f17eecc9abfc43c276",
+    "ceremony_lookup_table_manifest_sha256": "bcc9edd8fa3323b685a1b9acbc6ba5b6e36db9418497c7769a07dfdfb69ede48",
+    "activation_evidence_sha256": "617f22971656047da3d3d974d79b511966e24f6257895ccc6c89e346f88a8a1f",
+    "authority_handoff_approval_sha256": "43dc1a91d8935a2c3cb82a0ccdc5fa938591041827d95a04aedd2e38721c1f41",
+    "authority_handoff_approval_file_sha256": "140308f4620df2c7656302478ad1d9c27da63d7a7e69885e12dcc93638e73337",
+    "governance_last_progress_sha256": "315f6d675b6b1b10639c7cfd132fe269f45f0a276163439e64b09c63d7479a91",
+    "authority_ceremony_sha256": "3d5b40b43cfef9415446fc9e28d5106f57a769aeecedfa1b400b061a578e7cbb",
+    "programdata_handoff_approval_sha256": "fc8ab5a854ec12e7dc31a924f0d000c3acf25c0c945f83422070e1ea02bab60d",
+    "programdata_handoff_approval_file_sha256": "f3525a890bc71ee0d1cc81647f4287ea920df95a57dd1db19bb7b7ea29d837fd",
+    "programdata_control_proof_sha256": "2922f55a121128c5709fd1ccc1bc2a07dd90a0b5b1d41264ca836627d5af0012",
+    "program_upgrade_authority_sha256": "ea43737e2892c3b82d4762d5e651bedc49a563db4fd8ffc3d36942202cfbf517",
+    "program_upgrade_authority_transfer_signature": "2dZLs9TxoioKrBeZz9efocp1CKko1xJQq7iJXvZWjWGLzPxKQxU5qF14Cs6Di74Hbb5mwxzLSwRPEANHfwrN5jcZ",
+    "program_upgrade_authority_transfer_slot": "437599012",
+    "authorities": {
+        "governance": "5XW6L6Qde5ppeB82rZ9aUW1DqyXh3bknmz5WEc15jWq9",
+        "operations": "AyAL6ujt1v2mJSQuUptvTDC3UySecqBMoY7Z1D1bXZhV",
+        "emergency": "32W3GbcTPb8J1mhrqrZrUETQkKv5FeigZpAmcoitNxkk",
+        "enforcement": "8aV9vKcUZHzcqHMmSN8HtYkWPviariX7YyfxSRzF5Q3K",
+        "insurance_admin": "AHSG9gmossBk6Bm8heSXHxAJ6qJPeWUzwcv29Z5WQPb7"
+    },
+    "assets": {
+        "USDv": {
+            "mint": "USDvUSpnhCr9yBgj3UyVrD239HRUv4RsHwH2FxsWuMk",
+            "asset_config": "7RRCdBB8qKciyBjTHauN6TzMEWxukPUM4QypNHy4kT9i",
+            "mode": "WIND_DOWN",
+            "max_extension_observation_age_slots": "0"
+        },
+        "USDC": {
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "asset_config": "3r4BhwU96knb1sfuWYEqye9agWt8SzPu4UzXpL7WLfkJ",
+            "mode": "ACTIVE",
+            "max_extension_observation_age_slots": "0"
+        },
+        "USDT": {
+            "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+            "asset_config": "7WR3wkoQ48u5cCzFL7RyeVG86RcBBAAr6dbDrC4fkWWQ",
+            "mode": "WIND_DOWN",
+            "max_extension_observation_age_slots": "0"
+        },
+        "USDG": {
+            "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+            "asset_config": "6tocYVTaHuNp1FmKuMHynyCtaEj2kF4kzEQUXgu3QuDm",
+            "mode": "WIND_DOWN",
+            "max_extension_observation_age_slots": "0"
+        },
+        "PYUSD": {
+            "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+            "asset_config": "AWb5qoz7hyaWqQk4Tj7yVyNZLGhW8RpXwG68wK7ePPPd",
+            "mode": "WIND_DOWN",
+            "max_extension_observation_age_slots": "0"
+        }
+    },
+    "active_collateral_assets": 1,
+    "max_extension_observation_age_slots": "0",
+    "cross_chain": "DISABLED",
+    "reserve_outflow_posture": "DISABLED_CANARY",
+    "asset_posture": "CANARY_ACTIVE",
+    "settlement_activation": "PERFORMED_CANARY",
+    "authority_handoff": "COMPLETE",
+    "program_upgrade_authority_handoff": "COMPLETE_LAST",
+    "production_runtime_readiness": "EVIDENCED"
+}

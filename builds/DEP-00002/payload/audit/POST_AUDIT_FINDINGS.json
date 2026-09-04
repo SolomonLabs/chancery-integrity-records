@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "note": "Chancery-internal findings raised outside the external audit repositories. Per-audit external findings live in the audit ledgers under audits/accretion/.",
+  "findings": [
+    {
+      "id": "PA-01",
+      "title": "Issue #70 (A26SOL1) was only partially remediated",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "status": "closed_fixed"
+    },
+    {
+      "id": "PA-02",
+      "title": "Pre-deployment bounded-state design correction",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "behavioral_record": "audits/BEHAVIORAL_CHANGES.md#bc-07",
+      "reviews": [
+        "audits/reviews/2026-07-16-state-growth-review.md",
+        "audits/reviews/2026-07-17-audited-main-vs-prelaunch-comparison-review.md",
+        "audits/reviews/2026-07-17-post-bounded-state-non-regression-review.md"
+      ],
+      "status": "closed_fixed_pending_release_gate"
+    },
+    {
+      "id": "PA-03",
+      "title": "Partial hardening drifted into an unsupported pathway schema",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "behavioral_record": "audits/BEHAVIORAL_CHANGES.md#bc-08",
+      "status": "closed_fixed_pending_release_gate"
+    },
+    {
+      "id": "PA-04",
+      "title": "Reserve outflow and corridor-input defense-in-depth gaps",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "behavioral_record": "audits/BEHAVIORAL_CHANGES.md#bc-09",
+      "status": "closed_fixed_pending_release_gate"
+    },
+    {
+      "id": "PA-05",
+      "title": "register_asset source-assertion test still asserts the pre-A26SOL2 initial asset mode",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "detail": "tests/unit/register_asset_invariants.test.ts",
+      "origin_audit": "A26SOL2",
+      "origin_issue": 11,
+      "status": "closed_fixed_pending_release_gate"
+    },
+    {
+      "id": "PA-06",
+      "title": "Inbound containment source-assertion test still requires the AssetConfig pause accessor removed by A26SOL2 #13",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "detail": "tests/unit/findings_final_requested_remediation_source.test.mjs",
+      "origin_audit": "A26SOL2",
+      "origin_issue": 13,
+      "status": "closed_fixed_pending_release_gate"
+    },
+    {
+      "id": "PA-07",
+      "title": "A26SOL1 issue export supplied-artifact digest does not equal the stored file digest",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "detail": "audits/accretion/a26sol1/issues.json",
+      "status": "closed_accepted_stored_file_authoritative"
+    },
+    {
+      "id": "PA-08",
+      "title": "The behavioral record stops at the post-audit-1 tree; a second delta is undocumented",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "detail": "audits/BEHAVIORAL_CHANGES.md",
+      "status": "closed_reference_trees_stated"
+    },
+    {
+      "id": "PA-09",
+      "title": "One state layout changed since deploy; not applicable — cross-chain disabled since launch",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "detail": "programs/chancery/src/state_loader.rs",
+      "status": "closed_not_applicable_operator_attested"
+    },
+    {
+      "id": "PA-10",
+      "title": "Module-activation tiering change was unattributed in the record; reviewed and confirmed a deliberate sponsor fix",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "detail": "programs/chancery/src/modules/control/module_activation_classifier.rs",
+      "status": "closed_attributed_to_sponsor"
+    },
+    {
+      "id": "PA-11",
+      "title": "Consume reserved headroom before growing an account; singleton growth is a one-transaction migration, per-subject growth is not",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "detail": "programs/chancery/src/modules/cross_chain/state/remote_domain_policy.rs",
+      "status": "open_guidance_for_future_upgrades"
+    },
+    {
+      "id": "PA-12",
+      "title": "Strict ceremony inputs were first parsed at the irreversible ProgramData transfer",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "detail": "scripts/validation/ValidateCeremonyInputs.mjs",
+      "status": "closed_preflight_added_readback_outstanding"
+    },
+    {
+      "id": "PA-13",
+      "title": "Upgrade candidate carries the same release identifier (1.0.0) as the deployed binary",
+      "record": "audits/POST_AUDIT_FINDINGS_REMEDIATION_PROVENANCE.md",
+      "detail": "programs/chancery/Cargo.toml",
+      "status": "open_bump_version_before_building"
+    }
+  ]
+}

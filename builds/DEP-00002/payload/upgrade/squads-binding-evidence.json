@@ -1,0 +1,336 @@
+{
+  "format": "chancery.squads-upgrade-binding-evidence.v2",
+  "request": {
+    "format": "chancery.squads-upgrade-binding-request.v1",
+    "release": {
+      "upgradePlanSha256": "a34ba33705f3a44d15527eebfba682baddb373faf8d6d82b6a7a69af5a234590",
+      "prepareEvidenceSha256": "fd52c4e82c9fce7b7bd935a684bf110d702e956ae18bfbf85a71b81b3344300c",
+      "bufferBindingSha256": "345382d1178a4d0cafd7aac3c494434663023177675a5504f3b67830a50cb026",
+      "candidateProgramSha256": "1460e69a8e0330a67d73556e6c7690a1b449d54e7e1c3f3f6ab638768c714830"
+    },
+    "program": {
+      "address": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+      "programDataAddress": "BWgWFgZxxF2ndC9PgKS5Fa8c2Nv3PUS34mGbvuBw95Ln",
+      "bufferAddress": "14dha8fEKiAw1KTjJbCsuczuUxXjbGkZ6hVwoBE77s2M",
+      "spillAddress": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d"
+    },
+    "squads": {
+      "programAddress": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+      "multisigAddress": "4hFbN3HSmz4vBVNsv3MP8DfaKJKjAunrfzaXmQ4x1pQP",
+      "vaultIndex": 0,
+      "vaultAddress": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L",
+      "vaultTransactionAddress": "94S2kNoHYPonN6VEe6myrdDkojHTYKGicBPDg7beAPiU",
+      "proposalAddress": "nhbEArqoMoLptG56yW1gZi1sFD2q1CQSa13Y9Haev6f",
+      "transactionIndex": "12"
+    }
+  },
+  "requestSha256": "32171335f576e48564e15c562f8d7fe733ace4692822929dc19e11ec637b85e2",
+  "squadsCodec": {
+    "package": "@solomon-labs/squads-v4",
+    "version": "4.0.0-internal.20260515",
+    "vendorSha256": "475257a9ec48020850b053a0c0cbd1f0381e60affa7de5eced4453c0539c0554",
+    "decoderSha256": "0764044ad513ccc8fa5b3efb89e03d02d576aff517f942e8165fd7ac89011249"
+  },
+  "observations": {
+    "primary": {
+      "endpointFingerprint": "b6100b3693b7882ab3f809ed848e8296e150a7c329c350a07640ca085203cbf4",
+      "finalizedSlot": "444038971",
+      "finalizedBlockTime": "1788459876",
+      "accounts": {
+        "multisig": {
+          "address": "4hFbN3HSmz4vBVNsv3MP8DfaKJKjAunrfzaXmQ4x1pQP",
+          "contextSlot": "444038961",
+          "lamports": "4336080",
+          "owner": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+          "executable": false,
+          "rentEpoch": "18446744073709552000",
+          "dataBase64": "4HR5ukShT+yCQvelMU4pwkk3IgJ8ZEv+wSB5bgLQNL0DV3OWNnNTIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAADAAAAAAAAAAIAAAAAAAAAAD9CAAAAAnX+/dT/rpEFRIBsSbYbsrEVsQGwaGmk5lBDClBB4TWBxA+/BvuHMbuD7dPM/R2yLUkcICvKGbu/CFcuWaNkPXMB25r9BU2KvViYYw3QemfDwG738olQGb9jsfLT2h2kFXTB5d+/SZPn3KAW/iHaHhGhppEWiT+0XNIt4gRvDew66/cB9WL0mkvHZ58y3lfAJ4w0/KkziPGRfmUSxDHepFMPI5LB9Xw93qHXPnYPwdZSfb4QQWcuvnJBXUgHxKNcRxWjJvxB+rk08KW9YVCSuonAv5IZgaNnAfmeocHcZa0/XQyNcECB/aMdJeukqDepDNEw5Qodgcj2xBicIZvMVykvhzpnihhBwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "dataSha256": "cbdd0ffd90fdf0424aa4e2377178ea7e3582d5ad7493d8bb60fbe98cb8cc44d5"
+        },
+        "vaultTransaction": {
+          "address": "94S2kNoHYPonN6VEe6myrdDkojHTYKGicBPDg7beAPiU",
+          "contextSlot": "444038963",
+          "lamports": "3368640",
+          "owner": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+          "executable": false,
+          "rentEpoch": "18446744073709552000",
+          "dataBase64": "qPqiZFEOos824sr630CXZx+8E7sA8WVQ1lUeAQzkOGRTtlWHL763+Ork08KW9YVCSuonAv5IZgaNnAfmeocHcZa0/XQyNcECDAAAAAAAAAD+AP0AAAAAAQEEBgAAAHdk7C64dfhBC4OFZK0rhvRmJZnWwgoFrXcva6j8IST5nC9hZW/bhq9Kwc91Fa1LpjTGAVXojA5ZnDfzvL4UZWut46T4ZkbD3lne4vDYbY3s7Fv8fUwB2QkviqnFk9+f0wDuPRq3FYGMaueaoxYnphSLZFraFFCijEWDxCuna61G6uTTwpb1hUJK6icC/khmBo2cB+Z6hwdxlrT9dDI1wQICqPaRToihsOIQFT73Y64rAMK5PRbBJNLAU3oQBIAAAAEAAAAFBwAAAAECAwQGBwAEAAAAAwAAAAEAAAC6pixJErplVUdWtuGMuq5JFiNSAEiuoNQEN9A16E7ERAAAAAACAAAADA0=",
+          "dataSha256": "5ee5924656e4d4af4187949f0e7b0f0ccc2ac87978f4ef2da4b4c18bc23e2f01"
+        },
+        "proposal": {
+          "address": "nhbEArqoMoLptG56yW1gZi1sFD2q1CQSa13Y9Haev6f",
+          "contextSlot": "444038963",
+          "lamports": "6723360",
+          "owner": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+          "executable": false,
+          "rentEpoch": "18446744073709552000",
+          "dataBase64": "Gl69u3SINSE24sr630CXZx+8E7sA8WVQ1lUeAQzkOGRTtlWHL763+AwAAAAAAAAABTK0mWoAAAAA/wMAAAAJ1/v3U/66RBUSAbEm2G7KxFbEBsGhppOZQQwpQQeE1hA+/BvuHMbuD7dPM/R2yLUkcICvKGbu/CFcuWaNkPXM6uTTwpb1hUJK6icC/khmBo2cB+Z6hwdxlrT9dDI1wQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+          "dataSha256": "acad07649b48251cd5c84c7f72344d5eccf419aacd9380e4ef86ed50ad7a6be6"
+        },
+        "lookupTable:DZboAojTvNwYbhW5rCARYLnWSKNumnd4khQG63aCxTfR": {
+          "address": "DZboAojTvNwYbhW5rCARYLnWSKNumnd4khQG63aCxTfR",
+          "contextSlot": "444038963",
+          "lamports": "21102720",
+          "owner": "AddressLookupTab1e1111111111111111111111111",
+          "executable": false,
+          "rentEpoch": "18446744073709552000",
+          "dataBase64": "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",
+          "dataSha256": "598773f7c10d8c6cb3b24e247fa7dbeb4ba66be632dca5568ebeae2dcbbb7a7e"
+        }
+      }
+    },
+    "secondary": {
+      "endpointFingerprint": "4e5ebafa0d256ca8cd4f79c78e10e8cb143f9dbac5f2af5fc762142eee2ad1ba",
+      "finalizedSlot": "444038969",
+      "finalizedBlockTime": "1788459876",
+      "accounts": {
+        "multisig": {
+          "address": "4hFbN3HSmz4vBVNsv3MP8DfaKJKjAunrfzaXmQ4x1pQP",
+          "contextSlot": "444038971",
+          "lamports": "4336080",
+          "owner": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+          "executable": false,
+          "rentEpoch": "18446744073709552000",
+          "dataBase64": "4HR5ukShT+yCQvelMU4pwkk3IgJ8ZEv+wSB5bgLQNL0DV3OWNnNTIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAADAAAAAAAAAAIAAAAAAAAAAD9CAAAAAnX+/dT/rpEFRIBsSbYbsrEVsQGwaGmk5lBDClBB4TWBxA+/BvuHMbuD7dPM/R2yLUkcICvKGbu/CFcuWaNkPXMB25r9BU2KvViYYw3QemfDwG738olQGb9jsfLT2h2kFXTB5d+/SZPn3KAW/iHaHhGhppEWiT+0XNIt4gRvDew66/cB9WL0mkvHZ58y3lfAJ4w0/KkziPGRfmUSxDHepFMPI5LB9Xw93qHXPnYPwdZSfb4QQWcuvnJBXUgHxKNcRxWjJvxB+rk08KW9YVCSuonAv5IZgaNnAfmeocHcZa0/XQyNcECB/aMdJeukqDepDNEw5Qodgcj2xBicIZvMVykvhzpnihhBwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "dataSha256": "cbdd0ffd90fdf0424aa4e2377178ea7e3582d5ad7493d8bb60fbe98cb8cc44d5"
+        },
+        "vaultTransaction": {
+          "address": "94S2kNoHYPonN6VEe6myrdDkojHTYKGicBPDg7beAPiU",
+          "contextSlot": "444038972",
+          "lamports": "3368640",
+          "owner": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+          "executable": false,
+          "rentEpoch": "18446744073709552000",
+          "dataBase64": "qPqiZFEOos824sr630CXZx+8E7sA8WVQ1lUeAQzkOGRTtlWHL763+Ork08KW9YVCSuonAv5IZgaNnAfmeocHcZa0/XQyNcECDAAAAAAAAAD+AP0AAAAAAQEEBgAAAHdk7C64dfhBC4OFZK0rhvRmJZnWwgoFrXcva6j8IST5nC9hZW/bhq9Kwc91Fa1LpjTGAVXojA5ZnDfzvL4UZWut46T4ZkbD3lne4vDYbY3s7Fv8fUwB2QkviqnFk9+f0wDuPRq3FYGMaueaoxYnphSLZFraFFCijEWDxCuna61G6uTTwpb1hUJK6icC/khmBo2cB+Z6hwdxlrT9dDI1wQICqPaRToihsOIQFT73Y64rAMK5PRbBJNLAU3oQBIAAAAEAAAAFBwAAAAECAwQGBwAEAAAAAwAAAAEAAAC6pixJErplVUdWtuGMuq5JFiNSAEiuoNQEN9A16E7ERAAAAAACAAAADA0=",
+          "dataSha256": "5ee5924656e4d4af4187949f0e7b0f0ccc2ac87978f4ef2da4b4c18bc23e2f01"
+        },
+        "proposal": {
+          "address": "nhbEArqoMoLptG56yW1gZi1sFD2q1CQSa13Y9Haev6f",
+          "contextSlot": "444038973",
+          "lamports": "6723360",
+          "owner": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+          "executable": false,
+          "rentEpoch": "18446744073709552000",
+          "dataBase64": "Gl69u3SINSE24sr630CXZx+8E7sA8WVQ1lUeAQzkOGRTtlWHL763+AwAAAAAAAAABTK0mWoAAAAA/wMAAAAJ1/v3U/66RBUSAbEm2G7KxFbEBsGhppOZQQwpQQeE1hA+/BvuHMbuD7dPM/R2yLUkcICvKGbu/CFcuWaNkPXM6uTTwpb1hUJK6icC/khmBo2cB+Z6hwdxlrT9dDI1wQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+          "dataSha256": "acad07649b48251cd5c84c7f72344d5eccf419aacd9380e4ef86ed50ad7a6be6"
+        },
+        "lookupTable:DZboAojTvNwYbhW5rCARYLnWSKNumnd4khQG63aCxTfR": {
+          "address": "DZboAojTvNwYbhW5rCARYLnWSKNumnd4khQG63aCxTfR",
+          "contextSlot": "444038973",
+          "lamports": "21102720",
+          "owner": "AddressLookupTab1e1111111111111111111111111",
+          "executable": false,
+          "rentEpoch": "18446744073709552000",
+          "dataBase64": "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",
+          "dataSha256": "598773f7c10d8c6cb3b24e247fa7dbeb4ba66be632dca5568ebeae2dcbbb7a7e"
+        }
+      }
+    }
+  },
+  "verification": {
+    "stable": {
+      "squadsProgramAddress": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+      "multisigAddress": "4hFbN3HSmz4vBVNsv3MP8DfaKJKjAunrfzaXmQ4x1pQP",
+      "multisigCreateKey": "9mVEAabdLZGrBzC2aVjkXACCNNbvvjXfd25wC2WJFTBN",
+      "multisigConfigurationSha256": "6f919b92c51905c726a5a2cd10314b9d727655b57ebad39e602990b7faa30977",
+      "threshold": 3,
+      "timeLockSeconds": 0,
+      "members": [
+        {
+          "key": "fRgqXXau61TWGgBt7WVUApQMb5esr4oK7gE8AKU33Gh",
+          "permissionsMask": 7
+        },
+        {
+          "key": "26REBSa5fABdQDuykKcnhEUeNA3RW6wQEJNZUcJ85XH5",
+          "permissionsMask": 7
+        },
+        {
+          "key": "8S3KdxXtS8dEXw9N2QRWh9DxwzDfvQJeKoW8EKmKNU5x",
+          "permissionsMask": 7
+        },
+        {
+          "key": "BCNsaGbVu4KdwWu2uS59628Un8uFWv9KG15JFkqYQtLT",
+          "permissionsMask": 7
+        },
+        {
+          "key": "FNbVw5r57YPfno86ibG9FTuN69BhYQaQraMKX8NRQAA6",
+          "permissionsMask": 7
+        },
+        {
+          "key": "FQ8xCsn2EPQcqJPLTLKRqvGMtcKCMq8VcEmvCMJL3Esi",
+          "permissionsMask": 7
+        },
+        {
+          "key": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+          "permissionsMask": 7
+        },
+        {
+          "key": "HbRWmF7BnujptKRTuokXDeBJBqLpXoLdU8RHKRwH5aV6",
+          "permissionsMask": 7
+        }
+      ],
+      "vaultIndex": 0,
+      "vaultAddress": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L",
+      "vaultTransactionAddress": "94S2kNoHYPonN6VEe6myrdDkojHTYKGicBPDg7beAPiU",
+      "proposalAddress": "nhbEArqoMoLptG56yW1gZi1sFD2q1CQSa13Y9Haev6f",
+      "transactionIndex": "12",
+      "transactionCreator": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+      "transactionMessageSha256": "39f0d05f260f95bca8dbe3054bf179c039e3abe11cf4a1b54104edbd42ccb373",
+      "proposalApproved": [
+        "fRgqXXau61TWGgBt7WVUApQMb5esr4oK7gE8AKU33Gh",
+        "26REBSa5fABdQDuykKcnhEUeNA3RW6wQEJNZUcJ85XH5",
+        "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d"
+      ],
+      "proposalRejected": [],
+      "proposalCancelled": [],
+      "proposalApprovalCount": 3,
+      "derived": {
+        "multisigBump": 253,
+        "vaultBump": 253,
+        "vaultTransactionBump": 254,
+        "proposalBump": 255
+      },
+      "message": {
+        "layout": "squads-v4-vault-transaction-message",
+        "messageSha256": "39f0d05f260f95bca8dbe3054bf179c039e3abe11cf4a1b54104edbd42ccb373",
+        "accountKeys": [
+          {
+            "address": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L",
+            "signer": true,
+            "writable": true
+          },
+          {
+            "address": "BWgWFgZxxF2ndC9PgKS5Fa8c2Nv3PUS34mGbvuBw95Ln",
+            "signer": false,
+            "writable": true
+          },
+          {
+            "address": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+            "signer": false,
+            "writable": true
+          },
+          {
+            "address": "14dha8fEKiAw1KTjJbCsuczuUxXjbGkZ6hVwoBE77s2M",
+            "signer": false,
+            "writable": true
+          },
+          {
+            "address": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+            "signer": false,
+            "writable": true
+          },
+          {
+            "address": "BPFLoaderUpgradeab1e11111111111111111111111",
+            "signer": false,
+            "writable": false
+          },
+          {
+            "address": "SysvarRent111111111111111111111111111111111",
+            "signer": false,
+            "writable": false
+          },
+          {
+            "address": "SysvarC1ock11111111111111111111111111111111",
+            "signer": false,
+            "writable": false
+          }
+        ],
+        "instruction": {
+          "programAddress": "BPFLoaderUpgradeab1e11111111111111111111111",
+          "accounts": [
+            {
+              "address": "BWgWFgZxxF2ndC9PgKS5Fa8c2Nv3PUS34mGbvuBw95Ln",
+              "signer": false,
+              "writable": true
+            },
+            {
+              "address": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+              "signer": false,
+              "writable": true
+            },
+            {
+              "address": "14dha8fEKiAw1KTjJbCsuczuUxXjbGkZ6hVwoBE77s2M",
+              "signer": false,
+              "writable": true
+            },
+            {
+              "address": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+              "signer": false,
+              "writable": true
+            },
+            {
+              "address": "SysvarRent111111111111111111111111111111111",
+              "signer": false,
+              "writable": false
+            },
+            {
+              "address": "SysvarC1ock11111111111111111111111111111111",
+              "signer": false,
+              "writable": false
+            },
+            {
+              "address": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L",
+              "signer": true,
+              "writable": true
+            }
+          ],
+          "dataHex": "03000000"
+        }
+      }
+    },
+    "approvedAt": "1788458034",
+    "executionEligibleAt": "1788458034",
+    "readyAtPrimaryObservation": true,
+    "readyAtSecondaryObservation": true,
+    "primary": {
+      "layouts": {
+        "multisig": {
+          "discriminator": "e07479ba44a14fec",
+          "decodedLength": 364,
+          "trailingZeroBytes": 131
+        },
+        "vaultTransaction": {
+          "discriminator": "a8faa264510ea2cf",
+          "decodedLength": 356,
+          "trailingZeroBytes": 0
+        },
+        "proposal": {
+          "discriminator": "1a5ebdbb74883521",
+          "decodedLength": 166,
+          "trailingZeroBytes": 672
+        }
+      },
+      "finalizedSlot": "444038971",
+      "finalizedBlockTime": "1788459876",
+      "multisigTransactionIndex": "12",
+      "staleTransactionIndex": "8"
+    },
+    "secondary": {
+      "layouts": {
+        "multisig": {
+          "discriminator": "e07479ba44a14fec",
+          "decodedLength": 364,
+          "trailingZeroBytes": 131
+        },
+        "vaultTransaction": {
+          "discriminator": "a8faa264510ea2cf",
+          "decodedLength": 356,
+          "trailingZeroBytes": 0
+        },
+        "proposal": {
+          "discriminator": "1a5ebdbb74883521",
+          "decodedLength": 166,
+          "trailingZeroBytes": 672
+        }
+      },
+      "finalizedSlot": "444038969",
+      "finalizedBlockTime": "1788459876",
+      "multisigTransactionIndex": "12",
+      "staleTransactionIndex": "8"
+    }
+  },
+  "seal": {
+    "algorithm": "sha256",
+    "digest": "5233c733fd8fa2ea917a16979dee452a16bb7bf30424b13b6620deb3069362ce"
+  }
+}

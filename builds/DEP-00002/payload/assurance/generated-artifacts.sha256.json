@@ -1,0 +1,822 @@
+{
+    "schema_version": 1,
+    "hash_algorithm": "sha256",
+    "files": [
+        {
+            "path": "bin/rust-idl-generator.js",
+            "sha256": "7e825aabdc638cd16bd1a8af367dcd6a791c10e8eb7e7d062f282d1c387711ed"
+        },
+        {
+            "path": "bin/solana-libgen.js",
+            "sha256": "967b3a30ef47bd614079b5a84cd029b9a45993c726dd8efc0284ad3e9a70b226"
+        },
+        {
+            "path": "clients/ts/src/ChanceryProgram.ts",
+            "sha256": "5578cd69db90813a3c124b4829d69468c797e000d7fd0daf1a020f4bfa2c7914"
+        },
+        {
+            "path": "clients/ts/src/accounts/AssetConfig.ts",
+            "sha256": "65c262a6f78d0060a1c25843cce7244cf951e0a8ca7ee8bc929715527d2eabee"
+        },
+        {
+            "path": "clients/ts/src/accounts/AssetPauseState.ts",
+            "sha256": "f5e50a0f1ed6ff08613076b50a2fe9930f2a3ecceabfb3e75ced30d26e8d533f"
+        },
+        {
+            "path": "clients/ts/src/accounts/AuthorityTransfer.ts",
+            "sha256": "0efa738bc787ebffe09edb09f3bf0243ddb872b7a3145258d04cbc2fec6bceea"
+        },
+        {
+            "path": "clients/ts/src/accounts/BasicFreezeRecord.ts",
+            "sha256": "323121a195456599dd30d9c19222a0cf686656eb267b83f0d9f5b0c5268a1b5a"
+        },
+        {
+            "path": "clients/ts/src/accounts/ChanceryConfig.ts",
+            "sha256": "75e34738f0084fbe3cfb285782b69ee3cb2b36769c4e31ac586f666a0d1ac47f"
+        },
+        {
+            "path": "clients/ts/src/accounts/CrossChainSignerSet.ts",
+            "sha256": "8d747a466a76bfae6357a6ff39693b44cd159025c0814f6ae4db47082ed54e01"
+        },
+        {
+            "path": "clients/ts/src/accounts/EvidencePolicy.ts",
+            "sha256": "1a81f8fb6f536dc5e2941e1e848ecd77c281ced51508c67547681b998151efc4"
+        },
+        {
+            "path": "clients/ts/src/accounts/FeePolicy.ts",
+            "sha256": "20adda8310e24ff09210038f357952221dc1c4e2e51fe6ca65019c3d245290db"
+        },
+        {
+            "path": "clients/ts/src/accounts/IssuedTokenControl.ts",
+            "sha256": "5322bb07307da9d2dcb0efc14a2fc9f06381f0c2c41c3b7687dd1d9659c71a66"
+        },
+        {
+            "path": "clients/ts/src/accounts/LegacyMigrationConfig.ts",
+            "sha256": "b09d4495d8d0b770fd379518faa86d1079e7764b07ab0a45fcc3d79636772647"
+        },
+        {
+            "path": "clients/ts/src/accounts/LimitPolicy.ts",
+            "sha256": "941f32324b0b0221401b553f4f1e3d277995951fc68af5727477f4abb8ea6cec"
+        },
+        {
+            "path": "clients/ts/src/accounts/ModuleActivationState.ts",
+            "sha256": "11f6ea546d796d12ca536757c1caa8e20c5423c0fd625c1fa766f3995168d358"
+        },
+        {
+            "path": "clients/ts/src/accounts/OutboundReclaimRecord.ts",
+            "sha256": "bdbc1cb9b2aad85b9c1f85431c5bb9a959b8c9e1c56085dcd7688ca7f50bebe2"
+        },
+        {
+            "path": "clients/ts/src/accounts/PathwayPolicy.ts",
+            "sha256": "8e40a6c82719da3f5a10400113d95ad4b4b210b82e12ac4bc7d0ece0629f995d"
+        },
+        {
+            "path": "clients/ts/src/accounts/PauseState.ts",
+            "sha256": "2a358ba960f96e9c6f17a6855b1f888859aea701310d1a9de9f9e4ebdd7cc6cf"
+        },
+        {
+            "path": "clients/ts/src/accounts/PendingConfigChange.ts",
+            "sha256": "20802b986fffcfccfd20ed6a5939511c26d11e26c15c64903be6c44b86aaa6ab"
+        },
+        {
+            "path": "clients/ts/src/accounts/PermissionRecord.ts",
+            "sha256": "9dc834c67d5a4040c9ca5da12b21cdb6fa4388a668cb634ac3ddb1863a1c7bb7"
+        },
+        {
+            "path": "clients/ts/src/accounts/RemoteDomainPolicy.ts",
+            "sha256": "1a6d6fa6d0d4021fa5532a62e0366f639b6d369f71c49b5395fa14551d150121"
+        },
+        {
+            "path": "clients/ts/src/accounts/RemoteNonce.ts",
+            "sha256": "b71ff9d0a58361e072045e688bf6feca39ba8c2a4fc4eccbf3c8871c7bdb34eb"
+        },
+        {
+            "path": "clients/ts/src/accounts/ReserveDestination.ts",
+            "sha256": "6271157b7fbc7dceefa078f9a761b8a9627ec9eae965620cedc4d30da2cd11c2"
+        },
+        {
+            "path": "clients/ts/src/accounts/SettlementIntent.ts",
+            "sha256": "1ed2ee497a1f901fa80d90e9c5a16bb3078b6ad69a185c3a0980cae156e84656"
+        },
+        {
+            "path": "clients/ts/src/accounts/SettlementPolicy.ts",
+            "sha256": "d8b970fb4ace27ac657fd1a3ba801c5445beddabf18c506137e3c998cfe462be"
+        },
+        {
+            "path": "clients/ts/src/accounts/UsageWindow.ts",
+            "sha256": "772d3eac39505fbdae0ecb970e300206b6aa9553fab939ab494801c3f0ae8c89"
+        },
+        {
+            "path": "clients/ts/src/accounts/index.ts",
+            "sha256": "b3d221676c232c1e789bfd74cc9c67c193d5d4567c742699bf4e30d197e38623"
+        },
+        {
+            "path": "clients/ts/src/constants.ts",
+            "sha256": "3bb4576b7c05c077c40b55ee4f8ea6427a19d7c0e44d24d22c761b9e5f5ecb78"
+        },
+        {
+            "path": "clients/ts/src/enums/AssetMode.ts",
+            "sha256": "50b201384464d238877ee40304bbeff60c1512f776658da797af791206efbf04"
+        },
+        {
+            "path": "clients/ts/src/enums/AuthorityRole.ts",
+            "sha256": "8b6146b944d903fcc08601656e5f218668e227bf74f2cf0b76441b10dc944773"
+        },
+        {
+            "path": "clients/ts/src/enums/BasicFreezeStatus.ts",
+            "sha256": "7ed7df1c30f7c09eb8580d9160b500bda4ceaf0fa1cb0549687c7ad5b555c6e5"
+        },
+        {
+            "path": "clients/ts/src/enums/CaseStatus.ts",
+            "sha256": "1804533130cc0348356929d52426bb01bd02ad25b966bb71fba4eadb7d82b0d4"
+        },
+        {
+            "path": "clients/ts/src/enums/ChainKind.ts",
+            "sha256": "774461d4fba345e85bc724b69cfc99b6ddcdabdfc9db2c81591af2d21e3807ed"
+        },
+        {
+            "path": "clients/ts/src/enums/ChangeKind.ts",
+            "sha256": "9e63388543b50c92379e55c27c86a66661964f43839309585eba73de6dc234be"
+        },
+        {
+            "path": "clients/ts/src/enums/CompartmentKind.ts",
+            "sha256": "68efe7a94934364e3379205f2dde21ef8e26ab60133d1c1e28663b9d2e76154e"
+        },
+        {
+            "path": "clients/ts/src/enums/ConfigChangeStatus.ts",
+            "sha256": "48428c85a4558d6d7bc503f6b2cd954a6d3df04c9a8ac56c1d0b2f688b3e9b85"
+        },
+        {
+            "path": "clients/ts/src/enums/CrossChainMessageKind.ts",
+            "sha256": "9928ecf5c65855798f1a6a1683e06eae9b681487bd92eb98dcc4d9147eff8bf3"
+        },
+        {
+            "path": "clients/ts/src/enums/CrossChainMessageKindExtensions.ts",
+            "sha256": "1825a6a7ccaf0f6221306242de679d15e07597b2ca69749c98edfbb148356866"
+        },
+        {
+            "path": "clients/ts/src/enums/FeeRecipient.ts",
+            "sha256": "86ff77753613aeff0258f0793ae7a17e31f06c71c76cb5e573079ea512bad809"
+        },
+        {
+            "path": "clients/ts/src/enums/InboundMessageRetirementReason.ts",
+            "sha256": "a4a3c59f4fdd6118f8f465e02e20ee176253fc9669c867cc0d7c45d6e0c4245f"
+        },
+        {
+            "path": "clients/ts/src/enums/IntentStatus.ts",
+            "sha256": "7151a9716609538c8fabff69061e486bbaa5c17aa3a68c6c92625b39c1574668"
+        },
+        {
+            "path": "clients/ts/src/enums/IxCompartments.ts",
+            "sha256": "fe5f7a749a9c88753d8224be7777fd31a5d5ef5ee924a447fcb4a3ddf2b6b9f4"
+        },
+        {
+            "path": "clients/ts/src/enums/IxControl.ts",
+            "sha256": "5a4c95c28389c59febabe52d51c98de2805c9965b8775cbcc6b83adc999f4d1e"
+        },
+        {
+            "path": "clients/ts/src/enums/IxCore.ts",
+            "sha256": "7138a4be7b07626ba09145fb3af6f55b5b39545120aee1d71b887f494224ccdd"
+        },
+        {
+            "path": "clients/ts/src/enums/IxCrossChain.ts",
+            "sha256": "3e7b16b0bf11bf2f503de8b583c60f36b0dacf5286714c370c39a06a8092b8a2"
+        },
+        {
+            "path": "clients/ts/src/enums/IxEnforcement.ts",
+            "sha256": "77880030b7fa16a6195c4e3c6c6abb0d2c82a02824a9d1670896998989c08a36"
+        },
+        {
+            "path": "clients/ts/src/enums/IxEventsCpi.ts",
+            "sha256": "0e3f1e77283114ff3a99b5ed8788c5bda0251a82774fcac0060475407e0977a8"
+        },
+        {
+            "path": "clients/ts/src/enums/IxEvidence.ts",
+            "sha256": "8d0a5eb3b051efc635451feca608855acbd92691be269382910610031ac8d3bc"
+        },
+        {
+            "path": "clients/ts/src/enums/IxFees.ts",
+            "sha256": "3fad1ac8dfac3c78feedb4b845deafdf970021df4ac1b8a94f199374e51545e6"
+        },
+        {
+            "path": "clients/ts/src/enums/IxInsurance.ts",
+            "sha256": "f8e26a0cda819f978e87ac171ece0e90fdd3dad7a9119f9d3ab9e299d9367312"
+        },
+        {
+            "path": "clients/ts/src/enums/IxIssuedTokenControl.ts",
+            "sha256": "e1e1cffaad84e7fb0b53bd4c0d3992fe27dbd62f46df7c8e00605a580df15d1d"
+        },
+        {
+            "path": "clients/ts/src/enums/IxLimits.ts",
+            "sha256": "c29cefa78593e51f616574334ff14452276dc7e62135f8bccbfb15f483e9ad71"
+        },
+        {
+            "path": "clients/ts/src/enums/IxMigration.ts",
+            "sha256": "20ddaeff5af64334199c4c804cf30645c48ca7042dbcb1c1148b864350205d02"
+        },
+        {
+            "path": "clients/ts/src/enums/IxPathway.ts",
+            "sha256": "fac0f5bef69e0cd5dfda73139d5aabe474cfbcded11b9c537ce139ffa95e3481"
+        },
+        {
+            "path": "clients/ts/src/enums/IxPermissions.ts",
+            "sha256": "8a993cf1c68bb402e33382660ef288f91d20fd66b2b39fee1d8fa4de33d41709"
+        },
+        {
+            "path": "clients/ts/src/enums/IxProvenance.ts",
+            "sha256": "0be136ce0800f465004cd8053ba2c41698c9f0c5dedc65fab3189ccf5eda1c8f"
+        },
+        {
+            "path": "clients/ts/src/enums/IxReserve.ts",
+            "sha256": "26510158892de3ce63cc50e725f0f68f1a998131f465801ef750a2d5d9a474b1"
+        },
+        {
+            "path": "clients/ts/src/enums/IxSettlement.ts",
+            "sha256": "7b0c5ad23657001079143adc61d2d36769ffd5dea67ddb7811b476b4eec646b3"
+        },
+        {
+            "path": "clients/ts/src/enums/Module.ts",
+            "sha256": "3e968f5f414db2db006a4b8dbaeb36f9219b55edc67535cb3e2e190f61419d8f"
+        },
+        {
+            "path": "clients/ts/src/enums/ModuleStatus.ts",
+            "sha256": "ddfaeda8d1bee99670b91aca15e7419b3136c8b8a5f77af03731d8daa6141cd3"
+        },
+        {
+            "path": "clients/ts/src/enums/PathwayKind.ts",
+            "sha256": "293c5a1ed0a05d53ca7fe0c2f31d4a46c5002b35f5ffc7191e0972d9aba7011e"
+        },
+        {
+            "path": "clients/ts/src/enums/PathwayStatus.ts",
+            "sha256": "79d2bd4b0d06a2b52b68ac1aaf6aa94b883f28f2c7b73b108cb40901dd720a5b"
+        },
+        {
+            "path": "clients/ts/src/enums/RemoteDomainMode.ts",
+            "sha256": "9ebd73c19ead1ff68174ec837a9a24f47b0ab9debc671a3963152c76e227f72b"
+        },
+        {
+            "path": "clients/ts/src/enums/ReserveDestinationStatus.ts",
+            "sha256": "f9d5252ae54f8f977ed12958d9e4a571a2e04662114391a94ab2cb5941289663"
+        },
+        {
+            "path": "clients/ts/src/enums/Rounding.ts",
+            "sha256": "1ffcc8e1cdb630a3ac9ff538d6f7c2170d3394485e3c798cfa095a7ba27177c4"
+        },
+        {
+            "path": "clients/ts/src/enums/Scope.ts",
+            "sha256": "e1a0ab30e134b478cd8208fd854c582abf5d273217e08ba673439b7139d0b69a"
+        },
+        {
+            "path": "clients/ts/src/enums/SettlementAction.ts",
+            "sha256": "f544388ec327398b5385ce291917b7683329a389cbed524186cecb7d364bd2a8"
+        },
+        {
+            "path": "clients/ts/src/enums/SettlementMode.ts",
+            "sha256": "114bc0fce461b7d2638a685c9fd79f355422f4059561f75189b7f648452578ff"
+        },
+        {
+            "path": "clients/ts/src/enums/WindowKind.ts",
+            "sha256": "f4fb16bbbc6bf52cdff725f5d17e68e2daac27be039ec1a3da1bf0221d34d7b4"
+        },
+        {
+            "path": "clients/ts/src/enums/index.ts",
+            "sha256": "d96ac1b2ab7806ffb5846a1dff5f4ce60f0d9ca656ba06e9556050050047cad7"
+        },
+        {
+            "path": "clients/ts/src/events/AssetConfigUpdatedLog.ts",
+            "sha256": "ebf907dabd6d171153232105539efbccf54d75b401e5b165e8c8e1d917937483"
+        },
+        {
+            "path": "clients/ts/src/events/AssetExtensionRefreshedLog.ts",
+            "sha256": "f7d872f7fae0eff8ea136663be961632aa91f8427cb033f2604848d1bea2ab55"
+        },
+        {
+            "path": "clients/ts/src/events/AssetModeChangedLog.ts",
+            "sha256": "3669be5920ac08008c52769e7c54bdd7352aa5bcb7decb550222a18baba6057a"
+        },
+        {
+            "path": "clients/ts/src/events/AssetRegisteredLog.ts",
+            "sha256": "26fb30e1f0b50194f39f69a25bba641b80982f45c8480082b8b2dfd57af34739"
+        },
+        {
+            "path": "clients/ts/src/events/AuthorityTransferAcceptedLog.ts",
+            "sha256": "a31c6b7b215392c7055a4b2f7bc167ca2c0f7005d9e53d35985666dfe044af38"
+        },
+        {
+            "path": "clients/ts/src/events/AuthorityTransferCancelledLog.ts",
+            "sha256": "7e69de65d0f1f4e9b84c3bcb4f6268dd7ec3f604d91ce3ab0827dc9730725785"
+        },
+        {
+            "path": "clients/ts/src/events/AuthorityTransferProposedLog.ts",
+            "sha256": "6293ede0f971af16ac3330baa1dfd8c4b4e82661a022ad15d8e2447d6b291671"
+        },
+        {
+            "path": "clients/ts/src/events/BasicTokenFreezeLog.ts",
+            "sha256": "bd248aee4d00c09f7ada1f00e33a6dc7a23fd5e30f2058d16e594675fba45d73"
+        },
+        {
+            "path": "clients/ts/src/events/BasicTokenThawLog.ts",
+            "sha256": "ef0e9715c2c06f82a1cfdf4bfbc26f5ac2880d43d3fa5a0ed62aa5b41029fbe6"
+        },
+        {
+            "path": "clients/ts/src/events/ChanceryInitializedLog.ts",
+            "sha256": "62264128729dc2a3262a5a5967a8901276594c126d7e41db237cd039aa3494d1"
+        },
+        {
+            "path": "clients/ts/src/events/ConfigChangeAcceptedLog.ts",
+            "sha256": "be43b207f441eb2f38efceb03b15f2fa5d9adf12fb9a81009cce69bbcc51b105"
+        },
+        {
+            "path": "clients/ts/src/events/ConfigChangeCancelledLog.ts",
+            "sha256": "dc0e7da8fb97181b7a094bd105aba03d917fe17508cc34af2f3ce9489f4c4eeb"
+        },
+        {
+            "path": "clients/ts/src/events/ConfigChangeExpiredLog.ts",
+            "sha256": "4b0cf6ff50963bebbbd652d073d6743e366caef03c28c46e7a8f82142fb80102"
+        },
+        {
+            "path": "clients/ts/src/events/ConfigChangeProposedLog.ts",
+            "sha256": "7a20ee9a7fd7f65bfea5ccaf11d7b6377989906c0d3c3a06aa391facc72498fd"
+        },
+        {
+            "path": "clients/ts/src/events/CrossChainInboundConsumedLog.ts",
+            "sha256": "6a42c594ec9d71895823f243f6c7f35969bfaff41b13651323c50ad5ef7a407a"
+        },
+        {
+            "path": "clients/ts/src/events/CrossChainInboundExpiredLog.ts",
+            "sha256": "ef8ef40e24a265d2c3a7375a2ea3f40f2a773be9d4bd1ffc701cc467a4f42d87"
+        },
+        {
+            "path": "clients/ts/src/events/CrossChainOutboundEmittedLog.ts",
+            "sha256": "060e5edbb72aebbec68a39a0593e2d024b85edbccd697e0620e674065b031fd3"
+        },
+        {
+            "path": "clients/ts/src/events/CrossChainOutboundReclaimedLog.ts",
+            "sha256": "8f8253ea4155e8c35155dfa4f2a1e8c3d586bb9454bd9f5160d9c61740e596c4"
+        },
+        {
+            "path": "clients/ts/src/events/CrossChainSignerSetRegisteredLog.ts",
+            "sha256": "02cf7981e8be1a49ef8ffa41fd169e57f20833dba3b09497b6f01be3ff1f81f9"
+        },
+        {
+            "path": "clients/ts/src/events/CrossChainSignerSetRotatedLog.ts",
+            "sha256": "cdf022b165edc05a73c7d73fb4b605a53edd4fba813f8e512a94307050bbb1b5"
+        },
+        {
+            "path": "clients/ts/src/events/EvidencePolicyRegisteredLog.ts",
+            "sha256": "56ab6ce51a525fbc78af8c27603c50da01a78160a5b68bc49cb089a5906bda1f"
+        },
+        {
+            "path": "clients/ts/src/events/EvidencePolicyUpdatedLog.ts",
+            "sha256": "7e381b1ecad3a1633a13aaa955c3300d9df41238196efecf5caa326212153fbe"
+        },
+        {
+            "path": "clients/ts/src/events/FeePolicyRegisteredLog.ts",
+            "sha256": "f7c1cfab56397df0866a7a11b496feeb2889e9e8426fc2757ad55221811c1466"
+        },
+        {
+            "path": "clients/ts/src/events/FeePolicyUpdatedLog.ts",
+            "sha256": "c6da978615043d876838e122aa2fb556eda2bc0a97927e5126196314a8e4a25f"
+        },
+        {
+            "path": "clients/ts/src/events/IssuedTokenControlChangeLog.ts",
+            "sha256": "a4f40a3a251f7d2c3a33d9d4524a6fe5c66c96aa714f1308620c6d899f9f4816"
+        },
+        {
+            "path": "clients/ts/src/events/IssuedTokenControlInitializedLog.ts",
+            "sha256": "509cd408527e5318887fb214abc76078189d5f967717c4e8bc52a203509620d9"
+        },
+        {
+            "path": "clients/ts/src/events/IssuedTokenDeploymentVerifiedLog.ts",
+            "sha256": "d66cbf7b0a30aeda7868ab330b26f7d4029685d9ebd20898e3ca64bfb302d18e"
+        },
+        {
+            "path": "clients/ts/src/events/IssuedTokenExtensionObservationRefreshedLog.ts",
+            "sha256": "f2d66cb20c376daec5ad20afde970c6bb7ccccc57f31a715567bab4d069fc1c5"
+        },
+        {
+            "path": "clients/ts/src/events/LegacyMigrationEnabledLog.ts",
+            "sha256": "0a627777fa2abe101bf9823f16183ee9a156f1cc06e0bbb38e34fb24c1886593"
+        },
+        {
+            "path": "clients/ts/src/events/LegacyMigrationLog.ts",
+            "sha256": "500025866088ac9c3f52a7eb85d703071b1b7418ec57ea7e3a9cba0ebee3e1c3"
+        },
+        {
+            "path": "clients/ts/src/events/LimitPolicyRegisteredLog.ts",
+            "sha256": "3786a63892b0f0f478a38b2bbfe1f95939cc538b7cc1b21ba31212f1c074177e"
+        },
+        {
+            "path": "clients/ts/src/events/LimitPolicyUpdatedLog.ts",
+            "sha256": "d6b036f278c9ff001633c5eee963e27c1055a9c65e515efa2f25b723e22e37b4"
+        },
+        {
+            "path": "clients/ts/src/events/ModuleActivationStateInitializedLog.ts",
+            "sha256": "c44b4467842f979ac69f50c64badcf658917def826e03bb856c28f65bf9d9df6"
+        },
+        {
+            "path": "clients/ts/src/events/ModuleStatusChangedLog.ts",
+            "sha256": "8e2272b61708aeba6dbf3af4e6888083b9db9a6443c00ee7d95ad4be30e5634f"
+        },
+        {
+            "path": "clients/ts/src/events/PathwayPolicyRegisteredLog.ts",
+            "sha256": "b51e5e075512faf695a5045fd4a75f78a33fd5ab460d25296fb5d47f9547024b"
+        },
+        {
+            "path": "clients/ts/src/events/PathwayPolicyUpdatedLog.ts",
+            "sha256": "377853d94fdebcfd630d108aa7bcaca9fa0e818bc1f23872db30608b379c8839"
+        },
+        {
+            "path": "clients/ts/src/events/PathwayStatusChangedLog.ts",
+            "sha256": "e9c0186b613ffc3d6c0d634b5b3e42976a0f594d9b2d13a5a17fdb3bae27e06b"
+        },
+        {
+            "path": "clients/ts/src/events/PauseStateChangeLog.ts",
+            "sha256": "f2f0733863448b3c39c39f02a1cfda43f00ed1f79a1a64faedd44463f328491d"
+        },
+        {
+            "path": "clients/ts/src/events/PermissionRevokedLog.ts",
+            "sha256": "ca7ff6b9730a6de94bfd7f91109d4a83b3e08fc466cba39378b5d32ef690d102"
+        },
+        {
+            "path": "clients/ts/src/events/PermissionUpsertedLog.ts",
+            "sha256": "31535b76846f621608fd7a45ce5719cfe2dde5d11628d5c2f8282ab6ebb4fcec"
+        },
+        {
+            "path": "clients/ts/src/events/RemoteDomainPauseRelaxedLog.ts",
+            "sha256": "151a09cb30bb551769b3b7b3450c1fd414df2deb7e9978a24d0cbd1bf229d297"
+        },
+        {
+            "path": "clients/ts/src/events/RemoteDomainPolicyRegisteredLog.ts",
+            "sha256": "8e849c044a81eba87c21b7bdc784befafef9c2cafc347b59131684c5a28034c7"
+        },
+        {
+            "path": "clients/ts/src/events/RemoteDomainPolicyUpdatedLog.ts",
+            "sha256": "5aad3fd6990522cfa2fb7030254e788818c7e7f7a5cffdff49b7703668d76755"
+        },
+        {
+            "path": "clients/ts/src/events/ReserveDestinationRegisteredLog.ts",
+            "sha256": "44f2d4c7c53f2bbaa5c343d45ccba81b6ae97a09eafdd396838f55bf55e19ffb"
+        },
+        {
+            "path": "clients/ts/src/events/ReserveDestinationStatusChangedLog.ts",
+            "sha256": "5f495ff7ef2e416d1f60df0fe8d5a3e4e363be083aab0e14cfa18b8582ae05b0"
+        },
+        {
+            "path": "clients/ts/src/events/ReserveWithdrawalLog.ts",
+            "sha256": "408ad984579523acee4360441ed8efe16aee531ad4f6a8d85ef10591ef0628ef"
+        },
+        {
+            "path": "clients/ts/src/events/SettlementIntentCancelledLog.ts",
+            "sha256": "8103aad8320b756c654ee370e007128597c7430e292d6274d641683ffd172086"
+        },
+        {
+            "path": "clients/ts/src/events/SettlementIntentCreatedLog.ts",
+            "sha256": "b00a6873d7fd0c766ffc74596b1ba33c1da711d36e7ae77f00add576a4f3e9f0"
+        },
+        {
+            "path": "clients/ts/src/events/SettlementIntentExpiredLog.ts",
+            "sha256": "0777814ed9a2cb46ba01bc73a365a18edd5a94005e3c01dcbf808fc26d21befd"
+        },
+        {
+            "path": "clients/ts/src/events/SettlementMintLog.ts",
+            "sha256": "02a308ced62b256f6767e650be5830669affbd1d40a9d61c857167d30f6c2f03"
+        },
+        {
+            "path": "clients/ts/src/events/SettlementPolicyRegisteredLog.ts",
+            "sha256": "54cde473ab45f8243d1af2efe5c93a913b04f9d3f06b41eefaf291b7ba1527e4"
+        },
+        {
+            "path": "clients/ts/src/events/SettlementRedeemLog.ts",
+            "sha256": "21be860e3ce76cfa3704842d8f778181634303599005c206faebebf075780a21"
+        },
+        {
+            "path": "clients/ts/src/events/UsageWindowInitializedLog.ts",
+            "sha256": "c02ea76ecb2494988652a51316c126051d9659c34ef9936fccb0f510fdb3c3ac"
+        },
+        {
+            "path": "clients/ts/src/events/UsageWindowRolledLog.ts",
+            "sha256": "b9a68ecc0f11cc6f9160922de8f27fc5b70050c28577bff74c929e26c89a3bc8"
+        },
+        {
+            "path": "clients/ts/src/events/index.ts",
+            "sha256": "a986eea22b92b1fa763ed56176fc711eb668e51dd1b514c5936635fa5afe0608"
+        },
+        {
+            "path": "clients/ts/src/index.ts",
+            "sha256": "4d4b641f38c8c69654fb698411cb98b8e6393a339afc7ebd8546cdf1e2afa553"
+        },
+        {
+            "path": "clients/ts/src/instructions/AcceptAuthorityTransferInstruction.ts",
+            "sha256": "eb2580bf02791cc29a98c1c46ab06aa191aa0ca7e38a5d4d2e9b34091a733183"
+        },
+        {
+            "path": "clients/ts/src/instructions/AcceptConfigChangeInstruction.ts",
+            "sha256": "b2d6dd9bbd4634d0545d52bc0f34f24af2a0c09b7896d4ff0a7aa88b8d6dccbb"
+        },
+        {
+            "path": "clients/ts/src/instructions/CancelConfigChangeInstruction.ts",
+            "sha256": "150ed1f39965927c2b714401729ca99c25122076101aa29464e943bf24c3e0c0"
+        },
+        {
+            "path": "clients/ts/src/instructions/CancelSettlementIntentInstruction.ts",
+            "sha256": "e6df67b566d9b48e808cb5e2345c80a901ba15e40c62dbb867292c7b1a4ebfb7"
+        },
+        {
+            "path": "clients/ts/src/instructions/CloseExpiredConfigChangeInstruction.ts",
+            "sha256": "cdb9b5eeca8a7e17e19e3891d6ab2d89478cd6a30a8d2b7b16c7f383de07352c"
+        },
+        {
+            "path": "clients/ts/src/instructions/CloseExpiredSettlementIntentInstruction.ts",
+            "sha256": "f6e2911ec1d454d5bc5203c5ba8ff616dd1307aeac178fd2923b7c9a167e3881"
+        },
+        {
+            "path": "clients/ts/src/instructions/ConsumeInboundMessageInstruction.ts",
+            "sha256": "89043d380478b5ac515d1f528cdfa5c26463c338939d4b2049a45da771e2ddec"
+        },
+        {
+            "path": "clients/ts/src/instructions/CreateSettlementIntentInstruction.ts",
+            "sha256": "21fb2e32719a593998068c8fdc58c5bb8a29595bf23ee90c64b6158c00fe5fdf"
+        },
+        {
+            "path": "clients/ts/src/instructions/EmitInstruction.ts",
+            "sha256": "41123e8c3189db7d401bfd194388612991cd8faa0e553b1a303a40951c264898"
+        },
+        {
+            "path": "clients/ts/src/instructions/EmitOutboundMessageInstruction.ts",
+            "sha256": "c3a1c844380e74d2eaf6eed8b841cd6584927d94a8b454510b90e07d36aeb017"
+        },
+        {
+            "path": "clients/ts/src/instructions/EnableLegacyMigrationInstruction.ts",
+            "sha256": "a0ff81ea0548bbd86bb3c4e939373e521d003be2998dc10c99aaef639c4daea2"
+        },
+        {
+            "path": "clients/ts/src/instructions/ExpireInboundMessageInstruction.ts",
+            "sha256": "247632d44bcb1f42d730e52e2d074f917bbac137aa1f93d8b7605d1955c829f1"
+        },
+        {
+            "path": "clients/ts/src/instructions/FreezeIssuedTokenAccountInstruction.ts",
+            "sha256": "9d74c4465f4c3f1b57272114303a2461045035b699041359e866ad91bd1250eb"
+        },
+        {
+            "path": "clients/ts/src/instructions/InitializeChanceryInstruction.ts",
+            "sha256": "32db7be627755ffe5019b6a03f6652f840da9053a915d743258fe81a69e8f7f2"
+        },
+        {
+            "path": "clients/ts/src/instructions/InitializeIssuedTokenControlInstruction.ts",
+            "sha256": "c3a0d52793f66d39f57ca312d48ec0ee14617bf1e576e409e75b0966d80a391c"
+        },
+        {
+            "path": "clients/ts/src/instructions/InitializeModuleActivationStateInstruction.ts",
+            "sha256": "53b522c95803b5d02a76638932506451ab6a377df2911d049f2e452fe36ff121"
+        },
+        {
+            "path": "clients/ts/src/instructions/MigrateLegacyToToken2022Instruction.ts",
+            "sha256": "5af94b36806ba07b11cbb522ae5c2b77642f43d6272f355a3034f901cc874fd2"
+        },
+        {
+            "path": "clients/ts/src/instructions/MintDelegatedInstruction.ts",
+            "sha256": "dcb37d109b70e9ca769da485c5f806ecb52e21df98e75a66caa049010b5f2d4f"
+        },
+        {
+            "path": "clients/ts/src/instructions/MintDirectInstruction.ts",
+            "sha256": "f49c1c2b6fd9de2d2a893c4d4cebda4911df1f30603b5395aeffc34b1ea8c3d4"
+        },
+        {
+            "path": "clients/ts/src/instructions/MintTrilateralInstruction.ts",
+            "sha256": "519ee4baa8df12d2553a2709838b2eae3ea117c826022a4523582d297a06b557"
+        },
+        {
+            "path": "clients/ts/src/instructions/ProposeAuthorityTransferInstruction.ts",
+            "sha256": "75a8a9b9085745027f08505297578d02f242b4389877f7e30b4f42da91f09cd0"
+        },
+        {
+            "path": "clients/ts/src/instructions/ProposeConfigChangeInstruction.ts",
+            "sha256": "34faa543cc508499658a894b2f2edf806120c9622206bb1e24bb7a2ab4521fd2"
+        },
+        {
+            "path": "clients/ts/src/instructions/ReclaimExpiredOutboundInstruction.ts",
+            "sha256": "a57636ec7eff51630315de8944e1b9c34932e93ae77b5377574ac9f55241cced"
+        },
+        {
+            "path": "clients/ts/src/instructions/RedeemDelegatedInstruction.ts",
+            "sha256": "ebecec2674ab184613c6aa20040e717a68d30138d4c41ca8b596c20a49e41f17"
+        },
+        {
+            "path": "clients/ts/src/instructions/RedeemDirectInstruction.ts",
+            "sha256": "20453653023461713fea9d00487b1089d331e56517c341e5e13d3dfacecd99d9"
+        },
+        {
+            "path": "clients/ts/src/instructions/RedeemTrilateralInstruction.ts",
+            "sha256": "fda248a324181ee7c64f9c208da3335947a2f04ea1c0e6ea9e8819cb2c1ace9a"
+        },
+        {
+            "path": "clients/ts/src/instructions/RefreshAssetExtensionObservationInstruction.ts",
+            "sha256": "0e9b721df5f1eaa41b6b1c804e4b6b174ee67d35fdb340d800fef14a4beca253"
+        },
+        {
+            "path": "clients/ts/src/instructions/RefreshIssuedTokenExtensionObservationInstruction.ts",
+            "sha256": "7bd496a8d46c8d7fc70509b6691bf64442a1ccb15426b397d438c084df331252"
+        },
+        {
+            "path": "clients/ts/src/instructions/RegisterAssetInstruction.ts",
+            "sha256": "2a394bf2ac2130421c816a5629f9af561a7597fa004569c085cfd683e5821365"
+        },
+        {
+            "path": "clients/ts/src/instructions/RegisterCrossChainSignerSetInstruction.ts",
+            "sha256": "af687120ce1cf59bc902b150440b8f50c00e7112412b19265955f2995ec3ec1a"
+        },
+        {
+            "path": "clients/ts/src/instructions/RegisterEvidencePolicyInstruction.ts",
+            "sha256": "bf4bffdc7f60d0a39ebaaa372b260b25cf0e1362f6fde19fc8961f017b7a1a99"
+        },
+        {
+            "path": "clients/ts/src/instructions/RegisterFeePolicyInstruction.ts",
+            "sha256": "bbb3abd3360eb8945f9d3c219812dbab0cf916b03e3933e921c02ee6b9ce764b"
+        },
+        {
+            "path": "clients/ts/src/instructions/RegisterLimitPolicyInstruction.ts",
+            "sha256": "45d7f40ac5b8a1576c03616f28ce7ae514cff304469ab438aa21ac491587f92f"
+        },
+        {
+            "path": "clients/ts/src/instructions/RegisterPathwayPolicyInstruction.ts",
+            "sha256": "4fc4ee092054cb6dd10b6c509109a4790ee0c6bd30f875aae9612f47d218d435"
+        },
+        {
+            "path": "clients/ts/src/instructions/RegisterRemoteDomainPolicyInstruction.ts",
+            "sha256": "6d2cba21149191151a713c3e244a24dab9eb68b028f9c16841c310480bd02e66"
+        },
+        {
+            "path": "clients/ts/src/instructions/RegisterReserveDestinationWithPendingInstruction.ts",
+            "sha256": "5d95a5d99c30ab4b2b09c55c1030722dca6b6f27c3d653b7615e5932456b5f4f"
+        },
+        {
+            "path": "clients/ts/src/instructions/RegisterSettlementPolicyInstruction.ts",
+            "sha256": "9088a2386eb3c2ab5fb250a565cc95c098eaab17c3f1e0c10a1f17e589b63372"
+        },
+        {
+            "path": "clients/ts/src/instructions/RelaxRemoteDomainPauseInstruction.ts",
+            "sha256": "a5a75489feb187fbde3ad8238847011e256fd675de605b77dafbc5a05c59940b"
+        },
+        {
+            "path": "clients/ts/src/instructions/RelaxRemoteDomainPauseWithPendingChangeInstruction.ts",
+            "sha256": "14c36a722e2d3207f64b6149f386f48817af0763a819ec8c1653e4209aa59853"
+        },
+        {
+            "path": "clients/ts/src/instructions/RestrictRemoteDomainPauseInstruction.ts",
+            "sha256": "b748dc66a2c542692d8ed72d17d0d1da5b3363a4a9ec68e8a3d46c0183f0027b"
+        },
+        {
+            "path": "clients/ts/src/instructions/RevokePermissionInstruction.ts",
+            "sha256": "24da6437d045e7ad880e8e4d770d9bc5d7c870137901c77b2f18c7dea46e0e32"
+        },
+        {
+            "path": "clients/ts/src/instructions/RotateCrossChainSignerSetInstruction.ts",
+            "sha256": "d0c87c65772c23c0ff40e9c3d4b647ba956c9d8f9bf19ebe39344ef47523b73f"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetAssetModeInstruction.ts",
+            "sha256": "84f9b15d5c7823506b678a372d774a73b5506b9d6e2d67f0bcec6f0318295465"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetAssetModeWithPendingChangeInstruction.ts",
+            "sha256": "823554644b582b0a3699f8cd482b9212c18cfd19e30d0435d5c9d8025fa9a115"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetAssetPauseInstruction.ts",
+            "sha256": "2255b99d46e0f205b371250a83e3347c5947735ea7beaf69abeba09c9444b30d"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetCounterpartyPauseInstruction.ts",
+            "sha256": "7ced74e358dc46ad977565a0dc202b0d751397ec7507378149e89af1a6873b70"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetExecutorPauseInstruction.ts",
+            "sha256": "fe9c48ca581bcf68a7ce61b0b2a9484c81d33777c969e15be11d2cbb431dee57"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetGlobalPauseInstruction.ts",
+            "sha256": "1268eb96e6ceab80f54d7a570272e5fb93f16c0ed27ba999f302ce8e0b2ea1e6"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetModuleStatusInstruction.ts",
+            "sha256": "0999ae3ec2ed6c4487e7f8640c6bb26a2b72dc6ac59832b854472b4df0abac68"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetModuleStatusWithPendingChangeInstruction.ts",
+            "sha256": "0b32b1173f788020f268c77ecc8a826516c7b4cffed56c9d8e16ff2db39d6c28"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetPathwayPauseInstruction.ts",
+            "sha256": "2afb47033a1e50f3808bf81b68a46582f233d38f182f74567e405c88a1265457"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetReserveDestinationStatusInstruction.ts",
+            "sha256": "c256a150b61c91f8cd6e6b32c566d054d8de1c434984065e3739820e3b520d09"
+        },
+        {
+            "path": "clients/ts/src/instructions/SetReserveDestinationStatusWithPendingInstruction.ts",
+            "sha256": "2b500dbf7be57ee15d726839681f418f0bacaa8647d6de0470145c60250bbbf6"
+        },
+        {
+            "path": "clients/ts/src/instructions/ThawIssuedTokenAccountInstruction.ts",
+            "sha256": "b3188746613e18a505f66021319cadf5120821471e9c3cb5557f81944f180679"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdateAssetConfigInstruction.ts",
+            "sha256": "bebf97f6e940186f1e32d6cfc2e21a1563e6fe6d52c848e2727fd9f48db4ad1a"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdateAssetConfigWithPendingChangeInstruction.ts",
+            "sha256": "b2ec7506aa8ca57a1abcae520176f539a4f2d48300d918ab8b507cec7306d7a8"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdateEvidencePolicyInstruction.ts",
+            "sha256": "c826599c71db1c0abb4d21a9635abafe08c2a4fa7ff7bed9eb5ac51772dfddea"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdateEvidencePolicyWithPendingChangeInstruction.ts",
+            "sha256": "da1447e09bc7340fb89ae98455b0081ea047fff999f59306f88f054632a54c76"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdateFeePolicyInstruction.ts",
+            "sha256": "8b1891a45f3428a335942952dda296d060672bc1a3e2bb717508cdf275b95e88"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdateFeePolicyWithPendingChangeInstruction.ts",
+            "sha256": "d8ebd181c40cebc74a0c78c1989fd1d873d0ffc795d55f4b3544827bcfc55f0a"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdateLimitPolicyInstruction.ts",
+            "sha256": "a7ce08f971308cc6e18a5847d77f3b700c5295f840c908eac3ce530e5534ce70"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdateLimitPolicyWithPendingChangeInstruction.ts",
+            "sha256": "be61829707c89f772e02ba7b975cbad56ebfcc2f92727de8472def648b09030a"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdatePathwayPolicyInstruction.ts",
+            "sha256": "5945d0daa16a15e4300d17c4a94f994733d9ae01e2efdf6e50d3eb22ea3e9190"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdatePathwayPolicyWithPendingChangeInstruction.ts",
+            "sha256": "6f53bf408c4f6f256666af6d1f4bed72749f27b5bb68db69c053dda95c8c01c8"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdateRemoteDomainPolicyInstruction.ts",
+            "sha256": "04bea1adfb58fd2fdb9b94fdddadd1cb28c6d7b6e17aec4ba53a26532eb73c10"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpdateRemoteDomainPolicyWithPendingChangeInstruction.ts",
+            "sha256": "482c5c69dbb1510a9703d30615005fb309ef55f2bf574fdc9b58d153e7204007"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpsertPermissionInstruction.ts",
+            "sha256": "63172358a9231c5f8c9d7bab431e9cab05e47902b274d5c19980192bcc0b0b33"
+        },
+        {
+            "path": "clients/ts/src/instructions/UpsertPermissionWithPendingChangeInstruction.ts",
+            "sha256": "eb58ac9a48ac6b98a993aeee6ba03669835377a4fdbe30131c5ed42e746ffc74"
+        },
+        {
+            "path": "clients/ts/src/instructions/VerifyIssuedTokenDeploymentInstruction.ts",
+            "sha256": "d983f3fff8fa1e9f48bbcfbdf25f26216819761a29ce7af6d74756795bd6e3c7"
+        },
+        {
+            "path": "clients/ts/src/instructions/WithdrawReserveInstruction.ts",
+            "sha256": "812947e6e74289578084ee81431427b08f643eb803fa92725c70c5b51e565f3d"
+        },
+        {
+            "path": "clients/ts/src/instructions/index.ts",
+            "sha256": "097eec16b97ffff8759d45b5acf1fad4d0f684699515d676e29adfc8a159f951"
+        },
+        {
+            "path": "clients/ts/src/types/AttestationSignature.ts",
+            "sha256": "aa8adc8f99efae78458bc0d729f47340211bf8136e63e9e9ca09d6e8a29fa22e"
+        },
+        {
+            "path": "clients/ts/src/types/index.ts",
+            "sha256": "97102517b6d72637d1a221b47495dbb45c420a2afd7f0690fd9868537c335a78"
+        },
+        {
+            "path": "clients/ts/tests/ChanceryProgram.accounts.generated.test.ts",
+            "sha256": "c81b1c58a76bc230e84b87334bd379d4bc0947d6f28f7a82166f70172d30ba45"
+        },
+        {
+            "path": "clients/ts/tests/ChanceryProgram.instructions.generated.test.ts",
+            "sha256": "56bb31dc773734afd6694f7a8dd2b7bcd98843942cbbec344cbe4bc894d568dd"
+        },
+        {
+            "path": "clients/ts/tests/ChanceryProgram.integration.generated.test.ts",
+            "sha256": "f7c649c4dd8d20df3d0d277966d7365be047e2ff3e7044b24e3234e18ffb4d45"
+        },
+        {
+            "path": "clients/ts/tests/ChanceryProgram.types.generated.test.ts",
+            "sha256": "dcc880d75b38ba8a60f3127bfa36b289d9e98d2b4fdb749ddf5e748e2e9d20b0"
+        },
+        {
+            "path": "programs/chancery/idl/idl.json",
+            "sha256": "8a0bf05c739af32cb15dfec02be5680b9e28813185afebd0f90b4237019e1002"
+        }
+    ]
+}

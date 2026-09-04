@@ -1,0 +1,16 @@
+{
+    "schema": "chancery-upgrade-verified-build-evidence/v1",
+    "captured_at_utc": "2026-09-03T18:48:23.166Z",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "candidate_record_sha256": "aaa2d9ef757e7b0f86135e13a628baea68408ef039a09adeda526a80e045a716",
+    "uploader": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L",
+    "repository_url": "https://github.com/SolomonLabs/chancery.git",
+    "commit": "0dafa95d1aded954de098208f0f515d436aa496c",
+    "candidate_executable_hash": "ade6be80748d4a3013bd941bbaf31cad0c125d75fe5d53c9035545be42da2ed1",
+    "pda_listing": {
+        "endpoint": "primary",
+        "output": "Found 2 verification PDA(s) for program ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz:\n\n----------------------------------------------------------------\nAddress: 6z1CGVPWB1TDdnCGNHGnEhEWiNqy2MdofLQfHBj5kTLx\n----------------------------------------------------------------\nProgram Id: ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz\nSigner: Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d\nGit Url: https://github.com/SolomonLabs/chancery\nCommit: 84a4669bca5e0071bab61e7fb3c7a3d8f84c2625\nDeployed Slot: 436193686\nArgs: [\"--library-name\", \"chancery\", \"--base-image\", \"solanafoundation/solana-verifiable-build@sha256:588d0c6f45c2faa4456c7b8279897d8af8c6cd17e9613bb8ddf622a820039eb2\", \"--arch\", \"v0\", \"--\", \"--features\", \"embed-metadata\"]\nVersion: 0.5.1\n\n----------------------------------------------------------------\nAddress: B3e9KjjXJbLSLUWLgdRBjxmLieTh1roEqCcqWr6HvoY7\n----------------------------------------------------------------\nProgram Id: ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz\nSigner: 934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L\nGit Url: https://github.com/SolomonLabs/chancery.git\nCommit: 0dafa95d1aded954de098208f0f515d436aa496c\nDeployed Slot: 444033132\nArgs: [\"--library-name\", \"chancery\", \"--base-image\", \"solanafoundation/solana-verifiable-build@sha256:588d0c6f45c2faa4456c7b8279897d8af8c6cd17e9613bb8ddf622a820039eb2\", \"--arch\", \"v0\", \"--\", \"--features\", \"embed-metadata\"]\nVersion: 0.5.1\n\n",
+        "output_sha256": "1f842099e1296a5aaa8d4744814603add366b369b2d3bb8ec806999eb2b5b55c"
+    },
+    "remote_job": null
+}

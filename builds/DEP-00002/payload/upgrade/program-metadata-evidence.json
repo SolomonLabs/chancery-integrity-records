@@ -1,0 +1,49 @@
+{
+    "schema": "chancery-upgrade-program-metadata-evidence/v1",
+    "captured_at_utc": "2026-09-03T18:48:22.969Z",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "candidate_record_sha256": "aaa2d9ef757e7b0f86135e13a628baea68408ef039a09adeda526a80e045a716",
+    "endpoints": [
+        "primary",
+        "secondary"
+    ],
+    "seeds": [
+        {
+            "seed": "idl",
+            "sealed_snapshot_path": "artifacts/candidate/idl.json",
+            "sealed_snapshot_sha256": "8a0bf05c739af32cb15dfec02be5680b9e28813185afebd0f90b4237019e1002",
+            "canonical_content_sha256": "a911aac1f97f2528b8643883cf965875711a50517ef9e94e6e3075546febfad9",
+            "readbacks": [
+                {
+                    "endpoint": "primary",
+                    "fetched_sha256": "8a0bf05c739af32cb15dfec02be5680b9e28813185afebd0f90b4237019e1002",
+                    "canonical_content_sha256": "a911aac1f97f2528b8643883cf965875711a50517ef9e94e6e3075546febfad9"
+                },
+                {
+                    "endpoint": "secondary",
+                    "fetched_sha256": "8a0bf05c739af32cb15dfec02be5680b9e28813185afebd0f90b4237019e1002",
+                    "canonical_content_sha256": "a911aac1f97f2528b8643883cf965875711a50517ef9e94e6e3075546febfad9"
+                }
+            ]
+        },
+        {
+            "seed": "security",
+            "sealed_snapshot_path": "artifacts/candidate/security/007.bin",
+            "sealed_snapshot_sha256": "f62e6b1c1c833ff501653cfacf440bddbe05baaeafcdc623252bd7b3f8a5d457",
+            "canonical_content_sha256": "f85f1a4413e9312dabef92875d80f0c2a35dbb4e0fc05dd7bcf3ec3b51897cc6",
+            "readbacks": [
+                {
+                    "endpoint": "primary",
+                    "fetched_sha256": "f62e6b1c1c833ff501653cfacf440bddbe05baaeafcdc623252bd7b3f8a5d457",
+                    "canonical_content_sha256": "f85f1a4413e9312dabef92875d80f0c2a35dbb4e0fc05dd7bcf3ec3b51897cc6"
+                },
+                {
+                    "endpoint": "secondary",
+                    "fetched_sha256": "f62e6b1c1c833ff501653cfacf440bddbe05baaeafcdc623252bd7b3f8a5d457",
+                    "canonical_content_sha256": "f85f1a4413e9312dabef92875d80f0c2a35dbb4e0fc05dd7bcf3ec3b51897cc6"
+                }
+            ]
+        }
+    ],
+    "verified": true
+}

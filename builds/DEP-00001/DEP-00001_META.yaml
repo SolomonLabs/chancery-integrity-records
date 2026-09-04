@@ -1,0 +1,68 @@
+schema: record-schema
+schema_version: 1
+id: DEP-00001
+series_code: DEP
+series: 1
+title: "Chancery Mainnet Initial Deployment and Release Batch"
+slug: chancery-mainnet-initial-deployment
+summary: "Cryptographically signed initial deployment evidence batch for ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz."
+status:
+  phase: final
+  last_updated: 2026-08-06T18:15:18.365Z
+  confidentiality: "Controlled deployment record"
+documents:
+  primary:
+    - path: DEP-00001_DOC-deployment-report.md
+      label: Deployment and Release Report
+  secondary:
+    - path: DEP-00001_PLAN-deployment-batch.json
+      label: Reviewed Batch Plan
+    - path: DEP-00001_MAN-artifact-manifest.json
+      label: Artifact Manifest
+    - path: DEP-00001_ATT-deployer-attestation.json
+      label: Deployer Attestation
+    - path: DEP-00001_VER-verification.json
+      label: Verification Receipt
+    - path: DEP-00001_EVD-evidence-dossier.json
+      label: Typed Evidence Dossier Data
+    - path: DEP-00001_DOC-evidence-dossier.md
+      label: Detailed Evidence Dossier
+    - path: DEP-00001_DOC-cryptographic-summary.md
+      label: Cryptographic Summary
+  index:
+    path: DEP-00001_IND-index.md
+assembly:
+  pack:
+    - path: DEP-00001_DOC-deployment-report.md
+      doc_type: DOC
+      precedence: 10
+    - path: DEP-00001_DOC-evidence-dossier.md
+      doc_type: DOC
+      precedence: 12
+    - path: DEP-00001_DOC-cryptographic-summary.md
+      doc_type: DOC
+      precedence: 15
+    - path: DEP-00001_IND-index.md
+      doc_type: IND
+      precedence: 20
+  packet:
+    path: pdf/DEP-00001_PKT-filing.pdf
+extensions:
+  formatting:
+    profile: deployment-release
+  rendering:
+    default_profile: deployment-release
+  deployment_release:
+    batch_id: DEP-00001
+    batch_kind: initial_deployment
+    sequence: 1
+    network: mainnet
+    cluster: mainnet-beta
+    program_id: ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz
+    source_release: "v1.0.0"
+    source_revision: "84a4669bca5e0071bab61e7fb3c7a3d8f84c2625"
+    expected_deployer_public_key: Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d
+    previous_record_id: null
+    manifest_path: DEP-00001_MAN-artifact-manifest.json
+    attestation_path: DEP-00001_ATT-deployer-attestation.json
+    verification_path: DEP-00001_VER-verification.json

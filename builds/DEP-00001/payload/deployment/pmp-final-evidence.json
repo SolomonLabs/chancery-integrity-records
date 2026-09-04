@@ -1,0 +1,24 @@
+{
+    "schema_version": 1,
+    "verified_at": "2026-08-06T18:13:10.149Z",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "verification": "live-refetch-final-activation",
+    "records": [
+        {
+            "seed": "idl",
+            "sourcePath": "/mnt/f/solomon-labs/labs-code/chancery/programs/chancery/idl/idl.json",
+            "sourceSha256": "7ac84ca1ef41d68d3b8b947c428cf3f0f0b4db89dad1023411fc71d06054daa0",
+            "fetchedPath": "/mnt/f/solomon-labs/labs-code/chancery/.mainnet/pmp-idl-readback-primary-idl.json",
+            "fetchedSha256": "7ac84ca1ef41d68d3b8b947c428cf3f0f0b4db89dad1023411fc71d06054daa0",
+            "canonicalContentSha256": "c51e52dabca154e531e2cb228bacecefe71ac59bba51053d31f50d533f94ca9a"
+        },
+        {
+            "seed": "security",
+            "sourcePath": "/mnt/f/solomon-labs/labs-code/chancery/artifacts/security.json",
+            "sourceSha256": "f62e6b1c1c833ff501653cfacf440bddbe05baaeafcdc623252bd7b3f8a5d457",
+            "fetchedPath": "/mnt/f/solomon-labs/labs-code/chancery/.mainnet/pmp-security-readback-primary-security.json",
+            "fetchedSha256": "f62e6b1c1c833ff501653cfacf440bddbe05baaeafcdc623252bd7b3f8a5d457",
+            "canonicalContentSha256": "f85f1a4413e9312dabef92875d80f0c2a35dbb4e0fc05dd7bcf3ec3b51897cc6"
+        }
+    ]
+}

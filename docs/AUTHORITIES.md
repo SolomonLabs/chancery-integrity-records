@@ -3,49 +3,37 @@
 Authoritative statement of which key controls which capability, published so
 anyone can verify the arrangement on chain rather than take it on trust.
 
-Signer identities and member public keys are **not** published. Membership of a
-authority multisig is a personal security exposure for the holder
-and disclosing it converts distributed control into a target list. Thresholds,
-timelocks, member counts and multisig addresses are published, because those
-determine what the arrangement can actually do - and all of them are readable
-from chain by anyone who wants to check this document against reality.
+Signer identities and member public keys are not restated in this document.
+Membership of an authority multisig is a personal security exposure for the
+holder and restating it converts distributed control into a target list.
+Thresholds, timelocks, member counts and multisig addresses are published,
+because those determine what the arrangement can actually do and are readable
+from chain.
 
-Last verified against chain: `TBD` at slot `TBD`.
-Note: Deployment is in progress, values to be finalized upon ceremony completion.
+Current as of `2026-09-04`.
+
+Current deployment record:
+[`DEP-00002`](../builds/DEP-00002/DEP-00002_IND-index.md). The program upgrade
+executed at slot `444033132`.
 
 ---
 
 ## Program
 
-| item | address |
+| item | value |
 |---|---|
 | Chancery program | `ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz` |
 | ProgramData | `BWgWFgZxxF2ndC9PgKS5Fa8c2Nv3PUS34mGbvuBw95Ln` |
+| Current release | `chancery-v1.0.1` |
+| Current source revision | `0dafa95d1aded954de098208f0f515d436aa496c` |
 | Issued token (USDv) | `USDvUSpnhCr9yBgj3UyVrD239HRUv4RsHwH2FxsWuMk` |
-| Ceremony lookup table | `5axj81KGJp18dsEq4kH22B7MvkossN8GfHXUVKaeSFUq` (frozen) |
-
-## Ceremony keys
-
-Both are single keys, deliberately, and both are disclosed because their
-capabilities are bounded and end at finalization.
-
-| role | address | capability | after finalization |
-|---|---|---|---|
-| Deployer | `Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d` | Deploys the program, pays fees and rent, holds the upgrade and setup authority during the ceremony | Holds no authority; member of no authority multisig |
-| Ceremony approver | `Auth1vhLrYyx3wELRP21HJMdER9AEZQvm7enNKRnTpq8` | Signs the four gate approvals: inert deployment, activation, canary, ProgramData handoff | Retains no on-chain capability |
-
-The approver must differ from every destination authority and from every member
-of every authority multisig. That is enforced by the bootstrap plan parser, not
-merely asserted here.
-
----
 
 ## Authority roles
 
 Every role is an autonomous Squads v4 multisig: `config_authority` is null, so
 no external party can reconfigure it, and `rent_collector` is null, so no party
 can reclaim its rent. A multisig's own configuration is changed only by its
-members, through Squads config transactions.
+members through Squads config transactions.
 
 Each role has two addresses. The **multisig account** holds members, threshold
 and timelock. The **vault** is a program-derived address of that multisig and is
@@ -58,6 +46,8 @@ what signs Chancery instructions and holds funds.
 | Operations | `5xhpNfxUtFYDn4A4d1FhcCWP8E52JQJf9iwCmip78axG` | `AyAL6ujt1v2mJSQuUptvTDC3UySecqBMoY7Z1D1bXZhV` |
 | Emergency | `uRd4UGLznc2YW2N6bVvVxwaRCCKwEfuG2VuokRfajNQ` | `32W3GbcTPb8J1mhrqrZrUETQkKv5FeigZpAmcoitNxkk` |
 | Treasury | `AqSWejgnsyE7N32TKiaVgtqiBMxRQP5vm5bCDkejaePQ` | `9TY8Wy4SMfrisMUfPK27sA4JysCdAYuNb7KAT45dCvMv` |
+| Enforcement | `E2RkC3FCXPGrDee2w2NuSmbNZ5TQqxPCrmjPhRJaoHXZ` | `8aV9vKcUZHzcqHMmSN8HtYkWPviariX7YyfxSRzF5Q3K` |
+| Insurance admin | `H8yk1vwT8Mg84X9cMNgUkz2BrVhuVoTPxAzTUGH8LBif` | `AHSG9gmossBk6Bm8heSXHxAJ6qJPeWUzwcv29Z5WQPb7` |
 
 Every vault is derivable and should be checked rather than trusted:
 `PDA(["multisig", <multisig account>, "vault", 0], SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf)`
@@ -76,22 +66,17 @@ Every vault is derivable and should be checked rather than trusted:
 
 ---
 
-## Authority strength
+## Current authority configuration
 
-Thresholds, member counts and timelocks are **minimums**. A multisig configured
-more strongly than required is compliant: the ceremony gate checks floors, not
-equality, so authority can be strengthened at any time without re-attesting the
-deployment.
-
-### Required at finalization
-
-| role | min threshold | min voting members | min Squads timelock |
-|---|---|---|---|
-| Program upgrade authority | 3 | 5 | 86 400 s (24 h) |
-| Governance | 3 | 5 | 0 |
-| Operations | 1 | 5 | 0 |
-| Emergency | 1 | 5 | 0 |
-| Treasury | 3 | 5 | 0 |
+| role | threshold | voting members | Squads timelock |
+|---|---:|---:|---:|
+| Program upgrade authority | 3 | 8 | 2 days |
+| Governance | 3 | 6 | N/A |
+| Operations | 2 | 7 | N/A |
+| Emergency | 1 | 6 | N/A |
+| Treasury | 2 | 5 | N/A |
+| Enforcement | 2 | 5 | N/A |
+| Insurance admin | 2 | 5 | N/A |
 
 Only the upgrade authority carries a Squads timelock. The others are governed by
 Chancery's own authority timelock and by per-change risk-class timelocks in the
@@ -102,18 +87,6 @@ program, which apply regardless of how quickly a multisig reaches quorum.
 Generated by `tools/verify-deployment.mjs`; replace from its output rather than
 editing by hand.
 
-| role | threshold | voting members | Squads timelock | meets minimum |
-|---|---|---|---|---|
-| Program upgrade authority | `<n>` | `<n>` | `<n>` s | `<yes/no>` |
-| Governance | `<n>` | `<n>` | `<n>` s | `<yes/no>` |
-| Operations | `<n>` | `<n>` | `<n>` s | `<yes/no>` |
-| Emergency | `<n>` | `<n>` | `<n>` s | `<yes/no>` |
-| Treasury | `<n>` | `<n>` | `<n>` s | `<yes/no>` |
-
-Where current configuration is weaker than the finalization minimum, the
-deployment is not finalized, and this table says so rather than omitting the
-row.
-
 ---
 
 ## Program-level timelocks
@@ -121,16 +94,20 @@ row.
 Independent of Squads. Applied by the program to configuration changes by risk
 class, and not bypassable by any authority.
 
-| risk class | timelock |
-|---|---|
-| 2 | ~2 hours |
-| 4 | ~24 hours |
+| risk class | minimum timelock |
+|---|---:|
+| Restrictive immediate (0) | 0 s |
+| Routine operations (1) | 0 s |
+| Widening (2) | 7,200 s |
+| High impact (3) | 28,800 s |
+| Dangerous (4) | 86,400 s |
+| Irreversible (5) | 172,800 s |
 
-Changes mature sequentially, not in parallel, so a batch takes the sum of its
-timelocks. A `PendingConfigChange` also carries an expiry; an expired change can
-be swept permissionlessly by anyone and must be re-proposed.
+A `PendingConfigChange` carries an expiry. An expired change can be swept
+permissionlessly and must be re-proposed.
 
-Authority transfers carry a further Chancery timelock of `9000` slots (~1 hour).
+Authority transfers carry a further Chancery timelock of at least `12000`
+slots.
 
 ---
 
@@ -141,58 +118,36 @@ Top-line only. Parameters below this level are internal.
 | asset | mint | mode |
 |---|---|---|
 | USDC | `EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v` | `ACTIVE` |
-| USDT | `<mint>` | `WIND_DOWN` |
-| USDG | `<mint>` | `WIND_DOWN` |
-| PYUSD | `<mint>` | `WIND_DOWN` |
-| USDv | `USDvUSpnhCr9yBgj3UyVrD239HRUv4RsHwH2FxsWuMk` | issued token |
+| USDT | `Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB` | `WIND_DOWN` |
+| USDG | `2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH` | `WIND_DOWN` |
+| PYUSD | `2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo` | `WIND_DOWN` |
+| USDv | `USDvUSpnhCr9yBgj3UyVrD239HRUv4RsHwH2FxsWuMk` | `WIND_DOWN` |
 
-`ACTIVE` assets accept deposits and redemptions. `WIND_DOWN` assets are
-registered but accept no deposits; redemption of existing positions remains.
-
-| parameter | value |
-|---|---|
-| Deposit rate | `<n>` / 1e9 |
-| Redeem rate | `<n>` / 1e9 |
-| Minimum deposit | `<n>` base units |
-| Minimum redeem | `<n>` base units |
-| Maximum single settlement | `<n>` base units |
-
-Rates are bounded at par (`1000000000`) by the plan parser: they may only ever
-be a haircut, never a premium.
+`USDv` is the issued token. `ACTIVE` assets accept deposits and redemptions.
+`WIND_DOWN` assets accept no deposits; redemption of existing positions
+remains available.
 
 ## Module status
 
 | module | status |
 |---|---|
 | Settlement | enabled |
-| Reserve | enabled, outflow enabled |
+| Reserve | enabled; outflow `DISABLED_CANARY` |
 | Permissions | enabled |
-| Cross-chain | launch-disabled |
+| Cross-chain | disabled |
 | Insurance | not enabled |
 | Legacy migration | enabled |
-
-## Effective timestamps
-
-| event | timestamp | evidence |
-|---|---|---|
-| Program deployed | `<utc>` | `inert-binary-deployment-evidence.json` |
-| Bootstrap completed | `<utc>` | `bootstrap-evidence.json` |
-| Activation completed | `<utc>` | `mainnet-activation-evidence.json` |
-| Canary executed | `<utc>` | `canary-execution-evidence.json` |
-| Authorities handed off | `<utc>` | `authority-ceremony.json` |
-| ProgramData handed off | `<utc>` | `program-upgrade-authority.json` |
-| Authorities finalized | `<utc>` | `authorities-finalization-evidence.json` |
 
 ---
 
 ## Verifying this document
 
-Nothing here requires trust:
-
 ```bash
-node tools/verify-deployment.mjs --rpc <url> --release builds/<release>/
+node tools/verify-deployment.mjs \
+    --rpc <url>
 ```
 
-That reads a published release's evidence, reproduces the derivations, and
-compares against live chain state. Any discrepancy between this document and
-chain is a defect in this document; chain is authoritative.
+That selects the latest retained deployment record, validates the retained
+payload against each record manifest, and compares the current deployment and
+authority configuration against live chain state. Any discrepancy between this
+document and chain is a defect in this document; chain is authoritative.

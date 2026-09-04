@@ -1,0 +1,287 @@
+{
+    "schema_version": 1,
+    "hash_algorithm": "sha256",
+    "evidence_class": "self-recorded-execution-log",
+    "generated_at": "2026-09-03T14:54:27.041Z",
+    "source_revision": "0dafa95d1aded954de098208f0f515d436aa496c",
+    "source_hash": "4274b791d3f644aa2c3eb4e33ac13c8c1954546426011ea678dcec0cd2eeee1e",
+    "release_control_sha256": "1588b0bbf2c8973e03b20a2bfe865a6741695fb0072e0a4ec1672e72d43e6f22",
+    "program_identity": "mainnet",
+    "sbf_target_cluster": "mainnet-beta",
+    "production_release": true,
+    "command": "node scripts/release/RunReleaseSuite.mjs mainnet",
+    "artifact": {
+        "elf_sha256": "1460e69a8e0330a67d73556e6c7690a1b449d54e7e1c3f3f6ab638768c714830",
+        "manifest_sha256": "bd18e97432df9261ccc3a34f3cc68c88e92419cb85e055b7f596c69059b327d6",
+        "source_hash": "4274b791d3f644aa2c3eb4e33ac13c8c1954546426011ea678dcec0cd2eeee1e"
+    },
+    "suites": {
+        "rust_workspace": true,
+        "typescript_unit": true,
+        "litesvm_e2e": true,
+        "cross_chain_local": true,
+        "generated_client": true,
+        "alignment": true,
+        "state_safety": true,
+        "fv_validity": true,
+        "fv_model_parity": true,
+        "fv_remediation_parity": true,
+        "fv_regeneration": true,
+        "fv_readiness": true
+    },
+    "formal_verification": {
+        "path": "artifacts/formal-verification-evidence.json",
+        "sha256": "f6f21d12d6b3855d42c90679184512eef712073c59469c7f350970ec64602407",
+        "qed_readiness_sha256": "bc0652e7a8c71bd3263ae3564bc795fbd9ae7536ae17986738a67195d4515a22",
+        "qedspec_sha256": "eb7867a804b9aeb91e8a06999b63cbddd5ecf36722672a35a0a9ef7f8655f91e",
+        "proofs_sha256": "57c2b8e44b3168438ba862d404924bb0b62be9c2cb8c491cf0a6bed7a1671617"
+    },
+    "executions": [
+        {
+            "name": "no-loader-hooks",
+            "command": "node scripts/validation/ValidateNoRuntimeSourceSubstitution.mjs",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:42:49.016Z",
+            "finished_at": "2026-09-03T14:42:49.057Z",
+            "exit_status": 0
+        },
+        {
+            "name": "release-scope",
+            "command": "node scripts/validation/ValidateReleaseScope.mjs",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:42:49.057Z",
+            "finished_at": "2026-09-03T14:42:49.968Z",
+            "exit_status": 0
+        },
+        {
+            "name": "upgrade-compatibility",
+            "command": "node scripts/validation/ValidateUpgradeCompatibility.mjs",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:42:49.968Z",
+            "finished_at": "2026-09-03T14:42:50.206Z",
+            "exit_status": 0
+        },
+        {
+            "name": "ceremony-tooling-delta",
+            "command": "node scripts/release/WriteCeremonyToolingDelta.mjs",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:42:50.206Z",
+            "finished_at": "2026-09-03T14:42:51.785Z",
+            "exit_status": 0
+        },
+        {
+            "name": "archive-hygiene",
+            "command": "node scripts/validation/ValidateArchiveHygiene.mjs --working-tree",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:42:51.785Z",
+            "finished_at": "2026-09-03T14:42:58.387Z",
+            "exit_status": 0
+        },
+        {
+            "name": "no-environment-config",
+            "command": "node scripts/validation/ValidateNoEnvironmentConfiguration.mjs",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:42:58.388Z",
+            "finished_at": "2026-09-03T14:43:00.140Z",
+            "exit_status": 0
+        },
+        {
+            "name": "generated-clean",
+            "command": "node scripts/validation/ValidateGeneratedTreeClean.mjs",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:43:00.140Z",
+            "finished_at": "2026-09-03T14:43:01.269Z",
+            "exit_status": 0
+        },
+        {
+            "name": "production-source",
+            "command": "node scripts/provenance/ValidateProductionSourceTree.mjs --provenance .release/source-provenance.json",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:43:01.269Z",
+            "finished_at": "2026-09-03T14:43:03.802Z",
+            "exit_status": 0
+        },
+        {
+            "name": "alignment",
+            "command": "node scripts/validation/ValidateAlignment.mjs",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:43:03.802Z",
+            "finished_at": "2026-09-03T14:43:06.078Z",
+            "exit_status": 0
+        },
+        {
+            "name": "network-identity",
+            "command": "node scripts/validation/ValidateNetworkIdentity.mjs --network mainnet",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:43:06.078Z",
+            "finished_at": "2026-09-03T14:43:06.289Z",
+            "exit_status": 0
+        },
+        {
+            "name": "state-safety",
+            "command": "node scripts/validation/ValidateStateSafety.mjs",
+            "suite": "state_safety",
+            "started_at": "2026-09-03T14:43:06.289Z",
+            "finished_at": "2026-09-03T14:43:07.402Z",
+            "exit_status": 0
+        },
+        {
+            "name": "assurance-surface",
+            "command": "node scripts/validation/ValidateAssuranceSurfaceCounts.mjs",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:43:07.402Z",
+            "finished_at": "2026-09-03T14:43:07.621Z",
+            "exit_status": 0
+        },
+        {
+            "name": "repository-provenance",
+            "command": "node scripts/provenance/ValidateRepositoryProvenance.mjs --allow-incomplete",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:43:07.621Z",
+            "finished_at": "2026-09-03T14:43:17.568Z",
+            "exit_status": 0
+        },
+        {
+            "name": "issued-token-launch",
+            "command": "node scripts/validation/ValidateIssuedTokenLaunch.mjs",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:43:17.569Z",
+            "finished_at": "2026-09-03T14:43:17.627Z",
+            "exit_status": 0
+        },
+        {
+            "name": "cross-chain-launch",
+            "command": "node scripts/validation/ValidateCrossChainLaunchDisabled.mjs",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:43:17.627Z",
+            "finished_at": "2026-09-03T14:43:17.665Z",
+            "exit_status": 0
+        },
+        {
+            "name": "rust-workspace",
+            "command": "cargo test --workspace --locked",
+            "suite": "rust_workspace",
+            "started_at": "2026-09-03T14:43:17.665Z",
+            "finished_at": "2026-09-03T14:43:50.062Z",
+            "exit_status": 0
+        },
+        {
+            "name": "build-sbf",
+            "command": "node scripts/release/BuildSbfArtifact.mjs --config config/builds/mainnet.json",
+            "suite": "litesvm_e2e",
+            "started_at": "2026-09-03T14:43:50.062Z",
+            "finished_at": "2026-09-03T14:44:45.741Z",
+            "exit_status": 0
+        },
+        {
+            "name": "release-typecheck",
+            "command": "yarn typecheck:release",
+            "suite": "typescript_unit",
+            "started_at": "2026-09-03T14:44:45.741Z",
+            "finished_at": "2026-09-03T14:44:52.825Z",
+            "exit_status": 0
+        },
+        {
+            "name": "typescript-unit",
+            "command": "yarn test:unit:ts",
+            "suite": "typescript_unit",
+            "started_at": "2026-09-03T14:44:52.825Z",
+            "finished_at": "2026-09-03T14:45:22.272Z",
+            "exit_status": 0
+        },
+        {
+            "name": "litesvm-e2e",
+            "command": "node scripts/release/RunLiteSvmE2E.mjs --config config/tests/litesvm-mainnet.json",
+            "suite": "litesvm_e2e",
+            "started_at": "2026-09-03T14:45:22.272Z",
+            "finished_at": "2026-09-03T14:52:22.001Z",
+            "exit_status": 0
+        },
+        {
+            "name": "cross-chain-local",
+            "command": "yarn test:cross-chain:local",
+            "suite": "cross_chain_local",
+            "started_at": "2026-09-03T14:52:22.001Z",
+            "finished_at": "2026-09-03T14:52:22.826Z",
+            "exit_status": 0
+        },
+        {
+            "name": "generated-client",
+            "command": "yarn test:client-generated",
+            "suite": "generated_client",
+            "started_at": "2026-09-03T14:52:22.826Z",
+            "finished_at": "2026-09-03T14:52:27.777Z",
+            "exit_status": 0
+        },
+        {
+            "name": "formal-verification-setup",
+            "command": "make -C formal_verification setup",
+            "suite": "fv_regeneration",
+            "started_at": "2026-09-03T14:52:27.889Z",
+            "finished_at": "2026-09-03T14:52:28.147Z",
+            "exit_status": 0
+        },
+        {
+            "name": "formal-verification-model-parity",
+            "command": "make -C formal_verification model-parity",
+            "suite": "fv_model_parity",
+            "started_at": "2026-09-03T14:52:28.148Z",
+            "finished_at": "2026-09-03T14:52:34.778Z",
+            "exit_status": 0
+        },
+        {
+            "name": "formal-verification-remediation-parity",
+            "command": "make -C formal_verification remediation-parity",
+            "suite": "fv_remediation_parity",
+            "started_at": "2026-09-03T14:52:34.778Z",
+            "finished_at": "2026-09-03T14:52:35.035Z",
+            "exit_status": 0
+        },
+        {
+            "name": "formal-verification-regeneration",
+            "command": "make -C formal_verification regen-check",
+            "suite": "fv_regeneration",
+            "started_at": "2026-09-03T14:52:35.035Z",
+            "finished_at": "2026-09-03T14:52:35.476Z",
+            "exit_status": 0
+        },
+        {
+            "name": "formal-verification-lean-validity",
+            "command": "make -C formal_verification test",
+            "suite": "fv_validity",
+            "started_at": "2026-09-03T14:52:35.476Z",
+            "finished_at": "2026-09-03T14:53:57.665Z",
+            "exit_status": 0
+        },
+        {
+            "name": "formal-verification-readiness",
+            "command": "make -C formal_verification readiness",
+            "suite": "fv_readiness",
+            "started_at": "2026-09-03T14:53:57.665Z",
+            "finished_at": "2026-09-03T14:53:57.768Z",
+            "exit_status": 0
+        },
+        {
+            "name": "post-formal-deployment-hardening",
+            "command": "yarn test:post-formal:deployment-hardening",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:54:04.710Z",
+            "finished_at": "2026-09-03T14:54:06.107Z",
+            "exit_status": 0
+        },
+        {
+            "name": "readiness",
+            "command": "node scripts/validation/ValidateReleaseReadiness.mjs --network mainnet",
+            "suite": "alignment",
+            "started_at": "2026-09-03T14:54:06.107Z",
+            "finished_at": "2026-09-03T14:54:20.948Z",
+            "exit_status": 0
+        }
+    ],
+    "ci": {
+        "provider": "local",
+        "run_id": "chancery-v1.0.1",
+        "run_attempt": "1",
+        "workflow_ref": "local-release/mainnet"
+    }
+}

@@ -1,0 +1,932 @@
+{
+  "schema_version": 2,
+  "audit_id": "A26SOL2",
+  "audit_repository": "accretion-xyz/2026-solomon-labs-audit-A26SOL2",
+  "summary": {
+    "total_records": 31,
+    "closed_actionable_findings": 28,
+    "open_tracker_or_general_note_records": 3,
+    "closed_findings_fixed_or_strengthened_by_source_review": 19,
+    "closed_findings_accepted_risk": 6,
+    "closed_findings_declined_no_change": 3,
+    "confirmed_reversions": 0,
+    "severity_distribution": {
+      "info": 1,
+      "low": 15,
+      "medium": 7
+    }
+  },
+  "issues": [
+    {
+      "issue_number": 1,
+      "title": "AUDIT PROGRESS TRACKER: Robert",
+      "severity": null,
+      "audit_state": "open",
+      "audit_state_reason": null,
+      "audit_labels": [
+        "meta"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/1",
+      "created_at": "2026-07-30T09:51:22Z",
+      "updated_at": "2026-07-30T09:51:23Z",
+      "closed_at": null,
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "tracker_or_general_note",
+        "disposition": null,
+        "evidence_summary": null,
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "excluded from closed actionable finding count"
+      }
+    },
+    {
+      "issue_number": 2,
+      "title": "AUDIT PROGRESS TRACKER: Mahdi",
+      "severity": null,
+      "audit_state": "open",
+      "audit_state_reason": null,
+      "audit_labels": [
+        "meta"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/2",
+      "created_at": "2026-07-30T09:51:24Z",
+      "updated_at": "2026-08-04T21:36:17Z",
+      "closed_at": null,
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "tracker_or_general_note",
+        "disposition": null,
+        "evidence_summary": null,
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "excluded from closed actionable finding count"
+      }
+    },
+    {
+      "issue_number": 3,
+      "title": "AUDIT PROGRESS TRACKER: Timur",
+      "severity": null,
+      "audit_state": "open",
+      "audit_state_reason": null,
+      "audit_labels": [
+        "meta"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/3",
+      "created_at": "2026-07-30T09:51:27Z",
+      "updated_at": "2026-08-14T16:26:03Z",
+      "closed_at": null,
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "tracker_or_general_note",
+        "disposition": null,
+        "evidence_summary": null,
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "excluded from closed actionable finding count"
+      }
+    },
+    {
+      "issue_number": 4,
+      "title": "RedeemTrilateral Can Burn System-Owned or Incinerator-Owned Token Accounts to Redeem Assets",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/4",
+      "created_at": "2026-08-04T20:36:25Z",
+      "updated_at": "2026-08-14T15:52:53Z",
+      "closed_at": "2026-08-14T15:52:53Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 3,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/4#issuecomment-5214872658",
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/4#issuecomment-5215123166",
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/4#issuecomment-5215513951"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`programs/chancery/src/modules/settlement/instructions/redeem_trilateral.rs` binds `source_issued_token_account` to `principal_a` with `assert_spl_token_account_binding` before `cpi_burn`, matching the direct and delegated paths; a system-owned or incinerator-owned source no longer reaches the burn.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 5,
+      "title": "Outbound Messages Can Burn Gross Amount Without a Minimum Remote Amount",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/5",
+      "created_at": "2026-08-04T20:42:41Z",
+      "updated_at": "2026-08-14T16:25:00Z",
+      "closed_at": "2026-08-14T16:25:00Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`EmitOutboundMessageArgs.minimum_remote_amount` is signed by the sender and enforced by `assert_output_meets_minimum` before the message hash is computed or the gross amount burned, in `programs/chancery/src/modules/cross_chain/instructions/emit_outbound_message.rs`; covered by `tests/unit/cross_chain_hardening_source.test.ts`.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 6,
+      "title": "Pathway Limits Can Permit Excess Redeem Outflows by Mixing Token Denominations",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/6",
+      "created_at": "2026-08-04T21:09:05Z",
+      "updated_at": "2026-08-14T17:00:06Z",
+      "closed_at": "2026-08-14T17:00:06Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "For the local settlement pathways the reported mixing is resolved: the redeem handlers `programs/chancery/src/modules/settlement/instructions/redeem_direct.rs`, `programs/chancery/src/modules/settlement/instructions/redeem_delegated.rs` and `programs/chancery/src/modules/settlement/instructions/redeem_trilateral.rs` both check and record `gross_asset_out`, so a shared pathway window now carries collateral units in both directions, matching the mint side. Covered by `tests/e2e/07d_limits_dimensions.test.ts`.",
+        "acceptance_rationale": null,
+        "residual_risk": "The fix is scoped to local settlement pathways. `programs/chancery/src/modules/cross_chain/instructions/emit_outbound_message.rs` checks and records `args.amount`, which is the issued-token burn amount, so cross-chain corridor windows are denominated in issued-token units while local settlement windows are denominated in collateral units. Each pathway is internally consistent, which is why the reported defect does not reproduce, but the same numeric cap means different quantities depending on which pathway kind reads it. `PathwayPolicy` stores `limit_policy_id` as a value, so a single limit policy referenced by both a local and a cross-chain pathway would reintroduce the reported mixing across pathways rather than within one. Whether that sharing is reachable was not established from source and should be confirmed before relying on a single limit policy across pathway kinds.",
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 7,
+      "title": "Outbound Cross-Chain Redemption Bypasses Asset Lifecycle Controls",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/7",
+      "created_at": "2026-08-04T21:34:52Z",
+      "updated_at": "2026-08-14T15:53:25Z",
+      "closed_at": "2026-08-14T15:53:25Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/7#issuecomment-5214827022"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`programs/chancery/src/modules/cross_chain/instructions/emit_outbound_message.rs` verifies and loads the canonical `AssetConfig` for `pathway.asset_mint` and applies `assert_extensions_fresh`, `assert_redeems_permitted`, `assert_extensions_approved` and `assert_redeem_amount` before the burn.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 8,
+      "title": "Missing Pathway-Kind Check Allows Premature Retirement of Valid Inbound Messages",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/8",
+      "created_at": "2026-08-05T10:53:03Z",
+      "updated_at": "2026-08-11T20:30:35Z",
+      "closed_at": "2026-08-11T20:30:35Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/8#issuecomment-5214780494"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "`programs/chancery/src/modules/cross_chain/instructions/expire_inbound_message.rs` calls `pathway.assert_kind(pathway_kind::CROSS_CHAIN_MINT)` before limits can classify retirement, so a redeem sibling cannot retire a mint-corridor head.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 9,
+      "title": "Shared Permission Pause Bit Allows Griefing of Accepted Governance Changes",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/9",
+      "created_at": "2026-08-07T09:33:56Z",
+      "updated_at": "2026-08-16T20:38:37Z",
+      "closed_at": "2026-08-16T20:38:37Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Both halves of the finding are addressed by giving the bit one owner. `PermissionValue` in `programs/chancery/src/modules/permissions/change_detection.rs` excludes `permission_flags` from the hashed payload and carries identity in `permission_generation`, so an operations toggle can no longer invalidate an accepted pending change. That leaves `programs/chancery/src/modules/control/instructions/set_executor_pause.rs` and its counterparty sibling as the sole writers of the bit, which is the separation the finding identified in the pathway pause design as the correct pattern. Regression tests assert payload equality across the pause transition and that upsert preserves the operational pause.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 10,
+      "title": "Fee recipient key is not checked against protocol signer identities",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/10",
+      "created_at": "2026-08-11T22:21:30Z",
+      "updated_at": "2026-08-14T13:22:26Z",
+      "closed_at": "2026-08-14T13:22:26Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`FeePolicy::assert_parameter_sanity` in `programs/chancery/src/modules/fees/state/fee_policy.rs` applies `assert_external_identity` to a routed `fee_recipient_key` and re-runs at consumption, so an already-persisted policy naming a protocol signer PDA fails closed rather than stranding fees.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 11,
+      "title": "Registration Instructions Reach ACTIVE State Without the Governance Signature and Timelock Their Update Counterparts Require",
+      "severity": null,
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "fixed",
+        "sposnsor issues"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/11",
+      "created_at": "2026-08-11T23:06:48Z",
+      "updated_at": "2026-08-16T17:52:23Z",
+      "closed_at": "2026-08-16T17:52:23Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 2,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/11#issuecomment-5260049997",
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/11#issuecomment-5272176128"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "Registration is inert: `assert_initial_asset_mode` in `programs/chancery/src/modules/core/instructions/register_asset.rs` accepts only `WIND_DOWN`, `programs/chancery/src/modules/fees/instructions/register_fee_policy.rs` masks `fee_flag::ACTIVE` off at registration, and `programs/chancery/src/modules/pathway/instructions/register_pathway_policy.rs` writes only `status_flag::INITIALIZED`. Reaching an active state requires the governance-only timelocked transition.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 12,
+      "title": "Ten role bits are classified as grantable or dangerous but no handler ever reads them",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/12",
+      "created_at": "2026-08-11T23:13:47Z",
+      "updated_at": "2026-08-16T20:57:21Z",
+      "closed_at": "2026-08-16T20:55:40Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/12#issuecomment-5305252931"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "All ten bits are in `INACTIVE_RESERVED_ROLE_MASK` in `programs/chancery/src/constants/role.rs`, which excludes them from `ACTIVE_ROLE_MASK` and `NON_ADMIN_GRANTABLE_ROLE_MASK`. This is enforced, not merely classified: `assert_permission_value_invariants` in `programs/chancery/src/modules/permissions/mutation.rs` rejects any proposed role outside `ACTIVE_ROLE_MASK` with `PermissionUnknownRoleBits`, and both writers (`programs/chancery/src/modules/permissions/instructions/upsert_permission.rs` and `programs/chancery/src/modules/permissions/instructions/upsert_permission_with_pending_change.rs`) call it before `write_permission_record`. `tests/e2e/02_permissions.test.ts` asserts an admin cannot pre-grant any of the ten.",
+        "acceptance_rationale": null,
+        "residual_risk": "The gap was closed by making the bits ungrantable rather than by implementing the delegated capabilities. The corresponding administrative instructions still authenticate only against the singleton `ChanceryConfig` authorities, so scoped delegation of asset configuration, pathway, limit, evidence and fee policy administration, pause setting, authority transfer and module status remains unavailable. This fails safe, but any future upgrade that removes a bit from `INACTIVE_RESERVED_ROLE_MASK` must add the handler check in the same change, or the bit becomes grantable while still being read by nothing.",
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 13,
+      "title": "Asset-Level Pause Flag Can Never Be Set, Making assert_not_paused a Permanent No-Op",
+      "severity": null,
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "fixed",
+        "sposnsor issues"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/13",
+      "created_at": "2026-08-12T00:35:11Z",
+      "updated_at": "2026-08-16T17:52:46Z",
+      "closed_at": "2026-08-16T17:52:46Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 2,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/13#issuecomment-5260656746",
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/13#issuecomment-5272225224"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "`AssetConfig::is_asset_paused` and `AssetConfig::assert_not_paused` are removed and `status_flag::ASSET_PAUSE` is retired to a reserved bit position in `programs/chancery/src/constants/flags.rs`; asset pausing is solely the `AssetPauseState` PDA.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 14,
+      "title": "Activating a dormant collateral transfer hook freezes the extension observation and the asset reserve",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "acknowledged",
+        "bug",
+        "low"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/14",
+      "created_at": "2026-08-12T14:20:51Z",
+      "updated_at": "2026-08-16T20:54:15Z",
+      "closed_at": "2026-08-16T20:44:11Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/14#issuecomment-5304280506"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`programs/chancery/src/modules/issuance/instructions/refresh_asset_extension_observation.rs` no longer rejects a collateral observation whose mask is outside the approved set. The deployed build called `assert_observed_mask_allowed` on the collateral path, so activating a dormant transfer hook made the refresh fail and the account retained a stale last-known-good mask that could never be corrected. The current handler persists the actual observation - observation is detection, not authorization - and fund-moving consumers enforce `AssetConfig` policy and fail closed on the newly recorded mask. The defensive policy check is retained only for the canonical issued-token mint, which has its own refresh instruction. `programs/chancery/src/constants/extensions.rs` documents the resulting recovery path.",
+        "acceptance_rationale": null,
+        "residual_risk": "Active collateral transfer hooks remain permanently protocol-forbidden, so an asset whose dormant hook is activated is unusable for settlement and reserve withdrawal while the hook is live. That is intended fail-closed behaviour, not a gap. The fix makes the state recoverable rather than terminal: disabling the hook and refreshing the observation restores use, where the deployed build could not record the change at all. Existing balances are never at risk.",
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export, and a deployed-to-current diff. Reclassified during that diff: this record previously read the sponsor comment as pure acknowledgement and stated that no source change was claimed. The comment ends \"So just udpating the fix for extension refresh\", and the refresh handler did change materially."
+      }
+    },
+    {
+      "issue_number": 15,
+      "title": "Deployment Verification Can Certify Issued Mints That Settlement Cannot Use",
+      "severity": null,
+      "audit_state": "closed",
+      "audit_state_reason": "not_planned",
+      "audit_labels": [],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/15",
+      "created_at": "2026-08-12T16:17:23Z",
+      "updated_at": "2026-08-14T12:41:19Z",
+      "closed_at": "2026-08-14T12:41:15Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/15#issuecomment-5287819389"
+      ],
+      "current_assessment": {
+        "status": "declined_no_change",
+        "disposition": "Declined",
+        "evidence_summary": null,
+        "acceptance_rationale": "The USDv mint is already deployed and `CONFIDENTIAL_MINT_BURN` was not reserved at deployment; Token-2022 extensions cannot be added after initialization, so the certifiable-but-unusable state is unreachable for the deployed mint.",
+        "residual_risk": "The verifier still lacks a positive rejection of active `CONFIDENTIAL_MINT_BURN`. The argument is deployment-specific: a future issued mint that does reserve the extension could be certified into an unusable state.",
+        "review_basis": "sponsor disposition recorded in the exported comment thread; no source change claimed. Residual risk independently confirmed against the bundled source rather than restated from the finding."
+      }
+    },
+    {
+      "issue_number": 16,
+      "title": "Basic Freeze Metadata Cannot Be Updated While the Token Account Remains Frozen",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/16",
+      "created_at": "2026-08-12T16:20:37Z",
+      "updated_at": "2026-08-16T12:12:52Z",
+      "closed_at": "2026-08-16T12:12:45Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/16#issuecomment-5287954533"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`programs/chancery/src/modules/control/instructions/freeze_issued_token_account.rs` gates `cpi_freeze_account` behind `issued_token_account_is_frozen`, making the freeze idempotent so the in-place metadata `Update` disposition executes and emits evidence; covered by `tests/e2e/29_basic_freeze_thaw.test.ts`.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 17,
+      "title": "Fee Policies Can Be Valid but Unexecutable for Every Settlement Amount",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "acknowledged",
+        "bug",
+        "low"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/17",
+      "created_at": "2026-08-12T16:23:32Z",
+      "updated_at": "2026-08-16T11:55:14Z",
+      "closed_at": "2026-08-16T11:55:14Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/17#issuecomment-5288068678"
+      ],
+      "current_assessment": {
+        "status": "accepted_risk",
+        "disposition": "Accepted",
+        "evidence_summary": null,
+        "acceptance_rationale": "The policies are editable through the timelocked update path, so an unexecutable policy is an operational inconvenience that resolves after the timelock rather than a permanent condition.",
+        "residual_risk": "Confirmed that nothing validates a fee policy is executable for any amount: `programs/chancery/src/modules/fees/state/fee_policy.rs` rejects a zero net output at computation time, so the failure surfaces per settlement rather than at registration. A policy valid under `assert_parameter_sanity` but unexecutable for every amount blocks the referencing pathway until a timelocked update lands; duration is bounded by the widening timelock, not unbounded.",
+        "review_basis": "sponsor disposition recorded in the exported comment thread; no source change claimed. Residual risk independently confirmed against the bundled source rather than restated from the finding."
+      }
+    },
+    {
+      "issue_number": 18,
+      "title": "Shared Party Limit Windows Can Block Valid Settlements Across Assets",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "acknowledged",
+        "bug",
+        "low"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/18",
+      "created_at": "2026-08-12T17:19:12Z",
+      "updated_at": "2026-08-16T11:59:43Z",
+      "closed_at": "2026-08-16T11:59:28Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/18#issuecomment-5306790005"
+      ],
+      "current_assessment": {
+        "status": "accepted_risk",
+        "disposition": "Accepted",
+        "evidence_summary": null,
+        "acceptance_rationale": "Discussed internally and accepted; shared party limit windows are a deliberate design choice.",
+        "residual_risk": "Confirmed against `programs/chancery/src/modules/limits/dimension.rs`: the window seed is `sha256(scope_kind || party_key)` and carries no asset mint, so one party has a single counterparty window across every asset. A party transacting across several assets can exhaust it and be blocked on an asset it has not itself used. Availability only; no solvency or authorization consequence.",
+        "review_basis": "sponsor disposition recorded in the exported comment thread; no source change claimed. Residual risk independently confirmed against the bundled source rather than restated from the finding."
+      }
+    },
+    {
+      "issue_number": 19,
+      "title": "Omitted Pathway Period Caps Can Permanently Block Inbound Nonces",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/19",
+      "created_at": "2026-08-12T17:25:00Z",
+      "updated_at": "2026-08-14T13:21:44Z",
+      "closed_at": "2026-08-14T13:21:44Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`classify_message_retirement` in `programs/chancery/src/modules/cross_chain/instructions/expire_inbound_message.rs` receives the hourly, daily, seven-day and thirty-day pathway caps and returns `PATHWAY_PERIOD_CAP_TIGHTENED`, so a message blocked by an absolute period cap is retirable and the inbound nonce advances.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 20,
+      "title": "Short-Lived Outbound Messages Can Clog Remote Strict-Nonce Delivery",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "acknowledged",
+        "bug",
+        "low"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/20",
+      "created_at": "2026-08-12T17:59:30Z",
+      "updated_at": "2026-08-16T11:59:07Z",
+      "closed_at": "2026-08-16T11:58:49Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/20#issuecomment-5303812909"
+      ],
+      "current_assessment": {
+        "status": "accepted_risk",
+        "disposition": "Accepted",
+        "evidence_summary": null,
+        "acceptance_rationale": "This would be controlled by the governance on who has this permission, so it should be fine since the permission can be revoked in case of malign behavior.",
+        "residual_risk": "Confirmed that `CAN_EMIT_OUTBOUND_MESSAGE` is in `DANGEROUS_PERMISSION_ROLE_MASK` (`programs/chancery/src/modules/permissions/dangerous_roles.rs`), so granting it requires narrow scope, finite expiry and the Dangerous timelocked ceremony, while revocation is immediate. Between an abusive emission and revocation a remote corridor can still be clogged and later senders' burned principal temporarily locked; recovery depends on governance responsiveness, and the expiry bound caps the exposure window even absent intervention. **Dormant in the current deployment.** Short-lived outbound messages clogging remote strict-nonce delivery requires `emit_outbound_message`, which lives in the `CROSS_CHAIN` module. That module defaults to `module_status::DISABLED` in `programs/chancery/src/modules/control/module_activation_classifier.rs` and has remained disabled since launch, so no handler on this path can dispatch and the residual is not live risk. It becomes live only if cross-chain is enabled, which requires the module-status ceremony; that ceremony is the point at which this residual must be re-weighed.",
+        "review_basis": "sponsor disposition recorded in the exported comment thread; no source change claimed. Residual risk independently confirmed against the bundled source rather than restated from the finding."
+      }
+    },
+    {
+      "issue_number": 21,
+      "title": "Governance Key Reuse Can Resurrect Superseded Authority Transfers",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "acknowledged",
+        "bug",
+        "low"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/21",
+      "created_at": "2026-08-12T18:16:33Z",
+      "updated_at": "2026-08-16T11:58:31Z",
+      "closed_at": "2026-08-16T11:57:27Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/21#issuecomment-5304962436"
+      ],
+      "current_assessment": {
+        "status": "accepted_risk",
+        "disposition": "Accepted",
+        "evidence_summary": null,
+        "acceptance_rationale": "Accepted by the sponsor as safe to close.",
+        "residual_risk": "Reuse of a governance key can resurrect a superseded authority transfer. Depends on key reuse across ceremonies, which the authority-handoff procedure is expected to avoid.",
+        "review_basis": "sponsor disposition recorded in the exported comment thread; no source change claimed. Residual risk independently confirmed against the bundled source rather than restated from the finding."
+      }
+    },
+    {
+      "issue_number": 22,
+      "title": "Formal Solvency Model Does Not Reflect Deployed Reserve Accounting",
+      "severity": "info",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "info"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/22",
+      "created_at": "2026-08-12T19:54:44Z",
+      "updated_at": "2026-08-16T20:55:29Z",
+      "closed_at": "2026-08-16T20:55:29Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 2,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/22#issuecomment-5307968585",
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/22#issuecomment-5309581957"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "The reported mismatch is resolved: `withdraw_reserveTransition` in `formal_verification/Spec.lean` no longer carries the `total_backing - amount >= issued_token_supply` guard that the deployed handler never implemented, and the model's invariant for this path is named `reserve_withdraw_preserves_accounted_backing` rather than presented as a solvency proof.",
+        "acceptance_rationale": null,
+        "residual_risk": "The fix reconciled the model to the code by removing the claim, not by adding the check. `withdraw_reserveTransition` in `formal_verification/Spec.lean` now decrements `reserve_asset_balance` only and leaves `total_backing` untouched, so its invariant theorem discharges trivially and the model no longer represents reserve withdrawal as able to affect backing at all. `programs/chancery/src/modules/reserve/instructions/withdraw_reserve.rs` still enforces no relationship between the withdrawn amount and outstanding issued supply: it is gated on role, scope, pause state, destination binding and limit windows only. A sufficiently large or repeated authorised withdrawal can therefore reduce held collateral below outstanding issued supply, and no formal obligation would fail. Containment rests on the reserve-withdrawal permission, its limit policy, and the governance ceremony around reserve destinations, not on a solvency invariant.",
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export, including the Lean transition and invariant definitions"
+      }
+    },
+    {
+      "issue_number": 23,
+      "title": "Unequal Cross-Chain Token Decimals Can Inflate Inbound Mints",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "acknowledged",
+        "bug",
+        "low"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/23",
+      "created_at": "2026-08-12T20:09:14Z",
+      "updated_at": "2026-08-16T11:57:00Z",
+      "closed_at": "2026-08-16T11:57:00Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/23#issuecomment-5302370539"
+      ],
+      "current_assessment": {
+        "status": "accepted_risk",
+        "disposition": "Accepted",
+        "evidence_summary": null,
+        "acceptance_rationale": "Accepted by the sponsor as safe to close.",
+        "residual_risk": "Where a remote token's decimals exceed the local issued token's, an inbound message can mint more than the remote burn justifies. Source review shows this is not merely unchecked but unrepresentable: `programs/chancery/src/modules/cross_chain/instructions/consume_inbound_message.rs` makes no reference to decimals, and `programs/chancery/src/modules/cross_chain/state/remote_domain_policy.rs` stores no remote-decimals field, so the corridor holds no value against which a mismatch could be detected or normalised. It cannot be mitigated by configuration; containment rests entirely on the attestor and daughter-contract side agreeing decimals out of band. **Dormant in the current deployment.** Unequal cross-chain decimals inflating inbound mints requires `consume_inbound_message`, which lives in the `CROSS_CHAIN` module. That module defaults to `module_status::DISABLED` in `programs/chancery/src/modules/control/module_activation_classifier.rs` and has remained disabled since launch, so no handler on this path can dispatch and the residual is not live risk. It becomes live only if cross-chain is enabled, which requires the module-status ceremony; that ceremony is the point at which this residual must be re-weighed.",
+        "review_basis": "sponsor disposition recorded in the exported comment thread; no source change claimed. Residual risk independently confirmed against the bundled source rather than restated from the finding."
+      }
+    },
+    {
+      "issue_number": 24,
+      "title": "Product-Only Rate Validation Can Retroactively Overvalue Outstanding Supply",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "acknowledged",
+        "bug",
+        "low"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/24",
+      "created_at": "2026-08-13T13:04:50Z",
+      "updated_at": "2026-08-16T11:56:30Z",
+      "closed_at": "2026-08-16T11:56:30Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/24#issuecomment-5302352396"
+      ],
+      "current_assessment": {
+        "status": "accepted_risk",
+        "disposition": "Accepted",
+        "evidence_summary": null,
+        "acceptance_rationale": "This issue has already been discussed internally. Safe to ignore.",
+        "residual_risk": "Confirmed against `programs/chancery/src/modules/core/state/asset_config.rs`: `assert_economic_invariants` checks only that both rates are non-zero and that `deposit_rate_e9 * redeem_rate_e9` does not exceed `RATE_PRECISION_E9` squared. It constrains the round trip only, so a rate pair can be re-set to values that retroactively overvalue already-outstanding issued supply while still passing. Bounded by the governance and timelock controls on rate updates, not by the invariant.",
+        "review_basis": "sponsor disposition recorded in the exported comment thread; no source change claimed. Residual risk independently confirmed against the bundled source rather than restated from the finding."
+      }
+    },
+    {
+      "issue_number": 25,
+      "title": "Non-Receivable Recipient ATA Can Block the Inbound Corridor",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/25",
+      "created_at": "2026-08-13T13:21:54Z",
+      "updated_at": "2026-08-16T20:52:52Z",
+      "closed_at": "2026-08-16T20:52:52Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 3,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/25#issuecomment-5303777869",
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/25#issuecomment-5307370476",
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/25#issuecomment-5307827909"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`programs/chancery/src/modules/cross_chain/instructions/expire_inbound_message.rs` adds the `RECIPIENT_ACCOUNT_FROZEN` and `RECIPIENT_ACCOUNT_MISSING_OR_UNINITIALIZED` retirement reasons, retiring only on proof of the exact canonical recipient ATA; non-canonical or misbound accounts are rejected.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 26,
+      "title": "Pathway-Scoped Senders Can Consume Unrelated Remote Corridor Nonces",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/26",
+      "created_at": "2026-08-13T21:46:01Z",
+      "updated_at": "2026-08-16T21:13:54Z",
+      "closed_at": "2026-08-16T21:13:29Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 0,
+      "comment_urls": [],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Pass",
+        "evidence_summary": "`programs/chancery/src/modules/cross_chain/instructions/emit_outbound_message.rs` calls `remote_policy.assert_local_asset_mint_matches(&pathway.asset_mint)`, so a pathway-scoped sender cannot consume an unrelated corridor's nonce.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 27,
+      "title": "Stale Governance Approval Can Restore Revoked Permissions",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low",
+        "reviewed twice"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/27",
+      "created_at": "2026-08-13T21:51:42Z",
+      "updated_at": "2026-08-17T08:19:55Z",
+      "closed_at": "2026-08-17T08:19:55Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/27#issuecomment-5310043367"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`permission_generation` is part of the hashed `PermissionValue` payload defined in `programs/chancery/src/modules/permissions/change_detection.rs`, and `programs/chancery/src/modules/permissions/instructions/revoke_permission.rs` advances it on revocation, so an accepted proposal that predates the revocation no longer matches the old-value hash; covered by `tests/unit/permission_change.test.ts`.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 28,
+      "title": "Governance Approvals Can Late-Bind Uninitialized Referenced PDA Semantics",
+      "severity": null,
+      "audit_state": "closed",
+      "audit_state_reason": "not_planned",
+      "audit_labels": [],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/28",
+      "created_at": "2026-08-13T22:04:38Z",
+      "updated_at": "2026-08-16T12:03:18Z",
+      "closed_at": "2026-08-16T12:03:18Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/28#issuecomment-5301552640"
+      ],
+      "current_assessment": {
+        "status": "declined_no_change",
+        "disposition": "Declined",
+        "evidence_summary": null,
+        "acceptance_rationale": "Reaching the condition requires governance to approve a change referencing an uninitialized PDA and, separately, a compromised operations key; the sponsor judged other governance mistakes to carry worse consequences.",
+        "residual_risk": "A compromised or colluding operations authority can late-bind fee, pathway or reserve-limit semantics that governance never reviewed. The governance ceremony still commits only to referenced PDA identifiers, not their contents.",
+        "review_basis": "sponsor disposition recorded in the exported comment thread; no source change claimed. Residual risk independently confirmed against the bundled source rather than restated from the finding."
+      }
+    },
+    {
+      "issue_number": 29,
+      "title": "Unmodeled handler mints issued tokens against the formal verification coverage rule",
+      "severity": "medium",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "medium",
+        "reviewed once"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/29",
+      "created_at": "2026-08-14T11:16:44Z",
+      "updated_at": "2026-08-16T20:53:37Z",
+      "closed_at": "2026-08-16T20:53:37Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/29#issuecomment-5299110088"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`reclaim_expired_outbound` is modeled in `formal_verification/Spec.lean` and listed as modeled in `formal_verification/COVERAGE.md`, and `scripts/formal_verification/ValidateFormalModelParity.mjs` now fails when an unmodeled IDL handler directly moves issued supply or backing.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 30,
+      "title": "Reserve destination owner is not checked against protocol signer identities",
+      "severity": "low",
+      "audit_state": "closed",
+      "audit_state_reason": "completed",
+      "audit_labels": [
+        "bug",
+        "fixed",
+        "low"
+      ],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/30",
+      "created_at": "2026-08-14T11:18:44Z",
+      "updated_at": "2026-08-16T12:02:06Z",
+      "closed_at": "2026-08-16T12:02:06Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/30#issuecomment-5298628274"
+      ],
+      "current_assessment": {
+        "status": "fixed_or_strengthened",
+        "disposition": "Strengthened",
+        "evidence_summary": "`programs/chancery/src/modules/reserve/instructions/register_reserve_destination_with_pending.rs` applies `assert_external_identity(destination_owner, &crate::id())`, closing the same identity-surface gap as the fee recipient key on the largest value-outflow surface.",
+        "acceptance_rationale": null,
+        "residual_risk": null,
+        "review_basis": "source-level review of the bundled tree against the A26SOL2 export"
+      }
+    },
+    {
+      "issue_number": 31,
+      "title": "Program upgrade authority can also hold every actor authority in the config",
+      "severity": null,
+      "audit_state": "closed",
+      "audit_state_reason": "not_planned",
+      "audit_labels": [],
+      "issue_url": "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/31",
+      "created_at": "2026-08-14T14:17:24Z",
+      "updated_at": "2026-08-16T12:01:00Z",
+      "closed_at": "2026-08-16T12:01:00Z",
+      "audit_remediation_text": null,
+      "audit_remediation_url": null,
+      "exported_comment_count": 1,
+      "comment_urls": [
+        "https://github.com/accretion-xyz/2026-solomon-labs-audit-A26SOL2/issues/31#issuecomment-5301311077"
+      ],
+      "current_assessment": {
+        "status": "declined_no_change",
+        "disposition": "Declined",
+        "evidence_summary": null,
+        "acceptance_rationale": "The collapsed authority assignment is a deployment convenience; after the authority-transfer ceremonies the governance and program upgrade authorities are separate multisigs.",
+        "residual_risk": "The separation required by spec 02 §2.8 is not enforced in the program. `assert_authority_assignment_distinct` covers only the five actor roles and `ChanceryConfig` has no upgrade-authority field, so the property remains unchecked at genesis and for the deployment's life. It rests entirely on ceremony execution, not on an on-chain invariant.",
+        "review_basis": "sponsor disposition recorded in the exported comment thread; no source change claimed. Residual risk independently confirmed against the bundled source rather than restated from the finding."
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+    "schema_version": 1,
+    "verified_at": "2026-07-30T18:16:36.313Z",
+    "verified_at_slot": "436201295",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "activation_plan_sha256": "88f1c9101f6b062be719dbe4342b9272aae60d7643d49a372c4765cc130306d4",
+    "activation_plan_file_sha256": "0aa1aba5a47411046572afbce203afc1cadec6ee63129a3b447bd993756b68f0",
+    "bootstrap_evidence_sha256": "2f0a2454806b122eef0760f0b456cf0c8f67dbb8636a197ad8c9020dcf25a278",
+    "activation_preflight_evidence_sha256": "32201e2a761f1b5b3364256b560049a426991e422d26af4e76e79c1114fa0786",
+    "activation_preparation_evidence_sha256": "0adb71e4ab158014a4eb0544a82f10cb5a304453f1d9a0c68208a2280d7ed5d1",
+    "activation_approval_sha256": "aef490a778f824fb39d89a5b672d40705deb002aa2b98a503fbd242363e9c62e",
+    "activation_approval_file_sha256": "9c21bbd0f1b493d461c4f16cc965931e99d22bed241a7c9edbde5b4876d5c0dc",
+    "canary_approval_sha256": "13d5151fb9b5b70b43ccc9f5cee5791e3a2f8047719a17dd53406ecb5a554046",
+    "canary_approval_file_sha256": "8a181a40b2ee136ce1fc6459e61f07bd15b798f3c9b8aa30d9ebcf8772aa1fd9",
+    "setup_authority": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+    "current_authority_posture": "SETUP_AUTHORITY_CONTROLS_ALL_CHANCERY_ROLES",
+    "current_program_upgrade_authority": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+    "monitoring_and_reconciliation_ready": true,
+    "issued_token_ready_for_settlement": true,
+    "max_extension_observation_age_slots": "0",
+    "global_pause": "CLEAR",
+    "cross_chain": "DISABLED",
+    "canary_active_collateral_assets": 1,
+    "policies": {
+        "fee": {},
+        "limit": {
+            "2222222222222222222222222222222222222222222222222222222222222222": "HB1SZ2BJRscwF7UeyhtB8jfACb2gxNsf4J49gq6TjYy6",
+            "3333333333333333333333333333333333333333333333333333333333333333": "DePRTku1292XFaviwwhikZmuPamBioUAPamwDCimUj7b",
+            "4444444444444444444444444444444444444444444444444444444444444444": "FYvZvktoDu5iyQLknf1qMSZmFHhiCpBBJ1k8AEzCEvgn",
+            "5555555555555555555555555555555555555555555555555555555555555555": "EHNHJaKFrpN5nDSGeYkDsRcDVnAJ76SBZjsKdxjyxNg9",
+            "6666666666666666666666666666666666666666666666666666666666666666": "4vCLw2brPtvQeN1huYcxmhkW1wdqnT1TYfQtoiS2XJPH"
+        },
+        "settlement": {},
+        "pathway": {
+            "8888888888888888888888888888888888888888888888888888888888888888": "FHWr3KfK6njR2ctYSuTFjxYWipt2BMuLxyse2N8f66Ej"
+        }
+    },
+    "reserve_destinations": [
+        {
+            "asset_symbol": "USDC",
+            "address": "FduzMqoKYVMNhjVhRSBkUbmjewub5PgCtX3SiUFgb9hg",
+            "destination_token_account": "EArZ81SN2ph8FKL4X8KUS95DGHUCZsupMWZtFX1NySeq",
+            "status": "DISABLED_CANARY"
+        }
+    ],
+    "reserve_outflow_posture": "DISABLED_CANARY",
+    "permissions": [
+        {
+            "address": "HLk2V2z3q2zwqYiCvZNT3tbw9zAj6Kty3p5JNJPSDux7",
+            "subject": "4dppPdVdjVyoi4KrAvSeARDdPchWjW8cHJzCkxhkkuCP",
+            "scope_key": "FHWr3KfK6njR2ctYSuTFjxYWipt2BMuLxyse2N8f66Ej"
+        }
+    ],
+    "assets": {
+        "USDv": {
+            "mint": "USDvUSpnhCr9yBgj3UyVrD239HRUv4RsHwH2FxsWuMk",
+            "asset_config": "7RRCdBB8qKciyBjTHauN6TzMEWxukPUM4QypNHy4kT9i",
+            "mode": "WIND_DOWN",
+            "max_extension_observation_age_slots": "0"
+        },
+        "USDC": {
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "asset_config": "3r4BhwU96knb1sfuWYEqye9agWt8SzPu4UzXpL7WLfkJ",
+            "mode": "ACTIVE",
+            "max_extension_observation_age_slots": "0"
+        },
+        "USDT": {
+            "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+            "asset_config": "7WR3wkoQ48u5cCzFL7RyeVG86RcBBAAr6dbDrC4fkWWQ",
+            "mode": "WIND_DOWN",
+            "max_extension_observation_age_slots": "0"
+        },
+        "USDG": {
+            "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+            "asset_config": "6tocYVTaHuNp1FmKuMHynyCtaEj2kF4kzEQUXgu3QuDm",
+            "mode": "WIND_DOWN",
+            "max_extension_observation_age_slots": "0"
+        },
+        "PYUSD": {
+            "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+            "asset_config": "AWb5qoz7hyaWqQk4Tj7yVyNZLGhW8RpXwG68wK7ePPPd",
+            "mode": "WIND_DOWN",
+            "max_extension_observation_age_slots": "0"
+        }
+    },
+    "pending_changes": [
+        {
+            "address": "52TpQFnzy6kBUyZTwbdLwGLhD7Mo7mpnN6XYXtT2WJW1",
+            "description": "register USDC reserve destination",
+            "change_id": "35bcd6ac139bf86021d59abeaa46aa51922c9fedd46b54b8a4eb495fda843321",
+            "status": "CONSUMED"
+        },
+        {
+            "address": "Eb1AyYPAFeBWcZBKy4wTDtTZ83YbbZgvcWgvuMRG4f8f",
+            "description": "grant canary permission to 4dppPdVdjVyoi4KrAvSeARDdPchWjW8cHJzCkxhkkuCP",
+            "change_id": "81437790d8b51cfb198a699ccc68d1a3d95ce0da3f411ac82f6ebffb0917119e",
+            "status": "CONSUMED"
+        },
+        {
+            "address": "5XdHssreHRC8wfuh4e9WTgcbSEWLtFDpPiPW64uLma3a",
+            "description": "activate USDC canary AssetConfig",
+            "change_id": "f0938014224c26253b3621dff55c5c500244ba9b487b41508e4889f0ea0b45c2",
+            "status": "CONSUMED"
+        }
+    ],
+    "asset_posture": "CANARY_ACTIVE",
+    "settlement_activation": "PERFORMED_CANARY",
+    "canary_execution_evidence_sha256": "45e6d52185bbf62b70e7e9864304a48baa4b905283e4a8b1e21229603a822c49",
+    "canary_independent_verification_evidence_sha256": "2df826f575d321f809d4becfb3f75391faecd40c9a66642861136abd5ca546dc",
+    "canary_transaction_journal_sha256": "52a03ada2bfab05068496979b487c34bcd639bef685c12f17eecc9abfc43c276",
+    "canary_lookup_table_manifest_sha256": "bcc9edd8fa3323b685a1b9acbc6ba5b6e36db9418497c7769a07dfdfb69ede48",
+    "canary_mint_transaction_signature": "2XB81vGomMF1FPkwoZtghkJ6KtAVWPpKsX1GnR7LSctw1P7Mpf2aZXaCUf3uKodDaiD2ATNoFMAreXBBnCK7vhKe",
+    "canary_redeem_transaction_signature": "3PFQEEmosQKgEpYYP393riPFjQSp2A786yfdfQbHSBWMLRrCHeH5pDNRUhn2KkUrnnMDS6HD295XcDiG8nxd4Dsk",
+    "authority_handoff": "NOT_PERFORMED",
+    "program_upgrade_authority_handoff": "NOT_PERFORMED"
+}

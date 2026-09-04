@@ -1,0 +1,645 @@
+{
+    "schema": "deployment-release-batch-plan",
+    "schema_version": 1,
+    "batch_id": "DEP-00001",
+    "record_id": "DEP-00001",
+    "record_slug": "chancery-mainnet-initial-deployment",
+    "sequence": 1,
+    "batch_kind": "initial_deployment",
+    "title": "Chancery Mainnet Initial Deployment and Release Batch",
+    "network": "mainnet",
+    "cluster": "mainnet-beta",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "expected_deployer_public_key": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+    "source_release": "v1.0.0",
+    "source_revision": "84a4669bca5e0071bab61e7fb3c7a3d8f84c2625",
+    "final_execution_evidence_path": ".mainnet/final-deployment-evidence.json",
+    "previous_batch": null,
+    "artifact_bindings": [
+        {
+            "source_path": ".mainnet/deployment-batch-plan.json.sha256",
+            "archive_path": "payload/deployment/deployment-batch-plan.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "batch-plan",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/deployment-batch-preparation.json",
+            "archive_path": "payload/deployment/deployment-batch-preparation.json",
+            "artifact_type": "deployment-batch-preparation",
+            "stage": "preflight",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/deployment-batch-preparation.json.sha256",
+            "archive_path": "payload/deployment/deployment-batch-preparation.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "preflight",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".release/source-provenance.json",
+            "archive_path": "payload/release/source-provenance.json",
+            "artifact_type": "source-provenance",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": "artifacts/release-test-receipt.json",
+            "archive_path": "payload/release/release-test-receipt.json",
+            "artifact_type": "release-test-receipt",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": "artifacts/release-test-receipt.sha256",
+            "archive_path": "payload/release/release-test-receipt.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "release",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": "artifacts/release-evidence.json",
+            "archive_path": "payload/release/release-evidence.json",
+            "artifact_type": "release-evidence",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": "artifacts/release-evidence.sha256",
+            "archive_path": "payload/release/release-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "release",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": "artifacts/release-artifact-attestation.json",
+            "archive_path": "payload/release/release-artifact-attestation.json",
+            "artifact_type": "release-artifact-attestation",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "hash_only",
+            "required": true
+        },
+        {
+            "source_path": "artifacts/release-artifact-attestation.sha256",
+            "archive_path": "payload/release/release-artifact-attestation.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "release",
+            "media_type": "text/plain",
+            "report_detail": "full",
+            "required": true
+        },
+        {
+            "source_path": "artifacts/sbf-artifact.json",
+            "archive_path": "payload/release/sbf-artifact.json",
+            "artifact_type": "sbf-artifact-manifest",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": "target/deploy/chancery.so",
+            "archive_path": "payload/release/chancery.so",
+            "artifact_type": "solana-sbf-elf",
+            "stage": "release",
+            "media_type": "application/x-elf",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": "artifacts/formal-verification-evidence.json",
+            "archive_path": "payload/assurance/formal-verification-evidence.json",
+            "artifact_type": "formal-verification-evidence",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": "artifacts/formal-verification-evidence.sha256",
+            "archive_path": "payload/assurance/formal-verification-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "assurance",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": "artifacts/qed-readiness.json",
+            "archive_path": "payload/assurance/qed-readiness.json",
+            "artifact_type": "formal-readiness-receipt",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": "artifacts/qed-readiness.sha256",
+            "archive_path": "payload/assurance/qed-readiness.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "assurance",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": "artifacts/release-readiness.json",
+            "archive_path": "payload/assurance/release-readiness.json",
+            "artifact_type": "release-readiness",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": "artifacts/generated-artifacts.sha256.json",
+            "archive_path": "payload/assurance/generated-artifacts.sha256.json",
+            "artifact_type": "generated-artifact-digests",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "programs/chancery/idl/idl.json",
+            "archive_path": "payload/interface/idl.json",
+            "artifact_type": "canonical-program-idl",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "audits/PROVENANCE.json",
+            "archive_path": "payload/audit/PROVENANCE.json",
+            "artifact_type": "audit-provenance",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": "audits/REMEDIATION_LEDGER.json",
+            "archive_path": "payload/audit/REMEDIATION_LEDGER.json",
+            "artifact_type": "audit-remediation-ledger",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": "audits/MANIFEST.sha256",
+            "archive_path": "payload/audit/MANIFEST.sha256",
+            "artifact_type": "audit-manifest",
+            "stage": "assurance",
+            "media_type": "text/plain",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/plan.json",
+            "archive_path": "payload/deployment/bootstrap-plan.json",
+            "artifact_type": "mainnet-bootstrap-plan",
+            "stage": "deployment-plan",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/plan.json.sha256",
+            "archive_path": "payload/deployment/bootstrap-plan.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "deployment-plan",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/activation-plan.json",
+            "archive_path": "payload/deployment/activation-plan.json",
+            "artifact_type": "mainnet-activation-plan",
+            "stage": "deployment-plan",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/activation-plan.json.sha256",
+            "archive_path": "payload/deployment/activation-plan.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "deployment-plan",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/preflight-evidence.json",
+            "archive_path": "payload/deployment/preflight-evidence.json",
+            "artifact_type": "mainnet-preflight-evidence",
+            "stage": "preflight",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/preflight-evidence.json.sha256",
+            "archive_path": "payload/deployment/preflight-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "preflight",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/inert-binary-deployment-approval.json",
+            "archive_path": "payload/deployment/inert-binary-deployment-approval.json",
+            "artifact_type": "inert-binary-deployment-approval",
+            "stage": "deployment-plan",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/inert-binary-deployment-approval.json.sha256",
+            "archive_path": "payload/deployment/inert-binary-deployment-approval.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "deployment-plan",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/inert-binary-deployment-evidence.json",
+            "archive_path": "payload/deployment/inert-binary-deployment-evidence.json",
+            "artifact_type": "inert-binary-deployment-evidence",
+            "stage": "inert-deployment",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/inert-binary-deployment-evidence.json.sha256",
+            "archive_path": "payload/deployment/inert-binary-deployment-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "inert-deployment",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/pmp-inert-deployment-evidence.json",
+            "archive_path": "payload/deployment/pmp-inert-deployment-evidence.json",
+            "artifact_type": "inert-program-metadata-evidence",
+            "stage": "inert-deployment",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/pmp-inert-deployment-evidence.json.sha256",
+            "archive_path": "payload/deployment/pmp-inert-deployment-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "inert-deployment",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/ceremony-lookup-table.json",
+            "archive_path": "payload/deployment/ceremony-lookup-table.json",
+            "artifact_type": "ceremony-lookup-table-manifest",
+            "stage": "inert-deployment",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/ceremony-lookup-table.json.sha256",
+            "archive_path": "payload/deployment/ceremony-lookup-table.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "inert-deployment",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/ceremony-lookup-table.json.journal.json",
+            "archive_path": "payload/deployment/ceremony-lookup-table-journal.json",
+            "artifact_type": "ceremony-lookup-table-journal",
+            "stage": "inert-deployment",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/ceremony-lookup-table.json.journal.json.sha256",
+            "archive_path": "payload/deployment/ceremony-lookup-table-journal.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "inert-deployment",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/pmp-evidence.json",
+            "archive_path": "payload/deployment/pmp-evidence.json",
+            "artifact_type": "program-metadata-evidence",
+            "stage": "bootstrap",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/pmp-evidence.json.sha256",
+            "archive_path": "payload/deployment/pmp-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "bootstrap",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/bootstrap-evidence.json",
+            "archive_path": "payload/deployment/bootstrap-evidence.json",
+            "artifact_type": "bootstrap-evidence",
+            "stage": "bootstrap",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/bootstrap-evidence.json.sha256",
+            "archive_path": "payload/deployment/bootstrap-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "bootstrap",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/activation-preflight-evidence.json",
+            "archive_path": "payload/deployment/activation-preflight-evidence.json",
+            "artifact_type": "activation-preflight-evidence",
+            "stage": "activation",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/activation-preflight-evidence.json.sha256",
+            "archive_path": "payload/deployment/activation-preflight-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "activation",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/activation-approval.json",
+            "archive_path": "payload/deployment/activation-approval.json",
+            "artifact_type": "activation-gate-approval",
+            "stage": "activation",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/activation-approval.json.sha256",
+            "archive_path": "payload/deployment/activation-approval.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "activation",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/activation-preparation-evidence.json",
+            "archive_path": "payload/deployment/activation-preparation-evidence.json",
+            "artifact_type": "activation-preparation-evidence",
+            "stage": "activation",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/activation-preparation-evidence.json.sha256",
+            "archive_path": "payload/deployment/activation-preparation-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "activation",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/canary-approval.json",
+            "archive_path": "payload/deployment/canary-approval.json",
+            "artifact_type": "canary-gate-approval",
+            "stage": "canary",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/canary-approval.json.sha256",
+            "archive_path": "payload/deployment/canary-approval.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "canary",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/canary-transaction-journal.json",
+            "archive_path": "payload/deployment/canary-transaction-journal.json",
+            "artifact_type": "canary-transaction-journal",
+            "stage": "canary",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/canary-transaction-journal.json.sha256",
+            "archive_path": "payload/deployment/canary-transaction-journal.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "canary",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/canary-execution-evidence.json",
+            "archive_path": "payload/deployment/canary-execution-evidence.json",
+            "artifact_type": "canary-execution-evidence",
+            "stage": "canary",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/canary-execution-evidence.json.sha256",
+            "archive_path": "payload/deployment/canary-execution-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "canary",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/canary-independent-verification-evidence.json",
+            "archive_path": "payload/deployment/canary-independent-verification-evidence.json",
+            "artifact_type": "canary-independent-verification-evidence",
+            "stage": "canary",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/canary-independent-verification-evidence.json.sha256",
+            "archive_path": "payload/deployment/canary-independent-verification-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "canary",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/mainnet-activation-evidence.json",
+            "archive_path": "payload/deployment/mainnet-activation-evidence.json",
+            "artifact_type": "activation-verification-evidence",
+            "stage": "activation",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/mainnet-activation-evidence.json.sha256",
+            "archive_path": "payload/deployment/mainnet-activation-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "activation",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/authority-handoff-approval.json",
+            "archive_path": "payload/deployment/authority-handoff-approval.json",
+            "artifact_type": "authority-handoff-approval",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/authority-handoff-approval.json.sha256",
+            "archive_path": "payload/deployment/authority-handoff-approval.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/authority-ceremony-progress.json",
+            "archive_path": "payload/deployment/authority-ceremony-progress.json",
+            "artifact_type": "authority-ceremony-progress",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/authority-ceremony-progress.json.sha256",
+            "archive_path": "payload/deployment/authority-ceremony-progress.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/authority-ceremony.json",
+            "archive_path": "payload/deployment/authority-ceremony.json",
+            "artifact_type": "authority-ceremony-evidence",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/authority-ceremony.json.sha256",
+            "archive_path": "payload/deployment/authority-ceremony.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/programdata-handoff-approval.json",
+            "archive_path": "payload/deployment/programdata-handoff-approval.json",
+            "artifact_type": "programdata-handoff-approval",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/programdata-handoff-approval.json.sha256",
+            "archive_path": "payload/deployment/programdata-handoff-approval.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/program-upgrade-authority-control-proof.json",
+            "archive_path": "payload/deployment/program-upgrade-authority-control-proof.json",
+            "artifact_type": "programdata-control-proof",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "summary"
+        },
+        {
+            "source_path": ".mainnet/program-upgrade-authority-control-proof.json.sha256",
+            "archive_path": "payload/deployment/program-upgrade-authority-control-proof.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/program-upgrade-authority.json",
+            "archive_path": "payload/deployment/program-upgrade-authority.json",
+            "artifact_type": "programdata-authority-evidence",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/program-upgrade-authority.json.sha256",
+            "archive_path": "payload/deployment/program-upgrade-authority.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/pmp-final-evidence.json",
+            "archive_path": "payload/deployment/pmp-final-evidence.json",
+            "artifact_type": "final-program-metadata-evidence",
+            "stage": "final-verification",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/pmp-final-evidence.json.sha256",
+            "archive_path": "payload/deployment/pmp-final-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "final-verification",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/multisig-finalization-evidence.json",
+            "archive_path": "payload/deployment/multisig-finalization-evidence.json",
+            "artifact_type": "multisig-finalization-evidence",
+            "stage": "final-verification",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/multisig-finalization-evidence.json.sha256",
+            "archive_path": "payload/deployment/multisig-finalization-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "final-verification",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/final-deployment-evidence.json",
+            "archive_path": "payload/deployment/final-deployment-evidence.json",
+            "artifact_type": "final-deployment-evidence",
+            "stage": "final-verification",
+            "media_type": "application/json",
+            "report_detail": "full"
+        },
+        {
+            "source_path": ".mainnet/final-deployment-evidence.json.sha256",
+            "archive_path": "payload/deployment/final-deployment-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "final-verification",
+            "media_type": "text/plain",
+            "report_detail": "hash_only"
+        },
+        {
+            "source_path": ".mainnet/chancery-deployment.json",
+            "archive_path": "payload/deployment/chancery-deployment.json",
+            "artifact_type": "deployment-manifest",
+            "stage": "final-verification",
+            "media_type": "application/json",
+            "report_detail": "full"
+        }
+    ],
+    "report": {
+        "entity_name": "Sole Tech Business Ltd.",
+        "title": "Chancery Mainnet Deployment and Release Evidence Report",
+        "author": "Chancery Release Engineering",
+        "confidentiality": "Controlled deployment record"
+    },
+    "created_at_utc": "2026-07-30T17:16:18.453Z"
+}

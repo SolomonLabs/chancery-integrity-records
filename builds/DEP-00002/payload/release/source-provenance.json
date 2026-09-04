@@ -1,0 +1,12 @@
+{
+    "schema_version": 1,
+    "source_revision": "0dafa95d1aded954de098208f0f515d436aa496c",
+    "source_hash": "4274b791d3f644aa2c3eb4e33ac13c8c1954546426011ea678dcec0cd2eeee1e",
+    "source_release": "chancery-v1.0.1",
+    "ci": {
+        "provider": "local",
+        "run_id": "chancery-v1.0.1",
+        "run_attempt": "1",
+        "workflow_ref": "local-release/mainnet"
+    }
+}

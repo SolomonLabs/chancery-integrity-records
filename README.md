@@ -11,20 +11,25 @@ reproducible from it.
 Nothing here asks to be trusted. Every statement is either derivable or readable
 from chain, and `tools/verify-deployment.mjs` checks the whole set in one pass.
 
+## Deployments
+
+| record | operation | release |
+|---|---|---|
+| [`DEP-00001`](builds/DEP-00001/DEP-00001_IND-index.md) | Initial deployment | `v1.0.0` |
+| [`DEP-00002`](builds/DEP-00002/DEP-00002_IND-index.md) | Program upgrade | `chancery-v1.0.1` |
+
 ## Layout
 
 ```
 docs/
-  AUTHORITIES.md              roles, multisigs, thresholds, timelocks, keys
+  AUTHORITIES.md              current authority state
   INCIDENT_RESPONSE.md        how incidents are handled and disclosed
 builds/
-  <release>/
-    RELEASE.md                what changed, and why
-    source-provenance.json    revision, release, reproducible-build inputs
-    release-evidence.json     the release bundle digest set
-    sbf-artifact.json         ELF hash bound to toolchain and build inputs
-    verified-build.json       image digest, executable hash, on-chain hash
-    ceremony/                 bootstrap, activation, canary, handoff evidence
+  <record>/
+    <record>_IND-index.md      index for the retained record
+    <record>_*                 record metadata, attestations and reports
+    pdf/                       filing packet
+    payload/                   retained evidence slice
 incidents/
   <yyyy-mm-dd>-<slug>/
     disclosure.md             public account of an incident
@@ -35,8 +40,11 @@ templates/
   incident-disclosure.md      for us disclosing to the public
   postmortem.md               after resolution
 tools/
-  verify-deployment.mjs       evidence + verified build vs deployed program
+  verify-deployment.mjs       retained evidence vs deployed program
 ```
+
+Each directory under `builds/` is a retained public slice of its finalized
+deployment record, not the complete working directory used to produce it.
 
 ## Why a separate repository
 
@@ -55,8 +63,7 @@ public RPC endpoint:
 1. reproduce the deployed ELF from the named source revision;
 2. confirm the deployed program hash equals the reproduced hash;
 3. confirm the authorities arrangement on chain matches `docs/AUTHORITIES.md`;
-4. follow the ceremony evidence chain from release to final readback without a
-   missing link.
+4. verify every retained payload file against the finalized record manifest.
 
 If any of the four cannot be done from what is published, the entry is
 incomplete and says so, rather than omitting the gap.
@@ -65,9 +72,13 @@ incomplete and says so, rather than omitting the gap.
 
 ```bash
 node tools/verify-deployment.mjs \
-    --rpc https://api.mainnet-beta.solana.com \
-    --release builds/<release>/
+    --rpc https://api.mainnet-beta.solana.com
 ```
+
+The verifier selects the latest retained `DEP` record. When `--release`
+names an older record, its retained evidence is still checked, but live RPC
+checks use the latest record because finalized RPC data exposes current state,
+not historical account state.
 
 Reproducing the binary requires Docker and `solana-verify`:
 
@@ -78,10 +89,9 @@ solana-verify verify-from-repo --remote \
     -- --features embed-metadata
 ```
 
-Both the image digest and the feature set come from
-`builds/<release>/verified-build.json`. The image is pinned by digest rather
-than tag: tags are mutable, and a tag pin would let the reference build change
-underneath a published record.
+The source revision and SBF artifact hash are retained under
+`builds/<record>/payload/release/`. The record manifest binds the retained
+payload slice to the complete finalized record.
 
 ## Reporting a problem
 

@@ -1,0 +1,68 @@
+schema: record-schema
+schema_version: 1
+id: DEP-00002
+series_code: DEP
+series: 2
+title: "Chancery Mainnet Program Upgrade v1.0.1 and Release Batch"
+slug: chancery-mainnet-program-upgrade-v1-0-1
+summary: "Cryptographically signed program upgrade evidence batch for ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz."
+status:
+  phase: final
+  last_updated: 2026-09-03T19:05:26.215Z
+  confidentiality: "Controlled deployment record"
+documents:
+  primary:
+    - path: DEP-00002_DOC-deployment-report.md
+      label: Deployment and Release Report
+  secondary:
+    - path: DEP-00002_PLAN-deployment-batch.json
+      label: Reviewed Batch Plan
+    - path: DEP-00002_MAN-artifact-manifest.json
+      label: Artifact Manifest
+    - path: DEP-00002_ATT-deployer-attestation.json
+      label: Deployer Attestation
+    - path: DEP-00002_VER-verification.json
+      label: Verification Receipt
+    - path: DEP-00002_EVD-evidence-dossier.json
+      label: Typed Evidence Dossier Data
+    - path: DEP-00002_DOC-evidence-dossier.md
+      label: Detailed Evidence Dossier
+    - path: DEP-00002_DOC-cryptographic-summary.md
+      label: Cryptographic Summary
+  index:
+    path: DEP-00002_IND-index.md
+assembly:
+  pack:
+    - path: DEP-00002_DOC-deployment-report.md
+      doc_type: DOC
+      precedence: 10
+    - path: DEP-00002_DOC-evidence-dossier.md
+      doc_type: DOC
+      precedence: 12
+    - path: DEP-00002_DOC-cryptographic-summary.md
+      doc_type: DOC
+      precedence: 15
+    - path: DEP-00002_IND-index.md
+      doc_type: IND
+      precedence: 20
+  packet:
+    path: pdf/DEP-00002_PKT-filing.pdf
+extensions:
+  formatting:
+    profile: deployment-release
+  rendering:
+    default_profile: deployment-release
+  deployment_release:
+    batch_id: DEP-00002
+    batch_kind: program_upgrade
+    sequence: 2
+    network: mainnet
+    cluster: mainnet-beta
+    program_id: ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz
+    source_release: "chancery-v1.0.1"
+    source_revision: "0dafa95d1aded954de098208f0f515d436aa496c"
+    expected_deployer_public_key: Auth1vhLrYyx3wELRP21HJMdER9AEZQvm7enNKRnTpq8
+    previous_record_id: DEP-00001
+    manifest_path: DEP-00002_MAN-artifact-manifest.json
+    attestation_path: DEP-00002_ATT-deployer-attestation.json
+    verification_path: DEP-00002_VER-verification.json

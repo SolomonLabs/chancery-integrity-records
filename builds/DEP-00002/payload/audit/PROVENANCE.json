@@ -1,0 +1,396 @@
+{
+    "schema_version": 4,
+    "generated_at_utc": "2026-09-03T14:41:54.459Z",
+    "audits": [
+        {
+            "audit_id": "A26SOL1",
+            "audit_repository": "accretion-xyz/2026-solomon-dao-chancery-audit-A26SOL1",
+            "directory": "audits/accretion/a26sol1",
+            "ledger": "audits/accretion/a26sol1/REMEDIATION_LEDGER.json",
+            "summary": {
+                "total_records": 73,
+                "closed_actionable_findings": 69,
+                "open_tracker_or_general_note_records": 4,
+                "closed_findings_fixed_or_strengthened_by_source_review": 69,
+                "closed_findings_accepted_risk": 0,
+                "closed_findings_declined_no_change": 0,
+                "confirmed_reversions": 0
+            },
+            "input_artifacts": [
+                {
+                    "name": "chancery-main.zip",
+                    "sha256": "dd2e899bd34515586204b2c6ebda0bb35f8ee552357b923d6c5e5f41050cf760",
+                    "role": "review-session export of the audited baseline",
+                    "git_tree_commit": "d8c0c5dc2b4d33e9e50ad26692733ec144d77a42",
+                    "in_source_control": false
+                },
+                {
+                    "name": "issues(1).json",
+                    "repository_path": "audits/accretion/a26sol1/issues.json",
+                    "supplied_sha256": "5b9944afe57fac6db12a48b648ca412b579429ad20193d9d6027691f44fcc4c5",
+                    "stored_sha256": "ee465988a47717cba359b27bd118c4e41ac89f38fbc5a2d7b1f7ab9ecbe5ad82",
+                    "supplied_matches_stored": false,
+                    "role": "byte-preserved Accretion issue export",
+                    "note": "The supplied-artifact digest recorded when this bundle was first assembled does not equal the digest of the stored file. PA-07 resolved this in favour of the stored file: it is confirmed correct as preserved and is authoritative for every downstream artifact. The superseded supplied digest is retained so the divergence stays visible rather than being erased."
+                },
+                {
+                    "name": "comments(1).json",
+                    "repository_path": "audits/accretion/a26sol1/comments.json",
+                    "supplied_sha256": "014e0e23370bd1fb0fed821166d666b599344fdfd22c693d65f6dfa1c850b35d",
+                    "stored_sha256": "014e0e23370bd1fb0fed821166d666b599344fdfd22c693d65f6dfa1c850b35d",
+                    "supplied_matches_stored": true,
+                    "role": "byte-preserved Accretion comment export"
+                }
+            ]
+        },
+        {
+            "audit_id": "A26SOL2",
+            "audit_repository": "accretion-xyz/2026-solomon-labs-audit-A26SOL2",
+            "directory": "audits/accretion/a26sol2",
+            "ledger": "audits/accretion/a26sol2/REMEDIATION_LEDGER.json",
+            "summary": {
+                "total_records": 31,
+                "closed_actionable_findings": 28,
+                "open_tracker_or_general_note_records": 3,
+                "closed_findings_fixed_or_strengthened_by_source_review": 19,
+                "closed_findings_accepted_risk": 6,
+                "closed_findings_declined_no_change": 3,
+                "confirmed_reversions": 0
+            },
+            "input_artifacts": [
+                {
+                    "name": "issues.json",
+                    "repository_path": "audits/accretion/a26sol2/issues.json",
+                    "supplied_sha256": "8cb67647c4fa83d806626fed86d96298006106942d06ca15991d2604fa8c84d5",
+                    "stored_sha256": "8cb67647c4fa83d806626fed86d96298006106942d06ca15991d2604fa8c84d5",
+                    "supplied_matches_stored": true,
+                    "role": "byte-preserved Accretion issue export"
+                },
+                {
+                    "name": "comments.json",
+                    "repository_path": "audits/accretion/a26sol2/comments.json",
+                    "supplied_sha256": "d0137fadf04291e4f56be60d16d5d45996a046c362982576b78491bd42bb0317",
+                    "stored_sha256": "d0137fadf04291e4f56be60d16d5d45996a046c362982576b78491bd42bb0317",
+                    "supplied_matches_stored": true,
+                    "role": "byte-preserved Accretion comment export"
+                },
+                {
+                    "name": "review-comments.json",
+                    "repository_path": "audits/accretion/a26sol2/review-comments.json",
+                    "supplied_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+                    "stored_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+                    "supplied_matches_stored": true,
+                    "role": "byte-preserved Accretion pull-request review-comment export (empty as supplied)"
+                }
+            ]
+        }
+    ],
+    "assessment": {
+        "total_exported_records": 104,
+        "closed_actionable_findings": 97,
+        "open_tracker_or_general_note_records": 7,
+        "closed_findings_fixed_or_strengthened_by_source_review": 88,
+        "closed_findings_accepted_risk": 6,
+        "closed_findings_declined_no_change": 3,
+        "incomplete_remediations_remaining": 0,
+        "confirmed_reversions": 0,
+        "basis": [
+            "byte-preserved Accretion issue and comment exports for both audit engagements",
+            "input-artifact digests validated against their stored repository paths",
+            "complete audit-directory checksum inventory from canonical Git blobs",
+            "closed-record source and regression-evidence validation for remediated findings",
+            "explicit acceptance rationale and residual risk for findings closed without a source change",
+            "deterministic prospective-index or committed-HEAD source-tree digest over the program, specification, tests, proofs and audit record, excluding generated audit outputs and ceremony tooling (assessed_tree.excluded_paths)"
+        ],
+        "residual_risk_boundary": "closed_findings_accepted_risk and closed_findings_declined_no_change are findings the sponsor closed by argument rather than by code. They are open residual risk carried into production, not remediations, and are enumerated with rationale in the per-audit ledgers.",
+        "execution_boundary": "Source-level audit closure does not replace the pinned Rust, SBF, LiteSVM, TypeScript, QED, Lean, release-attestation, live-RPC, and authority-ceremony executions required before production."
+    },
+    "post_audit_findings": "audits/POST_AUDIT_FINDINGS.json",
+    "current_evidence": [
+        {
+            "path": ".gitattributes",
+            "sha256": "c2d3b0a744d5e6eec6f414f20e5bd7b6aa35e202784ab35c43a9d47b76f2d4b8",
+            "size_bytes": 1939
+        },
+        {
+            "path": "config/release-artifact-attestation-policy.json",
+            "sha256": "3f6206bbd84bdd1336dea90b133f3aa934a6a1758919ea163071dc09930a3b13",
+            "size_bytes": 1793
+        },
+        {
+            "path": "config/release-scope.json",
+            "sha256": "8e7bd4882f3610c0194c782161e2f19f1dd71228abdca4c9f2c7d431038d6da7",
+            "size_bytes": 6364
+        },
+        {
+            "path": "config/upgrade-compatibility.json",
+            "sha256": "0d114ad820dbab20c72e98727281dc915c95601e526266893075f933a0b643cc",
+            "size_bytes": 6811
+        },
+        {
+            "path": "config/mainnet-plan.example.json",
+            "sha256": "6bc937861dadda1fa731d6abd2ce02dcae986e74dd0db887660c9bd3de0b76e0",
+            "size_bytes": 10880
+        },
+        {
+            "path": "audits/POST_AUDIT_FINDINGS.json",
+            "sha256": "6713fb93c5314f4e8a8eff58d9c66859458ad5cacf1957bb257fb41b2b16a9f3",
+            "size_bytes": 4742
+        },
+        {
+            "path": "audits/accretion/README.md",
+            "sha256": "095ca243efb78d27e3f498b03effbfeeff9988e3a529c84bda19526710b471cb",
+            "size_bytes": 4826
+        },
+        {
+            "path": "audits/accretion/a26sol1/REMEDIATION_LEDGER.json",
+            "sha256": "a1f99df026ecb191abcc7e848d07fcd17fa9f00b93a1070b39fcd954ee6f425b",
+            "size_bytes": 101831
+        },
+        {
+            "path": "audits/accretion/a26sol2/REMEDIATION_LEDGER.json",
+            "sha256": "5d28747562c753e93db0a4e428094d12347dc09b4355182c6b02bb980867e560",
+            "size_bytes": 51661
+        },
+        {
+            "path": "docs/AUDIT.md",
+            "sha256": "f6faf4f37bcdc29a5339bc61079e75f82d4d77b84d0b2067ef56f8f679ab6fef",
+            "size_bytes": 12451
+        },
+        {
+            "path": "docs/policy/05_CHANGE_MANAGEMENT_AND_UPGRADES.md",
+            "sha256": "b3e1f0fb101acca21d61f447fc62ab62ecf8645c5607c185c116d1193ba7985c",
+            "size_bytes": 9641
+        },
+        {
+            "path": "docs/deployment/LOCAL_RELEASE_CEREMONY.md",
+            "sha256": "b9a13d8a50fedc65b03d93eb65c7ce89a564052600f0c8d91ebdc6c71ac6388e",
+            "size_bytes": 22551
+        },
+        {
+            "path": "docs/deployment/SQUADS_V4_OWNER_HANDOFF.md",
+            "sha256": "03b06d6d7ab1444d1af3d5e426f198b3ae4ccd263c2ce8b6c67c344b83cc57bd",
+            "size_bytes": 13506
+        },
+        {
+            "path": "docs/reviews/2026-07-18-remediation-review.md",
+            "sha256": "a0536e00134586771975d74e00da3efef40ff878cfd361bf56d9f14bba7e48d1",
+            "size_bytes": 14463
+        },
+        {
+            "path": "docs/testing/SOURCE_REVIEW_AND_VALIDATION.md",
+            "sha256": "3e7991cd9cdc5298baeb0b492dd851eaa03b43a4e62e5a0ea8ef2a77eaea7fbd",
+            "size_bytes": 14896
+        },
+        {
+            "path": "programs/chancery/src/modules/cross_chain/instructions/reclaim_expired_outbound.rs",
+            "sha256": "ef2872cc22638a760167a5bd1e1a394cb71a748d6405b67734ca0fc27ac30432",
+            "size_bytes": 35386
+        },
+        {
+            "path": "programs/chancery/src/modules/cross_chain/instructions/update_remote_domain_policy.rs",
+            "sha256": "886fe991ce7a98a5590ab8b3b06a76ad2614a6fa2b83e93d93f776a90457836e",
+            "size_bytes": 17202
+        },
+        {
+            "path": "programs/chancery/src/modules/cross_chain/state/outbound_reclaim_record.rs",
+            "sha256": "3386d73a2edb0fee955ad3c491460baf050de041f76028667f1bd2d00b3fc954",
+            "size_bytes": 9093
+        },
+        {
+            "path": "programs/chancery/src/modules/evidence/emit/cross_chain.rs",
+            "sha256": "1ccdd7fada3d514f95ad8fdf927012d67e3b5d800ede3a3e4ee1380916f2f86a",
+            "size_bytes": 20536
+        },
+        {
+            "path": "programs/chancery/src/modules/issuance/instructions/verify_issued_token_deployment.rs",
+            "sha256": "1900b20e621489d2540a3e181898fadacbe434f32dbffd8346c360dfd19b5832",
+            "size_bytes": 13943
+        },
+        {
+            "path": "programs/chancery/src/modules/limits/state/usage_window.rs",
+            "sha256": "c2fb53809ce63235460e1ea43dd09e6d5c7d91459d0282e447336fc17e0171a2",
+            "size_bytes": 27618
+        },
+        {
+            "path": "programs/chancery/src/state_loader.rs",
+            "sha256": "733bd8df059fa0e322fa56e732f4ea077b17f7939ca072370164516a0fb9d282",
+            "size_bytes": 10402
+        },
+        {
+            "path": "tests/cross_chain/cross_chain_attestation_merkle.json",
+            "sha256": "e35b36aea37edbc1b77ec021831d2f8f81014790852f908cda989bf1bc1e5a37",
+            "size_bytes": 1263
+        },
+        {
+            "path": "tests/cross_chain/cross_chain_merkle.test.ts",
+            "sha256": "7658bff1684a82a937ca4d390730c2b84947cd5fa2dcc80f46a12395a3061024",
+            "size_bytes": 7245
+        },
+        {
+            "path": "tests/e2e/23_module_admin_only_gate.test.ts",
+            "sha256": "cd6927bdeb8cfeacfb6e1dddbe76c40e7891c94169fe7da9492d0b667700ae49",
+            "size_bytes": 7814
+        },
+        {
+            "path": "tests/e2e/36_cross_chain_expiry_reclaim.test.ts",
+            "sha256": "f1564accfe6f23dfd12bd5daa71f607695069851203ef26f646fd05f1aa3a632",
+            "size_bytes": 82778
+        },
+        {
+            "path": "tests/unit/deployment_batch.test.ts",
+            "sha256": "ab6b5b511d49dd4dde814c780ace8169ff61c04b967569c5412749392610a56a",
+            "size_bytes": 23082
+        },
+        {
+            "path": "tests/unit/evidence_schema_refactor.test.mjs",
+            "sha256": "9e7e9a8828b018c1fb04aa27bb98c6d319b9f378e03f103717d5b5c490908fec",
+            "size_bytes": 7674
+        },
+        {
+            "path": "tests/unit/formal_verification_pipeline.test.ts",
+            "sha256": "a0dd4a9d324a47dfe549c2963a874f39ada9601e2a68efa289b16a85272aaadb",
+            "size_bytes": 17220
+        },
+        {
+            "path": "tests/unit/local_e2e_profile.test.ts",
+            "sha256": "05fcdca1e10ca3b5ab3753b863949b61ade0473a5584fbb107b4d32f65df82f6",
+            "size_bytes": 6936
+        },
+        {
+            "path": "tests/unit/mainnet_authority_approval.test.ts",
+            "sha256": "15e89c5c211666c8ff3afc0ad2471ff147ed3bcb078c52f064433c44ab127530",
+            "size_bytes": 6904
+        },
+        {
+            "path": "tests/unit/mainnet_plan.test.ts",
+            "sha256": "bc7d116db118d3d2ce7ec79f0c08da406d18f9f8b4b0289afbe20e4d18068ada",
+            "size_bytes": 11277
+        },
+        {
+            "path": "tests/unit/network_identity_separation.test.ts",
+            "sha256": "c2e7f411f43dc1abcbddbd7c952b92a4eb99e57be792e628da4b7573e8415125",
+            "size_bytes": 2897
+        },
+        {
+            "path": "tests/unit/prelaunch_release_gates.test.ts",
+            "sha256": "e2b6fe0b59f8e4d3612d81badcbc0d1f46618cc65c9e315d21f1569d0d919cab",
+            "size_bytes": 6628
+        },
+        {
+            "path": "tests/unit/preproduction_assurance_regressions.test.ts",
+            "sha256": "44211fe81ed7f1bfaf8b080001c06cc7500cda76cf4d4904003cf4cb547230e4",
+            "size_bytes": 21486
+        },
+        {
+            "path": "tests/unit/program_authority_control.test.ts",
+            "sha256": "e21438ab6042b869648b787190ec348fed3504d9315fbe09999fdb4ead8ac23b",
+            "size_bytes": 3279
+        },
+        {
+            "path": "tests/unit/sbf_artifact_manifest.test.ts",
+            "sha256": "e10a26b7ba265f5d925bea882e1096f8bc31421a4139c6a1f393a562ca4008fd",
+            "size_bytes": 12722
+        },
+        {
+            "path": "tests/unit/script_architecture_refactor.test.mjs",
+            "sha256": "a472e011e06f851cb15e2c74855c842b589d5b17b212792e64a9f4db848bd6de",
+            "size_bytes": 6303
+        },
+        {
+            "path": "tests/unit/audit_ledger_citation_integrity.test.mjs",
+            "sha256": "8272de9cf559908e7cbb026de1f9628914b0ca7c3ecbb35d6bbc933e8edde8ce",
+            "size_bytes": 17367
+        },
+        {
+            "path": "tests/unit/build_context_derivation_source.test.mjs",
+            "sha256": "a6300270c1e63e959e69143fcdf94fdb8540d7378b7288da14b2eef7ec5a04c8",
+            "size_bytes": 4300
+        },
+        {
+            "path": "tests/unit/ceremony_resumption_source.test.mjs",
+            "sha256": "a192a91c34cfad90806e1b357a427d86bb1d766320cb0af8f366c5c2db6e3fc9",
+            "size_bytes": 4802
+        },
+        {
+            "path": "tests/unit/upgrade_gate_logic.test.mjs",
+            "sha256": "429029723f2a62c95a812044a2089c820496869664003ba46ed20351fa8b1967",
+            "size_bytes": 11788
+        },
+        {
+            "path": "tests/unit/wire_contract_stability.test.mjs",
+            "sha256": "5872613b53dab9df895c04f4540dd66b768911f3689df45ef4aaaf990a97a97b",
+            "size_bytes": 11043
+        },
+        {
+            "path": "tests/support/wire-contract.json",
+            "sha256": "bb76163581c4af4e17838fabfcff47906bac7f3147e4d0b4353403a54c2fffba",
+            "size_bytes": 20945
+        },
+        {
+            "path": "tests/unit/release_scope_and_loader_integrity.test.mjs",
+            "sha256": "4a10453068ca2ebd702f9485c70904773b7c4bc0e9aea5c436574ea1e6b007cf",
+            "size_bytes": 18516
+        },
+        {
+            "path": "tests/unit/provenance_pipeline.test.mjs",
+            "sha256": "dfdb33aeb8cb3a52a4d4c3e79bf9f34239350e7ea4a281e4ff24686061f05410",
+            "size_bytes": 14735
+        },
+        {
+            "path": "tests/unit/release_artifact_attestation.test.mjs",
+            "sha256": "6a1e79f87d06b655ee232ca52292dfc09bb4f1224b545ac67a9146b66a999543",
+            "size_bytes": 6200
+        },
+        {
+            "path": "tests/unit/release_runtime_hardening.test.mjs",
+            "sha256": "c9106a2cd42509f95c39d3a7e3e6595c54a1b62b87517472bf01ad952d7eca63",
+            "size_bytes": 8860
+        },
+        {
+            "path": "tests/unit/source_provenance_writer.test.mjs",
+            "sha256": "c8e6f5009b0e90768e27f4b3c796a0b15d9d07902b29d8ba9671f762f872b9be",
+            "size_bytes": 5446
+        },
+        {
+            "path": "tests/unit/squads_v4_multisig.test.ts",
+            "sha256": "cdc22173414ddb99bae455326bdce2fcbf14b753d0578e8b5bc99b819cfad336",
+            "size_bytes": 37973
+        },
+        {
+            "path": "tests/unit/squads_v4_multisig_source.test.mjs",
+            "sha256": "dc4e61f16fbd28e60ea52c64ca2f1a40a746c330fbfa42850cff268390385964",
+            "size_bytes": 16599
+        },
+        {
+            "path": "vendor/squads-v4/package.json",
+            "sha256": "18e55b6c3e650c74f45c182988c154c62a5d699758c7be9883f0613eda86f062",
+            "size_bytes": 206
+        }
+    ],
+    "manifest": "audits/MANIFEST.sha256",
+    "manifest_sha256": "001f6bafda0cbf951c8520512b6270e5e37a9c455f776ed5d5a76d716fffd320",
+    "assessed_tree": {
+        "binding": "sha256-of-sorted-sha256-manifest-v2",
+        "excluded_paths": [
+            ".editorconfig",
+            ".npmrc",
+            ".nvmrc",
+            ".prettierrc.json",
+            ".release/",
+            ".yarnrc.yml",
+            "CLAUDE.md",
+            "bin/",
+            "eslint.config.js",
+            "package.json",
+            "scripts/",
+            "tools/",
+            "tsconfig.json",
+            "tsconfig.release.json",
+            "yarn.lock"
+        ],
+        "source_tree_sha256": "39c3a35bb7360ed04ddc0a50bff1f6e425927a500bdce0fe5de00c73f2f1cf34",
+        "included_file_count": 692
+    },
+    "revision_note": "Audit evidence regenerated for a two-audit record: the Accretion A26SOL1 and A26SOL2 engagements are preserved side by side under audits/accretion/ with one remediation ledger each, ledger schema 2 adds the accepted_risk and declined_no_change dispositions so that the ten A26SOL2 findings closed by argument rather than by code are recorded as residual risk instead of remediation, and input-artifact digests are now validated against their stored repository paths. Previously: audit evidence regenerated from canonical Git index or clean committed HEAD blobs after replacing hosted release assumptions with a local clean-commit production runner and exact offline Ed25519 subject attestation; separating tracked pending formal status from machine-generated release results; enforcing independent RPC provider identities and HTTPS ceremony endpoints; binding the attestation digest into preflight and every downstream ceremony gate; rejecting devnet aggregate writes until live execution is explicitly enabled; hardening Upgradeable Loader state-tag and executable checks; protecting staging, mainnet, and release-private runtime paths; adding local workspace preparation; retaining prospective-index and committed-HEAD provenance validation; and integrating a checksum-bound Squads v4 client with four independent role multisigs, exact 3-of-5/3-of-5/1-of-5/1-of-5 thresholds, a Squads timelock only for ProgramData, dual-RPC policy verification, resumable proposal execution, and a vault control proof before the irreversible ProgramData authority transfer. Runtime, SBF, LiteSVM, formal proof, release-receipt, vendor-source, authorised legal, live Squads-account, and authority-ceremony evidence remain independently freshness-gated."
+}

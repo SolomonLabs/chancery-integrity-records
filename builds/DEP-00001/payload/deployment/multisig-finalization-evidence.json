@@ -1,0 +1,82 @@
+{
+    "schema_version": 1,
+    "network": "mainnet",
+    "cluster": "mainnet-beta",
+    "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+    "bootstrap_plan_sha256": "d063dbd4a4d1a5529afcc77474037fa43937bf125515418760b8e40982914800",
+    "ceremony_deployer": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d",
+    "ceremony_deployer_membership": "REMOVED_FROM_ALL_AUTHORITY_MULTISIGS",
+    "authority_consolidation_sha256": "c8df774bbbe135adeff9693fed244327223b1c5fe29fc697954400ebb1dcdf89",
+    "multisigs": [
+        {
+            "role": "program_upgrade_authority",
+            "multisig_address": "4hFbN3HSmz4vBVNsv3MP8DfaKJKjAunrfzaXmQ4x1pQP",
+            "threshold": 3,
+            "vote_capable_members": 8,
+            "time_lock_seconds": 0,
+            "minimum_threshold": 3,
+            "minimum_vote_capable_members": 5,
+            "minimum_time_lock_seconds": 86400
+        },
+        {
+            "role": "governance",
+            "multisig_address": "69EGL7EnwL5gGCGsf1m4Rp5tzi6dm5TmfCL32WgjRWzD",
+            "threshold": 1,
+            "vote_capable_members": 7,
+            "time_lock_seconds": 0,
+            "minimum_threshold": 3,
+            "minimum_vote_capable_members": 5,
+            "minimum_time_lock_seconds": 0
+        },
+        {
+            "role": "operations",
+            "multisig_address": "5xhpNfxUtFYDn4A4d1FhcCWP8E52JQJf9iwCmip78axG",
+            "threshold": 1,
+            "vote_capable_members": 7,
+            "time_lock_seconds": 0,
+            "minimum_threshold": 1,
+            "minimum_vote_capable_members": 5,
+            "minimum_time_lock_seconds": 0
+        },
+        {
+            "role": "emergency",
+            "multisig_address": "uRd4UGLznc2YW2N6bVvVxwaRCCKwEfuG2VuokRfajNQ",
+            "threshold": 1,
+            "vote_capable_members": 5,
+            "time_lock_seconds": 0,
+            "minimum_threshold": 1,
+            "minimum_vote_capable_members": 5,
+            "minimum_time_lock_seconds": 0
+        },
+        {
+            "role": "treasury",
+            "multisig_address": "AqSWejgnsyE7N32TKiaVgtqiBMxRQP5vm5bCDkejaePQ",
+            "threshold": 1,
+            "vote_capable_members": 7,
+            "time_lock_seconds": 0,
+            "minimum_threshold": 3,
+            "minimum_vote_capable_members": 5,
+            "minimum_time_lock_seconds": 0
+        },
+        {
+            "role": "consolidation:enforcement",
+            "multisig_address": "E2RkC3FCXPGrDee2w2NuSmbNZ5TQqxPCrmjPhRJaoHXZ",
+            "threshold": 1,
+            "vote_capable_members": 7,
+            "time_lock_seconds": 0,
+            "minimum_threshold": 1,
+            "minimum_vote_capable_members": 5,
+            "minimum_time_lock_seconds": 0
+        },
+        {
+            "role": "consolidation:insurance_admin",
+            "multisig_address": "H8yk1vwT8Mg84X9cMNgUkz2BrVhuVoTPxAzTUGH8LBif",
+            "threshold": 1,
+            "vote_capable_members": 7,
+            "time_lock_seconds": 0,
+            "minimum_threshold": 1,
+            "minimum_vote_capable_members": 5,
+            "minimum_time_lock_seconds": 0
+        }
+    ]
+}

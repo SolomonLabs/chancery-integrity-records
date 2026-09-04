@@ -1,0 +1,71 @@
+{
+    "schema_version": 1,
+    "hash_algorithm": "sha256",
+    "generated_at": "2026-07-30T17:12:22.620Z",
+    "source_revision": "84a4669bca5e0071bab61e7fb3c7a3d8f84c2625",
+    "source_release": "v1.0.0",
+    "release_control_sha256": "9aba5c247d617341aed0fbeaf4fef1fc98237805104380ca33e7a4bdf0f1ff1c",
+    "program_identity": "mainnet",
+    "sbf_target_cluster": "mainnet-beta",
+    "production_release": true,
+    "artifact": {
+        "elf_path": "target/deploy/chancery.so",
+        "elf_sha256": "74ab2723e0f02c5e23fa9a4f201f5f3e6db53874392a1212d7449c332193191f",
+        "manifest_path": "artifacts/sbf-artifact.json",
+        "manifest_sha256": "2cc52d366f9bf8ea3ab13d9785fb30d4ef96663e10da960a8c95d500b422a1ae",
+        "source_hash": "fc4a1974891c89c0ec0ee7bf4a41556c0ad807cfcf830fcf788bf11612d3dfa1"
+    },
+    "formal_verification": {
+        "path": "artifacts/formal-verification-evidence.json",
+        "sha256": "718cc7fdb042b59867b8e9cf6eefad12ff18dac4ec4d6a7f56704aa9efb61a83",
+        "qed_readiness_sha256": "0162e2f9bdb6217b9de030c4e79f3e5442c461ba6d6d85b037a735cd0d1d6232",
+        "qedspec_sha256": "f85c3d980267cf80675787d968f38d0cd1c48f2cddc5b26619534a98fe9851af",
+        "proofs_sha256": "e5f9e29949c1d671fa9697467ae60c2a3004ddc28c4c2933d5f1e6a44871550d"
+    },
+    "test_receipt": {
+        "path": "artifacts/release-test-receipt.json",
+        "sha256": "f81d5a87d7dc28eb5ec511796a9c49f036bc225c98edef8ca03ff1afb3fa9eef",
+        "generated_at": "2026-07-30T17:12:11.439Z",
+        "command": "node scripts/release/RunReleaseSuite.mjs mainnet"
+    },
+    "inputs": {
+        "releaseAttestationPolicy": "88bc9101250152749face943f730ac15d8838070134287e1579a5a756b1171e0",
+        "audit": "45adbc5e5b927970b5679c458e377f0d113e4e9294f8b699fbd290b315e24108",
+        "auditManifest": "4b2b9ff300856ee311b365d7f33ca1c7f2125ed012f360218f3194ff044acd76",
+        "auditProvenance": "ff5d8188bbeabcbc8357e0ec8dfde79715499b528f9c0c9c4095bf8dce718999",
+        "auditRemediationLedger": "eb9a4977e2cf2f12f45e658a13281cc0f7b22b92c1ed2acb3ee1448eefedc21c",
+        "generatedArtifacts": "4a581d887dbe2e64357fc0946c77c9e6ddf21ca15dbd775ccad55a5956f9d6d3",
+        "issuedTokenLaunch": "6d89da8748f17ef2cd9b32f5d3448d61337a7473e0b4c3f7bcbdf247a14cc960",
+        "license": "8b58a36c258a4c3ce7f02a2984340514d06c6401bfd9e9f0f8d346cfde2ac617",
+        "selectedBuildProfile": "c4feef50e97d470f601e54c28f2135700d12f87b7a77167c2f797a2283841b65",
+        "selectedNetworkIdentity": "fca896c9c1508183eb9f0ddb3f7704236dff3b0eec789d1c75a331393e0b924f",
+        "selectedRuntimeTemplate": "ffaf410ddb8f0124c7e1e83d2bb9340a8ecd6793965d11a8c7fc3b18ba2552ea",
+        "ceremonyPlanTemplate": "8136ca62648dec977578d3c2f3db87deb33f28c3463e6c85055b7982c899a2a6",
+        "ceremonyActivationPlanTemplate": "2e0ab4f0f042f51f45767a7c9ca1b07e649fc8c7bd3330474fe327f93463fc7f",
+        "releaseReadiness": "53d5386fa436b03ca7e1801b797e4b70333778b862edd6279a963d3d8b63642d",
+        "securityMetadata": "f62e6b1c1c833ff501653cfacf440bddbe05baaeafcdc623252bd7b3f8a5d457",
+        "canonicalIdl": "7ac84ca1ef41d68d3b8b947c428cf3f0f0b4db89dad1023411fc71d06054daa0",
+        "formalVerificationResults": "c034589e5d115d24db6546ac7ffafdce87dd2607cd7ece8bb1ca84f3cdbb0cb7",
+        "formalVerificationReadme": "d4a75341d4c286f0cff58978a3183536759934efd668bcf5c20da16e25457103"
+    },
+    "test_suites": {
+        "rust_workspace": true,
+        "typescript_unit": true,
+        "litesvm_e2e": true,
+        "cross_chain_local": true,
+        "generated_client": true,
+        "alignment": true,
+        "state_safety": true,
+        "fv_validity": true,
+        "fv_model_parity": true,
+        "fv_remediation_parity": true,
+        "fv_regeneration": true,
+        "fv_readiness": true
+    },
+    "ci": {
+        "provider": "local",
+        "run_id": "v1.0.0",
+        "run_attempt": "1",
+        "workflow_ref": "local-release/mainnet"
+    }
+}

@@ -1,0 +1,3225 @@
+{
+    "schema": "deployment-release-batch-report-data",
+    "schema_version": 1,
+    "batch_id": "DEP-00001",
+    "record_id": "DEP-00001",
+    "generated_at_utc": "2026-08-06T18:15:18.365Z",
+    "report_policy": {
+        "full_detail_max_bytes": 1000000,
+        "summary_max_bytes": 2000000,
+        "text_preview_max_bytes": 64000,
+        "full_detail_max_scalar_fields": 20000,
+        "summary_max_scalar_fields": 20000,
+        "full_detail_max_objects": 10000,
+        "summary_max_objects": 10000,
+        "full_detail_max_arrays": 10000,
+        "summary_max_arrays": 10000,
+        "full_detail_max_scalar_string_length": 32000,
+        "maximum_json_depth": 32,
+        "disclosure_policy": "typed-artifact-allowlist",
+        "sensitive_field_defense_in_depth": "reject",
+        "transaction_action_policy": "typed-schema-adapters-only"
+    },
+    "source_artifact_count": 77,
+    "omitted_optional_artifact_count": 0,
+    "full_detail_artifact_count": 27,
+    "summary_artifact_count": 15,
+    "hash_only_artifact_count": 35,
+    "transaction_count": 6,
+    "action_count": 6,
+    "receipt_count": 30,
+    "artifacts": [
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/ceremony-lookup-table-journal.json",
+            "source_path": ".mainnet/ceremony-lookup-table.json.journal.json",
+            "artifact_type": "ceremony-lookup-table-journal",
+            "stage": "inert-deployment",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "f96cdd6b5cda3e79db35cebd5e3627869bb74f50167080c06a076ee68b11ab28",
+            "size_bytes": 31960,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-28T02:18:04.634Z",
+            "scalar_field_count": 346,
+            "object_count": 38,
+            "array_count": 21,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "COMPLETE"
+                }
+            ],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/pmp-evidence.json",
+            "source_path": ".mainnet/pmp-evidence.json",
+            "artifact_type": "program-metadata-evidence",
+            "stage": "bootstrap",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "bf173fee1cd6ebd193fa82f2150b00be79a25926a336894526987fbdbf73cb94",
+            "size_bytes": 1360,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-28T02:27:48.675Z",
+            "scalar_field_count": 16,
+            "object_count": 3,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/bootstrap-evidence.json",
+            "source_path": ".mainnet/bootstrap-evidence.json",
+            "artifact_type": "bootstrap-evidence",
+            "stage": "bootstrap",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "2f0a2454806b122eef0760f0b456cf0c8f67dbb8636a197ad8c9020dcf25a278",
+            "size_bytes": 2983,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-28T02:27:54.706Z",
+            "scalar_field_count": 45,
+            "object_count": 7,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.asset_posture",
+                    "type": "string",
+                    "value": "REGISTERED_WIND_DOWN"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-preflight-evidence.json",
+            "source_path": ".mainnet/activation-preflight-evidence.json",
+            "artifact_type": "activation-preflight-evidence",
+            "stage": "activation",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "32201e2a761f1b5b3364256b560049a426991e422d26af4e76e79c1114fa0786",
+            "size_bytes": 31956,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-28T02:32:12.556Z",
+            "scalar_field_count": 380,
+            "object_count": 92,
+            "array_count": 70,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.current_authority_posture",
+                    "type": "string",
+                    "value": "SETUP_AUTHORITY_CONTROLS_ALL_CHANCERY_ROLES"
+                },
+                {
+                    "path": "$.monitoring_and_reconciliation_ready",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.network_writes_performed",
+                    "type": "boolean",
+                    "value": "false"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/assurance/release-readiness.json",
+            "source_path": "artifacts/release-readiness.json",
+            "artifact_type": "release-readiness",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "53d5386fa436b03ca7e1801b797e4b70333778b862edd6279a963d3d8b63642d",
+            "size_bytes": 8127,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-29T00:00:00.000Z",
+            "scalar_field_count": 46,
+            "object_count": 3,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.runtime_readiness",
+                    "type": "string",
+                    "value": "derived_from_checksum_verified_mainnet_evidence"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/audit/PROVENANCE.json",
+            "source_path": "audits/PROVENANCE.json",
+            "artifact_type": "audit-provenance",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "ff5d8188bbeabcbc8357e0ec8dfde79715499b528f9c0c9c4095bf8dce718999",
+            "size_bytes": 27013,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": "2026-07-30T16:56:18.928Z",
+            "scalar_field_count": 369,
+            "object_count": 118,
+            "array_count": 3,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/assurance/qed-readiness.json",
+            "source_path": "artifacts/qed-readiness.json",
+            "artifact_type": "formal-readiness-receipt",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "0162e2f9bdb6217b9de030c4e79f3e5442c461ba6d6d85b037a735cd0d1d6232",
+            "size_bytes": 9145,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:11:46.782Z",
+            "scalar_field_count": 180,
+            "object_count": 6,
+            "array_count": 8,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.raw_exit_status",
+                    "type": "number",
+                    "value": "2"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/assurance/formal-verification-evidence.json",
+            "source_path": "artifacts/formal-verification-evidence.json",
+            "artifact_type": "formal-verification-evidence",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "718cc7fdb042b59867b8e9cf6eefad12ff18dac4ec4d6a7f56704aa9efb61a83",
+            "size_bytes": 13820,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "2",
+            "timestamp": "2026-07-30T17:11:46.887Z",
+            "scalar_field_count": 202,
+            "object_count": 15,
+            "array_count": 2,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/release-test-receipt.json",
+            "source_path": "artifacts/release-test-receipt.json",
+            "artifact_type": "release-test-receipt",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "f81d5a87d7dc28eb5ec511796a9c49f036bc225c98edef8ca03ff1afb3fa9eef",
+            "size_bytes": 10107,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:12:11.439Z",
+            "scalar_field_count": 190,
+            "object_count": 31,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/release-evidence.json",
+            "source_path": "artifacts/release-evidence.json",
+            "artifact_type": "release-evidence",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "766e5d37025fa40b15869773e7716a90223b00b3732ca758827bb25a70ebb199",
+            "size_bytes": 3937,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:12:22.620Z",
+            "scalar_field_count": 57,
+            "object_count": 7,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/preflight-evidence.json",
+            "source_path": ".mainnet/preflight-evidence.json",
+            "artifact_type": "mainnet-preflight-evidence",
+            "stage": "preflight",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "77d73dd5be79b0ae8683f0e0c2243b3fb2ee8b412f06c3369ad9671f3c040ae6",
+            "size_bytes": 8666,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": "2026-07-30T17:20:02.639Z",
+            "scalar_field_count": 122,
+            "object_count": 24,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.collateral_inventory_verified",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.network_writes_performed",
+                    "type": "boolean",
+                    "value": "false"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/pmp-inert-deployment-evidence.json",
+            "source_path": ".mainnet/pmp-inert-deployment-evidence.json",
+            "artifact_type": "inert-program-metadata-evidence",
+            "stage": "inert-deployment",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "7a5d8ed930f86cfa5348def43f303ccde4fbef8bad1d06f0d9e6fcdf4874dc66",
+            "size_bytes": 1322,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:23:41.750Z",
+            "scalar_field_count": 16,
+            "object_count": 3,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/inert-binary-deployment-evidence.json",
+            "source_path": ".mainnet/inert-binary-deployment-evidence.json",
+            "artifact_type": "inert-binary-deployment-evidence",
+            "stage": "inert-deployment",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "68a0ca969f2228582437f281b9d1073a9be989ab7a47f0b6538c1c0bb7bc78c0",
+            "size_bytes": 1717,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:23:51.338Z",
+            "scalar_field_count": 23,
+            "object_count": 1,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-preparation-evidence.json",
+            "source_path": ".mainnet/activation-preparation-evidence.json",
+            "artifact_type": "activation-preparation-evidence",
+            "stage": "activation",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "0adb71e4ab158014a4eb0544a82f10cb5a304453f1d9a0c68208a2280d7ed5d1",
+            "size_bytes": 4168,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:59:14.357Z",
+            "scalar_field_count": 55,
+            "object_count": 9,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 3,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "POLICIES_AND_ACTIVATION_CHANGES_APPLIED"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-transaction-journal.json",
+            "source_path": ".mainnet/canary-transaction-journal.json",
+            "artifact_type": "canary-transaction-journal",
+            "stage": "canary",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "52a03ada2bfab05068496979b487c34bcd639bef685c12f17eecc9abfc43c276",
+            "size_bytes": 22942,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "4",
+            "timestamp": "2026-07-30T18:07:31.003Z",
+            "scalar_field_count": 336,
+            "object_count": 36,
+            "array_count": 29,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "COMPLETE"
+                }
+            ],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-execution-evidence.json",
+            "source_path": ".mainnet/canary-execution-evidence.json",
+            "artifact_type": "canary-execution-evidence",
+            "stage": "canary",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "45e6d52185bbf62b70e7e9864304a48baa4b905283e4a8b1e21229603a822c49",
+            "size_bytes": 16368,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": "2026-07-30T18:07:34.006Z",
+            "scalar_field_count": 265,
+            "object_count": 23,
+            "array_count": 18,
+            "transaction_count": 2,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.performed",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.reconciliation",
+                    "type": "string",
+                    "value": "CHAIN_DERIVED_EXACT_ROUND_TRIP_VERIFIED"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-independent-verification-evidence.json",
+            "source_path": ".mainnet/canary-independent-verification-evidence.json",
+            "artifact_type": "canary-independent-verification-evidence",
+            "stage": "canary",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "2df826f575d321f809d4becfb3f75391faecd40c9a66642861136abd5ca546dc",
+            "size_bytes": 16368,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": "2026-07-30T18:16:29.998Z",
+            "scalar_field_count": 265,
+            "object_count": 23,
+            "array_count": 18,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.performed",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.reconciliation",
+                    "type": "string",
+                    "value": "CHAIN_DERIVED_EXACT_ROUND_TRIP_VERIFIED"
+                }
+            ],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/mainnet-activation-evidence.json",
+            "source_path": ".mainnet/mainnet-activation-evidence.json",
+            "artifact_type": "activation-verification-evidence",
+            "stage": "activation",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "617f22971656047da3d3d974d79b511966e24f6257895ccc6c89e346f88a8a1f",
+            "size_bytes": 6248,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T18:16:36.313Z",
+            "scalar_field_count": 78,
+            "object_count": 17,
+            "array_count": 3,
+            "transaction_count": 2,
+            "action_count": 3,
+            "outcomes": [
+                {
+                    "path": "$.current_authority_posture",
+                    "type": "string",
+                    "value": "SETUP_AUTHORITY_CONTROLS_ALL_CHANCERY_ROLES"
+                },
+                {
+                    "path": "$.monitoring_and_reconciliation_ready",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.reserve_outflow_posture",
+                    "type": "string",
+                    "value": "DISABLED_CANARY"
+                },
+                {
+                    "path": "$.asset_posture",
+                    "type": "string",
+                    "value": "CANARY_ACTIVE"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/authority-ceremony-progress.json",
+            "source_path": ".mainnet/authority-ceremony-progress.json",
+            "artifact_type": "authority-ceremony-progress",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "315f6d675b6b1b10639c7cfd132fe269f45f0a276163439e64b09c63d7479a91",
+            "size_bytes": 1530,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-08-06T14:03:34.876Z",
+            "scalar_field_count": 20,
+            "object_count": 2,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "NON_GOVERNANCE_FINAL_GOVERNANCE_PENDING"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/authority-ceremony.json",
+            "source_path": ".mainnet/authority-ceremony.json",
+            "artifact_type": "authority-ceremony-evidence",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "3d5b40b43cfef9415446fc9e28d5106f57a769aeecedfa1b400b061a578e7cbb",
+            "size_bytes": 3895,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": "2026-08-06T14:10:53.446Z",
+            "scalar_field_count": 48,
+            "object_count": 6,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/pmp-final-evidence.json",
+            "source_path": ".mainnet/pmp-final-evidence.json",
+            "artifact_type": "final-program-metadata-evidence",
+            "stage": "final-verification",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "90b36b28c5049cb433cf972f26915a0a31aac233100f783eae43f921f196db9e",
+            "size_bytes": 1339,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-08-06T18:13:10.149Z",
+            "scalar_field_count": 16,
+            "object_count": 3,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/final-deployment-evidence.json",
+            "source_path": ".mainnet/final-deployment-evidence.json",
+            "artifact_type": "final-deployment-evidence",
+            "stage": "final-verification",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "6fcccd19da2d763375152401f8b4d817558d567be3d64d64fc2448bfbe31891d",
+            "size_bytes": 6237,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "2",
+            "timestamp": "2026-08-06T18:15:07.658Z",
+            "scalar_field_count": 77,
+            "object_count": 8,
+            "array_count": 0,
+            "transaction_count": 1,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.reserve_outflow_posture",
+                    "type": "string",
+                    "value": "DISABLED_CANARY"
+                },
+                {
+                    "path": "$.asset_posture",
+                    "type": "string",
+                    "value": "CANARY_ACTIVE"
+                },
+                {
+                    "path": "$.production_runtime_readiness",
+                    "type": "string",
+                    "value": "EVIDENCED"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-approval.json",
+            "source_path": ".mainnet/activation-approval.json",
+            "artifact_type": "activation-gate-approval",
+            "stage": "activation",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "9c21bbd0f1b493d461c4f16cc965931e99d22bed241a7c9edbde5b4876d5c0dc",
+            "size_bytes": 2209,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 32,
+            "object_count": 12,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "ACTIVATION"
+                },
+                {
+                    "path": "$.approved",
+                    "type": "boolean",
+                    "value": "true"
+                }
+            ],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-approval.sha256",
+            "source_path": ".mainnet/activation-approval.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "activation",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "5318adf5c0b9f72b2d3c08cfea476fdbf326fd3c7847bbbc6be037f3fcbc6fbd",
+            "size_bytes": 100,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-preflight-evidence.sha256",
+            "source_path": ".mainnet/activation-preflight-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "activation",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "a879c0dd54794a27d3ad26f1e275a0c09eb39f279ead1c0f2f072d4daeab1d63",
+            "size_bytes": 110,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-preparation-evidence.sha256",
+            "source_path": ".mainnet/activation-preparation-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "activation",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "fd8c17b7ed2354a49f31bfa6de522b06335aa92d0bfee76728ee58085b439aa0",
+            "size_bytes": 112,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/mainnet-activation-evidence.sha256",
+            "source_path": ".mainnet/mainnet-activation-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "activation",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "722778e0f19f19215d818511fa2739a0e3d85658b9ecfeead4750d05221d3a4b",
+            "size_bytes": 108,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/assurance/formal-verification-evidence.sha256",
+            "source_path": "artifacts/formal-verification-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "assurance",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "05ad8e5dabb697b28a705070690c45d34703d605bcaa57deb1d78247970c4c59",
+            "size_bytes": 110,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/assurance/generated-artifacts.sha256.json",
+            "source_path": "artifacts/generated-artifacts.sha256.json",
+            "artifact_type": "generated-artifact-digests",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "4a581d887dbe2e64357fc0946c77c9e6ddf21ca15dbd775ccad55a5956f9d6d3",
+            "size_bytes": 37734,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 410,
+            "object_count": 205,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/assurance/qed-readiness.sha256",
+            "source_path": "artifacts/qed-readiness.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "assurance",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "63d8a35569803a4b46e626ca46b94bad1b910e1f2538ba1b749eb713c4032c5e",
+            "size_bytes": 95,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/audit/MANIFEST.sha256",
+            "source_path": "audits/MANIFEST.sha256",
+            "artifact_type": "audit-manifest",
+            "stage": "assurance",
+            "media_type": "text/plain",
+            "report_detail": "summary",
+            "sha256": "4b2b9ff300856ee311b365d7f33ca1c7f2125ed012f360218f3194ff044acd76",
+            "size_bytes": 1891,
+            "content_kind": "text",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/audit/REMEDIATION_LEDGER.json",
+            "source_path": "audits/REMEDIATION_LEDGER.json",
+            "artifact_type": "audit-remediation-ledger",
+            "stage": "assurance",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "eb9a4977e2cf2f12f45e658a13281cc0f7b22b92c1ed2acb3ee1448eefedc21c",
+            "size_bytes": 84450,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 1414,
+            "object_count": 151,
+            "array_count": 149,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/authority-ceremony-progress.sha256",
+            "source_path": ".mainnet/authority-ceremony-progress.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "23284993baf311e1d854ce0438945e1ee20d5bbeb2d9fbf8921e90fa209da0f2",
+            "size_bytes": 108,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/authority-ceremony.sha256",
+            "source_path": ".mainnet/authority-ceremony.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "268a1cef7216e43516a44b7134a25ed41af5acea0212743dcd9eade4223e21eb",
+            "size_bytes": 99,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/authority-handoff-approval.json",
+            "source_path": ".mainnet/authority-handoff-approval.json",
+            "artifact_type": "authority-handoff-approval",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "140308f4620df2c7656302478ad1d9c27da63d7a7e69885e12dcc93638e73337",
+            "size_bytes": 1923,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 24,
+            "object_count": 2,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.approved",
+                    "type": "boolean",
+                    "value": "true"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/authority-handoff-approval.sha256",
+            "source_path": ".mainnet/authority-handoff-approval.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "68223cc537bb433f2d911e40cc3ae899b79deb2c3cae7940d07c5c9be54faeb9",
+            "size_bytes": 107,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/program-upgrade-authority-control-proof.json",
+            "source_path": ".mainnet/program-upgrade-authority-control-proof.json",
+            "artifact_type": "programdata-control-proof",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "2922f55a121128c5709fd1ccc1bc2a07dd90a0b5b1d41264ca836627d5af0012",
+            "size_bytes": 1837,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "2",
+            "timestamp": null,
+            "scalar_field_count": 27,
+            "object_count": 1,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/program-upgrade-authority-control-proof.sha256",
+            "source_path": ".mainnet/program-upgrade-authority-control-proof.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "157d0d9fc776829f68b621cc49c937f67ebf12a5017207d729cf6b54c09e68cf",
+            "size_bytes": 120,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/program-upgrade-authority.json",
+            "source_path": ".mainnet/program-upgrade-authority.json",
+            "artifact_type": "programdata-authority-evidence",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "ea43737e2892c3b82d4762d5e651bedc49a563db4fd8ffc3d36942202cfbf517",
+            "size_bytes": 3637,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": null,
+            "scalar_field_count": 48,
+            "object_count": 1,
+            "array_count": 0,
+            "transaction_count": 1,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/program-upgrade-authority.sha256",
+            "source_path": ".mainnet/program-upgrade-authority.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "c48c590e7e5e8df3773bac5517d739ef6c6a7c0cf868474473b4af35f3ad3e8c",
+            "size_bytes": 106,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/programdata-handoff-approval.json",
+            "source_path": ".mainnet/programdata-handoff-approval.json",
+            "artifact_type": "programdata-handoff-approval",
+            "stage": "authority-handoff",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "f3525a890bc71ee0d1cc81647f4287ea920df95a57dd1db19bb7b7ea29d837fd",
+            "size_bytes": 4214,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 58,
+            "object_count": 25,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "PROGRAMDATA_HANDOFF"
+                },
+                {
+                    "path": "$.approved",
+                    "type": "boolean",
+                    "value": "true"
+                }
+            ],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/programdata-handoff-approval.sha256",
+            "source_path": ".mainnet/programdata-handoff-approval.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "authority-handoff",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "865c5495c9afe032ebb68b8e0fbbbf3ca1527cf79b8a080aff87d7b397c6eb76",
+            "size_bytes": 109,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/deployment-batch-plan.sha256",
+            "source_path": ".mainnet/deployment-batch-plan.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "batch-plan",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "0f37ef31d6aefb1fcdf92fa35c26fdefda7780de64ca33cc1f1aee107730e468",
+            "size_bytes": 102,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/bootstrap-evidence.sha256",
+            "source_path": ".mainnet/bootstrap-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "bootstrap",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "5a6119724ef5316ac34720317aa4baad433c019a6a588c71e8d5979b450cf93c",
+            "size_bytes": 99,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/pmp-evidence.sha256",
+            "source_path": ".mainnet/pmp-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "bootstrap",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "293a3f9bc382bb6d7154a3b47ee0211c366e796855bec1fb6ed7260aedcb11a7",
+            "size_bytes": 93,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-approval.json",
+            "source_path": ".mainnet/canary-approval.json",
+            "artifact_type": "canary-gate-approval",
+            "stage": "canary",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "8a181a40b2ee136ce1fc6459e61f07bd15b798f3c9b8aa30d9ebcf8772aa1fd9",
+            "size_bytes": 1905,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 28,
+            "object_count": 10,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "CANARY"
+                },
+                {
+                    "path": "$.approved",
+                    "type": "boolean",
+                    "value": "true"
+                }
+            ],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-approval.sha256",
+            "source_path": ".mainnet/canary-approval.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "canary",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "18ec5a44096726b0affa7263199f16535117131ef9bc0461e9ce81ab1b7afdf6",
+            "size_bytes": 96,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-execution-evidence.sha256",
+            "source_path": ".mainnet/canary-execution-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "canary",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "0879a96d3f740c660d4483050ed641c20fc409d99f56a2c1ae95f577a0a0f5b2",
+            "size_bytes": 106,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-independent-verification-evidence.sha256",
+            "source_path": ".mainnet/canary-independent-verification-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "canary",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "fd5d7eccde3a36839d85f9451682f95dab299d6579b02e1ac351f1059aa9b049",
+            "size_bytes": 121,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-transaction-journal.sha256",
+            "source_path": ".mainnet/canary-transaction-journal.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "canary",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "79ba599702eb820183ea63cbdd2bfd1fe678765fbeba75edb9878b4eb0d898e5",
+            "size_bytes": 107,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-plan.json",
+            "source_path": ".mainnet/activation-plan.json",
+            "artifact_type": "mainnet-activation-plan",
+            "stage": "deployment-plan",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "0aa1aba5a47411046572afbce203afc1cadec6ee63129a3b447bd993756b68f0",
+            "size_bytes": 5919,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "2",
+            "timestamp": null,
+            "scalar_field_count": 97,
+            "object_count": 17,
+            "array_count": 6,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-plan.sha256",
+            "source_path": ".mainnet/activation-plan.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "deployment-plan",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "61f12157a2a183a70cc66f6728abccc248a927cf3df587eeaf46b5b9390034ca",
+            "size_bytes": 96,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/inert-binary-deployment-approval.json",
+            "source_path": ".mainnet/inert-binary-deployment-approval.json",
+            "artifact_type": "inert-binary-deployment-approval",
+            "stage": "deployment-plan",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "b9e81a8d0bc93e2f5af9b4c83cbc7779cabc988c1f068eaab2685cd3770e83a3",
+            "size_bytes": 5651,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 80,
+            "object_count": 36,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "INERT_BINARY_DEPLOYMENT"
+                },
+                {
+                    "path": "$.approved",
+                    "type": "boolean",
+                    "value": "true"
+                }
+            ],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/inert-binary-deployment-approval.sha256",
+            "source_path": ".mainnet/inert-binary-deployment-approval.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "deployment-plan",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "89e460320b05ccab6f57979cd6b8bd79ab347ee268e6f691737293d89bb7286a",
+            "size_bytes": 113,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/bootstrap-plan.json",
+            "source_path": ".mainnet/plan.json",
+            "artifact_type": "mainnet-bootstrap-plan",
+            "stage": "deployment-plan",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "cbed1f6326439d520c90e12324febd654be587d200a0ce77a78d170057f80261",
+            "size_bytes": 14083,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": null,
+            "scalar_field_count": 191,
+            "object_count": 66,
+            "array_count": 10,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/bootstrap-plan.sha256",
+            "source_path": ".mainnet/plan.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "deployment-plan",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "7b88941f70c2630d906ae33aa5d4ae10ca5ab1597db2389270f4383dc3185a0a",
+            "size_bytes": 85,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/chancery-deployment.json",
+            "source_path": ".mainnet/chancery-deployment.json",
+            "artifact_type": "deployment-manifest",
+            "stage": "final-verification",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "4c6b8b2d1f7c5c6639deedaa4a9fdf2beb7ea240707b9521575ceeb2702f6b84",
+            "size_bytes": 3176,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 49,
+            "object_count": 9,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.phase",
+                    "type": "string",
+                    "value": "deployed"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/final-deployment-evidence.sha256",
+            "source_path": ".mainnet/final-deployment-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "final-verification",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "60430ee724c14ff4b174bca4d283e138ac1124e817994b4b56f2becb703dbafb",
+            "size_bytes": 106,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/multisig-finalization-evidence.json",
+            "source_path": ".mainnet/multisig-finalization-evidence.json",
+            "artifact_type": "multisig-finalization-evidence",
+            "stage": "final-verification",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "105f121b31c7ae5c1e4284611689dfb7d5e1e44ebaa3b3cb24e2f79417314558",
+            "size_bytes": 3125,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 64,
+            "object_count": 8,
+            "array_count": 1,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/multisig-finalization-evidence.sha256",
+            "source_path": ".mainnet/multisig-finalization-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "final-verification",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "679ad72282f428c4723e9ad5993867e2bea21bafcba8c8ecc30a3b9e0bf62295",
+            "size_bytes": 111,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/pmp-final-evidence.sha256",
+            "source_path": ".mainnet/pmp-final-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "final-verification",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "76753ef4b8261052bf005efc52b7252e109467dd04451d38cd1c2c664df37f89",
+            "size_bytes": 99,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/ceremony-lookup-table.json",
+            "source_path": ".mainnet/ceremony-lookup-table.json",
+            "artifact_type": "ceremony-lookup-table-manifest",
+            "stage": "inert-deployment",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "bcc9edd8fa3323b685a1b9acbc6ba5b6e36db9418497c7769a07dfdfb69ede48",
+            "size_bytes": 7067,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "2",
+            "timestamp": null,
+            "scalar_field_count": 113,
+            "object_count": 7,
+            "array_count": 2,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/ceremony-lookup-table-journal.sha256",
+            "source_path": ".mainnet/ceremony-lookup-table.json.journal.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "inert-deployment",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "820a7061ae26cb064293eb50a7ebcca43aeb509b5b0c46e56f8b87888d6adec3",
+            "size_bytes": 115,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/ceremony-lookup-table.sha256",
+            "source_path": ".mainnet/ceremony-lookup-table.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "inert-deployment",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "bb0ab67f6f8d671fa6d45ba5873ecd2a2e141ce660203db890d54cc5c3ceb48a",
+            "size_bytes": 102,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/inert-binary-deployment-evidence.sha256",
+            "source_path": ".mainnet/inert-binary-deployment-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "inert-deployment",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "6d195388c2b50b5959ce98365fda3a94499fecb5c151dffe10676471cbd6ede7",
+            "size_bytes": 113,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/pmp-inert-deployment-evidence.sha256",
+            "source_path": ".mainnet/pmp-inert-deployment-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "inert-deployment",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "0034b6478cf92f7ca8fa254594f370af2193fbd1e6e527b4d1d19294991999f8",
+            "size_bytes": 110,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/deployment-batch-preparation.json",
+            "source_path": ".mainnet/deployment-batch-preparation.json",
+            "artifact_type": "deployment-batch-preparation",
+            "stage": "preflight",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "d8bfcd5df9ef92779199f19b019b770b1a427651abf1cf7e8cbed46ece531121",
+            "size_bytes": 1259,
+            "content_kind": "json",
+            "schema_name": "deployment-release-batch-preparation",
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 21,
+            "object_count": 1,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [
+                {
+                    "path": "$.network_writes_performed",
+                    "type": "boolean",
+                    "value": "false"
+                }
+            ],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/deployment-batch-preparation.sha256",
+            "source_path": ".mainnet/deployment-batch-preparation.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "preflight",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "ed7ce09a928b7ba433a526f1cbe9fb265437743c5f54371925bb89dfdea5b1ee",
+            "size_bytes": 109,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/preflight-evidence.sha256",
+            "source_path": ".mainnet/preflight-evidence.json.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "preflight",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "c43352d7134472a5125a79e9cad39c45ba2f6bc45531c89e6a92abebb708dc5a",
+            "size_bytes": 99,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/source-provenance.json",
+            "source_path": ".release/source-provenance.json",
+            "artifact_type": "source-provenance",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "ec54c70bc0ebf2dc663111552d8f32684b9d1932a1b75aa10c7f4471cba07f24",
+            "size_bytes": 279,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 7,
+            "object_count": 2,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/release-artifact-attestation.json",
+            "source_path": "artifacts/release-artifact-attestation.json",
+            "artifact_type": "release-artifact-attestation",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "hash_only",
+            "sha256": "7dde0a0212f226cf172e199fdf45f52008b7469cdde488cea5164e2ebb404b2d",
+            "size_bytes": 4930,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The file is inventoried by path, media type, size, and SHA-256; its contents are not decoded under the reviewed hash-only policy."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/release-artifact-attestation.sha256",
+            "source_path": "artifacts/release-artifact-attestation.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "release",
+            "media_type": "text/plain",
+            "report_detail": "full",
+            "sha256": "602d84bbe492c9fe3aa0e869886e45cba6403303e7a6cee73a9c726ed6bb42de",
+            "size_bytes": 110,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/release-evidence.sha256",
+            "source_path": "artifacts/release-evidence.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "release",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "dd09672b16e6694be98a868a22beed96a6a7ad0668e5779944a2ccf08b1a643a",
+            "size_bytes": 98,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/release-test-receipt.sha256",
+            "source_path": "artifacts/release-test-receipt.sha256",
+            "artifact_type": "checksum-sidecar",
+            "stage": "release",
+            "media_type": "text/plain",
+            "report_detail": "hash_only",
+            "sha256": "9400723ae77884652bcfa7b7195101c9c477b484a6ad34bc8a85fb6b189ae9fb",
+            "size_bytes": 102,
+            "content_kind": "checksum",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The already-validated checksum target and expected digest are reproduced; the sidecar bytes remain hash-bound."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/sbf-artifact.json",
+            "source_path": "artifacts/sbf-artifact.json",
+            "artifact_type": "sbf-artifact-manifest",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "full",
+            "sha256": "2cc52d366f9bf8ea3ab13d9785fb30d4ef96663e10da960a8c95d500b422a1ae",
+            "size_bytes": 742,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "scalar_field_count": 13,
+            "object_count": 1,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "All structured scalar fields are reproduced because the checksum-bound deployment batch plan marks this JSON artifact for full public disclosure."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/interface/idl.json",
+            "source_path": "programs/chancery/idl/idl.json",
+            "artifact_type": "canonical-program-idl",
+            "stage": "release",
+            "media_type": "application/json",
+            "report_detail": "summary",
+            "sha256": "7ac84ca1ef41d68d3b8b947c428cf3f0f0b4db89dad1023411fc71d06054daa0",
+            "size_bytes": 683698,
+            "content_kind": "json",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 9998,
+            "object_count": 3987,
+            "array_count": 1524,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "A bounded structural summary is reproduced. Transactions and actions appear only when a typed artifact adapter validates them; exact bytes remain hash-bound in the batch."
+        },
+        {
+            "archive_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/chancery.so",
+            "source_path": "target/deploy/chancery.so",
+            "artifact_type": "solana-sbf-elf",
+            "stage": "release",
+            "media_type": "application/x-elf",
+            "report_detail": "hash_only",
+            "sha256": "74ab2723e0f02c5e23fa9a4f201f5f3e6db53874392a1212d7449c332193191f",
+            "size_bytes": 1029064,
+            "content_kind": "binary",
+            "schema_name": null,
+            "schema_version": null,
+            "timestamp": null,
+            "scalar_field_count": 0,
+            "object_count": 0,
+            "array_count": 0,
+            "transaction_count": 0,
+            "action_count": 0,
+            "outcomes": [],
+            "reporting_note": "The file is inventoried by path, media type, size, and SHA-256; its contents are not decoded under the reviewed hash-only policy."
+        }
+    ],
+    "transactions": [
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-execution-evidence.json",
+            "json_path": "$.mint_transaction",
+            "label": "Canary mint",
+            "signature": "2XB81vGomMF1FPkwoZtghkJ6KtAVWPpKsX1GnR7LSctw1P7Mpf2aZXaCUf3uKodDaiD2ATNoFMAreXBBnCK7vhKe",
+            "slot": "436200007",
+            "block_time": "2026-07-30T18:07:34.006Z",
+            "status": null,
+            "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+            "details": [
+                {
+                    "path": "$.mint_transaction.wire_sha256",
+                    "type": "string",
+                    "value": "8f144636dd9d528c7a0725fef3fbeb1b52535bd72bb2b43119787838c2c5d363"
+                },
+                {
+                    "path": "$.mint_transaction.message_sha256",
+                    "type": "string",
+                    "value": "3ed60dfd7ad676ff18b9766bce4ad7780d2312c237d41f8d29f975897be26ce9"
+                },
+                {
+                    "path": "$.mint_transaction.wire_length",
+                    "type": "number",
+                    "value": "461"
+                }
+            ]
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-execution-evidence.json",
+            "json_path": "$.redeem_transaction",
+            "label": "Canary redeem",
+            "signature": "3PFQEEmosQKgEpYYP393riPFjQSp2A786yfdfQbHSBWMLRrCHeH5pDNRUhn2KkUrnnMDS6HD295XcDiG8nxd4Dsk",
+            "slot": "436200007",
+            "block_time": "2026-07-30T18:07:34.006Z",
+            "status": null,
+            "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+            "details": [
+                {
+                    "path": "$.redeem_transaction.wire_sha256",
+                    "type": "string",
+                    "value": "43f67012b6100f563a00ff1e164a47b703ace2691618a3733ac35d85c4d71348"
+                },
+                {
+                    "path": "$.redeem_transaction.message_sha256",
+                    "type": "string",
+                    "value": "c846d7178ba73b532572d1329a5da3c2ada1e57305f6becc460debd87f7c8e6f"
+                },
+                {
+                    "path": "$.redeem_transaction.wire_length",
+                    "type": "number",
+                    "value": "461"
+                }
+            ]
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/mainnet-activation-evidence.json",
+            "json_path": "$",
+            "label": "Verified canary mint",
+            "signature": "2XB81vGomMF1FPkwoZtghkJ6KtAVWPpKsX1GnR7LSctw1P7Mpf2aZXaCUf3uKodDaiD2ATNoFMAreXBBnCK7vhKe",
+            "slot": "436201295",
+            "block_time": "2026-07-30T18:16:36.313Z",
+            "status": null,
+            "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+            "details": [
+                {
+                    "path": "$.schema_version",
+                    "type": "number",
+                    "value": "1"
+                },
+                {
+                    "path": "$.verified_at",
+                    "type": "string",
+                    "value": "2026-07-30T18:16:36.313Z"
+                },
+                {
+                    "path": "$.verified_at_slot",
+                    "type": "string",
+                    "value": "436201295"
+                },
+                {
+                    "path": "$.program_id",
+                    "type": "string",
+                    "value": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz"
+                },
+                {
+                    "path": "$.activation_plan_sha256",
+                    "type": "string",
+                    "value": "88f1c9101f6b062be719dbe4342b9272aae60d7643d49a372c4765cc130306d4"
+                },
+                {
+                    "path": "$.activation_plan_file_sha256",
+                    "type": "string",
+                    "value": "0aa1aba5a47411046572afbce203afc1cadec6ee63129a3b447bd993756b68f0"
+                },
+                {
+                    "path": "$.bootstrap_evidence_sha256",
+                    "type": "string",
+                    "value": "2f0a2454806b122eef0760f0b456cf0c8f67dbb8636a197ad8c9020dcf25a278"
+                },
+                {
+                    "path": "$.activation_preflight_evidence_sha256",
+                    "type": "string",
+                    "value": "32201e2a761f1b5b3364256b560049a426991e422d26af4e76e79c1114fa0786"
+                },
+                {
+                    "path": "$.activation_preparation_evidence_sha256",
+                    "type": "string",
+                    "value": "0adb71e4ab158014a4eb0544a82f10cb5a304453f1d9a0c68208a2280d7ed5d1"
+                },
+                {
+                    "path": "$.activation_approval_sha256",
+                    "type": "string",
+                    "value": "aef490a778f824fb39d89a5b672d40705deb002aa2b98a503fbd242363e9c62e"
+                },
+                {
+                    "path": "$.activation_approval_file_sha256",
+                    "type": "string",
+                    "value": "9c21bbd0f1b493d461c4f16cc965931e99d22bed241a7c9edbde5b4876d5c0dc"
+                },
+                {
+                    "path": "$.canary_approval_sha256",
+                    "type": "string",
+                    "value": "13d5151fb9b5b70b43ccc9f5cee5791e3a2f8047719a17dd53406ecb5a554046"
+                },
+                {
+                    "path": "$.canary_approval_file_sha256",
+                    "type": "string",
+                    "value": "8a181a40b2ee136ce1fc6459e61f07bd15b798f3c9b8aa30d9ebcf8772aa1fd9"
+                },
+                {
+                    "path": "$.setup_authority",
+                    "type": "string",
+                    "value": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d"
+                },
+                {
+                    "path": "$.current_authority_posture",
+                    "type": "string",
+                    "value": "SETUP_AUTHORITY_CONTROLS_ALL_CHANCERY_ROLES"
+                },
+                {
+                    "path": "$.current_program_upgrade_authority",
+                    "type": "string",
+                    "value": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d"
+                },
+                {
+                    "path": "$.monitoring_and_reconciliation_ready",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.issued_token_ready_for_settlement",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.max_extension_observation_age_slots",
+                    "type": "string",
+                    "value": "0"
+                },
+                {
+                    "path": "$.global_pause",
+                    "type": "string",
+                    "value": "CLEAR"
+                },
+                {
+                    "path": "$.cross_chain",
+                    "type": "string",
+                    "value": "DISABLED"
+                },
+                {
+                    "path": "$.canary_active_collateral_assets",
+                    "type": "number",
+                    "value": "1"
+                },
+                {
+                    "path": "$.reserve_outflow_posture",
+                    "type": "string",
+                    "value": "DISABLED_CANARY"
+                },
+                {
+                    "path": "$.asset_posture",
+                    "type": "string",
+                    "value": "CANARY_ACTIVE"
+                }
+            ]
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/mainnet-activation-evidence.json",
+            "json_path": "$",
+            "label": "Verified canary redeem",
+            "signature": "3PFQEEmosQKgEpYYP393riPFjQSp2A786yfdfQbHSBWMLRrCHeH5pDNRUhn2KkUrnnMDS6HD295XcDiG8nxd4Dsk",
+            "slot": "436201295",
+            "block_time": "2026-07-30T18:16:36.313Z",
+            "status": null,
+            "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+            "details": [
+                {
+                    "path": "$.schema_version",
+                    "type": "number",
+                    "value": "1"
+                },
+                {
+                    "path": "$.verified_at",
+                    "type": "string",
+                    "value": "2026-07-30T18:16:36.313Z"
+                },
+                {
+                    "path": "$.verified_at_slot",
+                    "type": "string",
+                    "value": "436201295"
+                },
+                {
+                    "path": "$.program_id",
+                    "type": "string",
+                    "value": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz"
+                },
+                {
+                    "path": "$.activation_plan_sha256",
+                    "type": "string",
+                    "value": "88f1c9101f6b062be719dbe4342b9272aae60d7643d49a372c4765cc130306d4"
+                },
+                {
+                    "path": "$.activation_plan_file_sha256",
+                    "type": "string",
+                    "value": "0aa1aba5a47411046572afbce203afc1cadec6ee63129a3b447bd993756b68f0"
+                },
+                {
+                    "path": "$.bootstrap_evidence_sha256",
+                    "type": "string",
+                    "value": "2f0a2454806b122eef0760f0b456cf0c8f67dbb8636a197ad8c9020dcf25a278"
+                },
+                {
+                    "path": "$.activation_preflight_evidence_sha256",
+                    "type": "string",
+                    "value": "32201e2a761f1b5b3364256b560049a426991e422d26af4e76e79c1114fa0786"
+                },
+                {
+                    "path": "$.activation_preparation_evidence_sha256",
+                    "type": "string",
+                    "value": "0adb71e4ab158014a4eb0544a82f10cb5a304453f1d9a0c68208a2280d7ed5d1"
+                },
+                {
+                    "path": "$.activation_approval_sha256",
+                    "type": "string",
+                    "value": "aef490a778f824fb39d89a5b672d40705deb002aa2b98a503fbd242363e9c62e"
+                },
+                {
+                    "path": "$.activation_approval_file_sha256",
+                    "type": "string",
+                    "value": "9c21bbd0f1b493d461c4f16cc965931e99d22bed241a7c9edbde5b4876d5c0dc"
+                },
+                {
+                    "path": "$.canary_approval_sha256",
+                    "type": "string",
+                    "value": "13d5151fb9b5b70b43ccc9f5cee5791e3a2f8047719a17dd53406ecb5a554046"
+                },
+                {
+                    "path": "$.canary_approval_file_sha256",
+                    "type": "string",
+                    "value": "8a181a40b2ee136ce1fc6459e61f07bd15b798f3c9b8aa30d9ebcf8772aa1fd9"
+                },
+                {
+                    "path": "$.setup_authority",
+                    "type": "string",
+                    "value": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d"
+                },
+                {
+                    "path": "$.current_authority_posture",
+                    "type": "string",
+                    "value": "SETUP_AUTHORITY_CONTROLS_ALL_CHANCERY_ROLES"
+                },
+                {
+                    "path": "$.current_program_upgrade_authority",
+                    "type": "string",
+                    "value": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d"
+                },
+                {
+                    "path": "$.monitoring_and_reconciliation_ready",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.issued_token_ready_for_settlement",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.max_extension_observation_age_slots",
+                    "type": "string",
+                    "value": "0"
+                },
+                {
+                    "path": "$.global_pause",
+                    "type": "string",
+                    "value": "CLEAR"
+                },
+                {
+                    "path": "$.cross_chain",
+                    "type": "string",
+                    "value": "DISABLED"
+                },
+                {
+                    "path": "$.canary_active_collateral_assets",
+                    "type": "number",
+                    "value": "1"
+                },
+                {
+                    "path": "$.reserve_outflow_posture",
+                    "type": "string",
+                    "value": "DISABLED_CANARY"
+                },
+                {
+                    "path": "$.asset_posture",
+                    "type": "string",
+                    "value": "CANARY_ACTIVE"
+                }
+            ]
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/program-upgrade-authority.json",
+            "json_path": "$",
+            "label": "ProgramData authority transfer",
+            "signature": "2dZLs9TxoioKrBeZz9efocp1CKko1xJQq7iJXvZWjWGLzPxKQxU5qF14Cs6Di74Hbb5mwxzLSwRPEANHfwrN5jcZ",
+            "slot": "437599012",
+            "block_time": "2026-08-06T14:18:59.790Z",
+            "status": null,
+            "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+            "details": [
+                {
+                    "path": "$.schema_version",
+                    "type": "number",
+                    "value": "3"
+                },
+                {
+                    "path": "$.transferred_at_utc",
+                    "type": "string",
+                    "value": "2026-08-06T14:18:59.790Z"
+                },
+                {
+                    "path": "$.transferred_at_slot",
+                    "type": "string",
+                    "value": "437599012"
+                },
+                {
+                    "path": "$.transferred_after_authority_ceremony",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.program_id",
+                    "type": "string",
+                    "value": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz"
+                },
+                {
+                    "path": "$.programdata_address",
+                    "type": "string",
+                    "value": "BWgWFgZxxF2ndC9PgKS5Fa8c2Nv3PUS34mGbvuBw95Ln"
+                },
+                {
+                    "path": "$.previous_authority",
+                    "type": "string",
+                    "value": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d"
+                },
+                {
+                    "path": "$.final_authority",
+                    "type": "string",
+                    "value": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L"
+                },
+                {
+                    "path": "$.fee_payer",
+                    "type": "string",
+                    "value": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d"
+                },
+                {
+                    "path": "$.setup_authority",
+                    "type": "string",
+                    "value": "Govn5WGvmeW6g4cGHYVKq3Hd8H758C7Bv27D8dZ5a34d"
+                },
+                {
+                    "path": "$.source_revision",
+                    "type": "string",
+                    "value": "84a4669bca5e0071bab61e7fb3c7a3d8f84c2625"
+                },
+                {
+                    "path": "$.release_evidence_sha256",
+                    "type": "string",
+                    "value": "766e5d37025fa40b15869773e7716a90223b00b3732ca758827bb25a70ebb199"
+                },
+                {
+                    "path": "$.sbf_manifest_sha256",
+                    "type": "string",
+                    "value": "2cc52d366f9bf8ea3ab13d9785fb30d4ef96663e10da960a8c95d500b422a1ae"
+                },
+                {
+                    "path": "$.release_test_receipt_sha256",
+                    "type": "string",
+                    "value": "f81d5a87d7dc28eb5ec511796a9c49f036bc225c98edef8ca03ff1afb3fa9eef"
+                },
+                {
+                    "path": "$.release_control_sha256",
+                    "type": "string",
+                    "value": "9aba5c247d617341aed0fbeaf4fef1fc98237805104380ca33e7a4bdf0f1ff1c"
+                },
+                {
+                    "path": "$.bootstrap_plan_sha256",
+                    "type": "string",
+                    "value": "d063dbd4a4d1a5529afcc77474037fa43937bf125515418760b8e40982914800"
+                },
+                {
+                    "path": "$.activation_plan_sha256",
+                    "type": "string",
+                    "value": "88f1c9101f6b062be719dbe4342b9272aae60d7643d49a372c4765cc130306d4"
+                },
+                {
+                    "path": "$.activation_evidence_sha256",
+                    "type": "string",
+                    "value": "617f22971656047da3d3d974d79b511966e24f6257895ccc6c89e346f88a8a1f"
+                },
+                {
+                    "path": "$.authority_handoff_approval_sha256",
+                    "type": "string",
+                    "value": "43dc1a91d8935a2c3cb82a0ccdc5fa938591041827d95a04aedd2e38721c1f41"
+                },
+                {
+                    "path": "$.authority_handoff_approval_file_sha256",
+                    "type": "string",
+                    "value": "140308f4620df2c7656302478ad1d9c27da63d7a7e69885e12dcc93638e73337"
+                },
+                {
+                    "path": "$.programdata_handoff_approval_sha256",
+                    "type": "string",
+                    "value": "fc8ab5a854ec12e7dc31a924f0d000c3acf25c0c945f83422070e1ea02bab60d"
+                },
+                {
+                    "path": "$.programdata_handoff_approval_file_sha256",
+                    "type": "string",
+                    "value": "f3525a890bc71ee0d1cc81647f4287ea920df95a57dd1db19bb7b7ea29d837fd"
+                },
+                {
+                    "path": "$.governance_last_progress_sha256",
+                    "type": "string",
+                    "value": "315f6d675b6b1b10639c7cfd132fe269f45f0a276163439e64b09c63d7479a91"
+                },
+                {
+                    "path": "$.authority_ceremony_sha256",
+                    "type": "string",
+                    "value": "3d5b40b43cfef9415446fc9e28d5106f57a769aeecedfa1b400b061a578e7cbb"
+                }
+            ]
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/final-deployment-evidence.json",
+            "json_path": "$",
+            "label": "ProgramData authority transfer readback",
+            "signature": "2dZLs9TxoioKrBeZz9efocp1CKko1xJQq7iJXvZWjWGLzPxKQxU5qF14Cs6Di74Hbb5mwxzLSwRPEANHfwrN5jcZ",
+            "slot": "437599012",
+            "block_time": "2026-08-06T18:15:07.658Z",
+            "status": null,
+            "program_id": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz",
+            "details": [
+                {
+                    "path": "$.schema_version",
+                    "type": "number",
+                    "value": "2"
+                },
+                {
+                    "path": "$.verified_at",
+                    "type": "string",
+                    "value": "2026-08-06T18:15:07.658Z"
+                },
+                {
+                    "path": "$.verified_at_slot",
+                    "type": "string",
+                    "value": "437632594"
+                },
+                {
+                    "path": "$.program_id",
+                    "type": "string",
+                    "value": "ChnryP5RcZtMvP8vvVyPGUhwCg6uDJc53vCe3sxr11Sz"
+                },
+                {
+                    "path": "$.programdata_address",
+                    "type": "string",
+                    "value": "BWgWFgZxxF2ndC9PgKS5Fa8c2Nv3PUS34mGbvuBw95Ln"
+                },
+                {
+                    "path": "$.live_elf_sha256",
+                    "type": "string",
+                    "value": "74ab2723e0f02c5e23fa9a4f201f5f3e6db53874392a1212d7449c332193191f"
+                },
+                {
+                    "path": "$.live_upgrade_authority",
+                    "type": "string",
+                    "value": "934modVoNj5TUV69Ub3YXJAvGxWvpqRiHAydTadJxA2L"
+                },
+                {
+                    "path": "$.bootstrap_plan_sha256",
+                    "type": "string",
+                    "value": "d063dbd4a4d1a5529afcc77474037fa43937bf125515418760b8e40982914800"
+                },
+                {
+                    "path": "$.activation_plan_sha256",
+                    "type": "string",
+                    "value": "88f1c9101f6b062be719dbe4342b9272aae60d7643d49a372c4765cc130306d4"
+                },
+                {
+                    "path": "$.source_revision",
+                    "type": "string",
+                    "value": "84a4669bca5e0071bab61e7fb3c7a3d8f84c2625"
+                },
+                {
+                    "path": "$.release_evidence_sha256",
+                    "type": "string",
+                    "value": "766e5d37025fa40b15869773e7716a90223b00b3732ca758827bb25a70ebb199"
+                },
+                {
+                    "path": "$.sbf_manifest_sha256",
+                    "type": "string",
+                    "value": "2cc52d366f9bf8ea3ab13d9785fb30d4ef96663e10da960a8c95d500b422a1ae"
+                },
+                {
+                    "path": "$.release_test_receipt_sha256",
+                    "type": "string",
+                    "value": "f81d5a87d7dc28eb5ec511796a9c49f036bc225c98edef8ca03ff1afb3fa9eef"
+                },
+                {
+                    "path": "$.release_control_sha256",
+                    "type": "string",
+                    "value": "9aba5c247d617341aed0fbeaf4fef1fc98237805104380ca33e7a4bdf0f1ff1c"
+                },
+                {
+                    "path": "$.final_state_digest",
+                    "type": "string",
+                    "value": "f998dc9c3256029e4ec818df611026a22b42b1a6c38b49f3cbb6f7e30e7b2322"
+                },
+                {
+                    "path": "$.final_state_account_count",
+                    "type": "number",
+                    "value": "25"
+                },
+                {
+                    "path": "$.bootstrap_pmp_evidence_sha256",
+                    "type": "string",
+                    "value": "bf173fee1cd6ebd193fa82f2150b00be79a25926a336894526987fbdbf73cb94"
+                },
+                {
+                    "path": "$.final_pmp_evidence_sha256",
+                    "type": "string",
+                    "value": "90b36b28c5049cb433cf972f26915a0a31aac233100f783eae43f921f196db9e"
+                },
+                {
+                    "path": "$.inert_binary_deployment_approval_sha256",
+                    "type": "string",
+                    "value": "4f23fd8265cb116c6fec19c9ef1e23ee206599d8aeada4201898ac5018d57724"
+                },
+                {
+                    "path": "$.inert_binary_deployment_approval_file_sha256",
+                    "type": "string",
+                    "value": "b9e81a8d0bc93e2f5af9b4c83cbc7779cabc988c1f068eaab2685cd3770e83a3"
+                },
+                {
+                    "path": "$.inert_binary_deployment_evidence_sha256",
+                    "type": "string",
+                    "value": "68a0ca969f2228582437f281b9d1073a9be989ab7a47f0b6538c1c0bb7bc78c0"
+                },
+                {
+                    "path": "$.bootstrap_evidence_sha256",
+                    "type": "string",
+                    "value": "2f0a2454806b122eef0760f0b456cf0c8f67dbb8636a197ad8c9020dcf25a278"
+                },
+                {
+                    "path": "$.activation_preflight_evidence_sha256",
+                    "type": "string",
+                    "value": "32201e2a761f1b5b3364256b560049a426991e422d26af4e76e79c1114fa0786"
+                },
+                {
+                    "path": "$.activation_preparation_evidence_sha256",
+                    "type": "string",
+                    "value": "0adb71e4ab158014a4eb0544a82f10cb5a304453f1d9a0c68208a2280d7ed5d1"
+                }
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-preparation-evidence.json",
+            "json_path": "$.pending_changes[0]",
+            "label": "register USDC reserve destination",
+            "kind": "6",
+            "status": "CONSUMED",
+            "target": "FduzMqoKYVMNhjVhRSBkUbmjewub5PgCtX3SiUFgb9hg",
+            "authority": null,
+            "change_id": "35bcd6ac139bf86021d59abeaa46aa51922c9fedd46b54b8a4eb495fda843321",
+            "details": [
+                {
+                    "path": "$.pending_changes[0].description",
+                    "type": "string",
+                    "value": "register USDC reserve destination"
+                },
+                {
+                    "path": "$.pending_changes[0].address",
+                    "type": "string",
+                    "value": "52TpQFnzy6kBUyZTwbdLwGLhD7Mo7mpnN6XYXtT2WJW1"
+                },
+                {
+                    "path": "$.pending_changes[0].change_id",
+                    "type": "string",
+                    "value": "35bcd6ac139bf86021d59abeaa46aa51922c9fedd46b54b8a4eb495fda843321"
+                },
+                {
+                    "path": "$.pending_changes[0].change_kind",
+                    "type": "number",
+                    "value": "6"
+                },
+                {
+                    "path": "$.pending_changes[0].risk_class",
+                    "type": "number",
+                    "value": "4"
+                },
+                {
+                    "path": "$.pending_changes[0].target_account",
+                    "type": "string",
+                    "value": "FduzMqoKYVMNhjVhRSBkUbmjewub5PgCtX3SiUFgb9hg"
+                },
+                {
+                    "path": "$.pending_changes[0].old_value_hash",
+                    "type": "string",
+                    "value": "67fac504065cf258847ad103bd62def0f8ae9b51d953a943ea5db362f3a6aba8"
+                },
+                {
+                    "path": "$.pending_changes[0].new_value_hash",
+                    "type": "string",
+                    "value": "31867a818daddd52d32873cf5bdd513c464085e2faae5377da56f05032952abd"
+                },
+                {
+                    "path": "$.pending_changes[0].proposer_nonce",
+                    "type": "string",
+                    "value": "1001"
+                },
+                {
+                    "path": "$.pending_changes[0].executable_after_unix_timestamp",
+                    "type": "string",
+                    "value": "0"
+                },
+                {
+                    "path": "$.pending_changes[0].expires_at_unix_timestamp",
+                    "type": "string",
+                    "value": "0"
+                },
+                {
+                    "path": "$.pending_changes[0].status",
+                    "type": "string",
+                    "value": "CONSUMED"
+                }
+            ]
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-preparation-evidence.json",
+            "json_path": "$.pending_changes[1]",
+            "label": "grant canary permission to 4dppPdVdjVyoi4KrAvSeARDdPchWjW8cHJzCkxhkkuCP",
+            "kind": "5",
+            "status": "CONSUMED",
+            "target": "HLk2V2z3q2zwqYiCvZNT3tbw9zAj6Kty3p5JNJPSDux7",
+            "authority": null,
+            "change_id": "81437790d8b51cfb198a699ccc68d1a3d95ce0da3f411ac82f6ebffb0917119e",
+            "details": [
+                {
+                    "path": "$.pending_changes[1].description",
+                    "type": "string",
+                    "value": "grant canary permission to 4dppPdVdjVyoi4KrAvSeARDdPchWjW8cHJzCkxhkkuCP"
+                },
+                {
+                    "path": "$.pending_changes[1].address",
+                    "type": "string",
+                    "value": "Eb1AyYPAFeBWcZBKy4wTDtTZ83YbbZgvcWgvuMRG4f8f"
+                },
+                {
+                    "path": "$.pending_changes[1].change_id",
+                    "type": "string",
+                    "value": "81437790d8b51cfb198a699ccc68d1a3d95ce0da3f411ac82f6ebffb0917119e"
+                },
+                {
+                    "path": "$.pending_changes[1].change_kind",
+                    "type": "number",
+                    "value": "5"
+                },
+                {
+                    "path": "$.pending_changes[1].risk_class",
+                    "type": "number",
+                    "value": "2"
+                },
+                {
+                    "path": "$.pending_changes[1].target_account",
+                    "type": "string",
+                    "value": "HLk2V2z3q2zwqYiCvZNT3tbw9zAj6Kty3p5JNJPSDux7"
+                },
+                {
+                    "path": "$.pending_changes[1].old_value_hash",
+                    "type": "string",
+                    "value": "e9c98d4eaae6bca4019c8f004c7177e6f89bf934f0fcb8c9407bc09f8cf8be78"
+                },
+                {
+                    "path": "$.pending_changes[1].new_value_hash",
+                    "type": "string",
+                    "value": "de5cc7e28648cd87abe63ba88ab5146fd59d05d0277f2a397b279c69797f2d57"
+                },
+                {
+                    "path": "$.pending_changes[1].proposer_nonce",
+                    "type": "string",
+                    "value": "1002"
+                },
+                {
+                    "path": "$.pending_changes[1].executable_after_unix_timestamp",
+                    "type": "string",
+                    "value": "0"
+                },
+                {
+                    "path": "$.pending_changes[1].expires_at_unix_timestamp",
+                    "type": "string",
+                    "value": "0"
+                },
+                {
+                    "path": "$.pending_changes[1].status",
+                    "type": "string",
+                    "value": "CONSUMED"
+                }
+            ]
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-preparation-evidence.json",
+            "json_path": "$.pending_changes[2]",
+            "label": "activate USDC canary AssetConfig",
+            "kind": "17",
+            "status": "CONSUMED",
+            "target": "3r4BhwU96knb1sfuWYEqye9agWt8SzPu4UzXpL7WLfkJ",
+            "authority": null,
+            "change_id": "f0938014224c26253b3621dff55c5c500244ba9b487b41508e4889f0ea0b45c2",
+            "details": [
+                {
+                    "path": "$.pending_changes[2].description",
+                    "type": "string",
+                    "value": "activate USDC canary AssetConfig"
+                },
+                {
+                    "path": "$.pending_changes[2].address",
+                    "type": "string",
+                    "value": "5XdHssreHRC8wfuh4e9WTgcbSEWLtFDpPiPW64uLma3a"
+                },
+                {
+                    "path": "$.pending_changes[2].change_id",
+                    "type": "string",
+                    "value": "f0938014224c26253b3621dff55c5c500244ba9b487b41508e4889f0ea0b45c2"
+                },
+                {
+                    "path": "$.pending_changes[2].change_kind",
+                    "type": "number",
+                    "value": "17"
+                },
+                {
+                    "path": "$.pending_changes[2].risk_class",
+                    "type": "number",
+                    "value": "2"
+                },
+                {
+                    "path": "$.pending_changes[2].target_account",
+                    "type": "string",
+                    "value": "3r4BhwU96knb1sfuWYEqye9agWt8SzPu4UzXpL7WLfkJ"
+                },
+                {
+                    "path": "$.pending_changes[2].old_value_hash",
+                    "type": "string",
+                    "value": "542a10e7ad02f53b48ef8a9d33914f89f9ba373b67c34ce0b2a469f3454910c1"
+                },
+                {
+                    "path": "$.pending_changes[2].new_value_hash",
+                    "type": "string",
+                    "value": "dc6e1bc98b4fab98e8048cef176cebf69b62e866568520b78b37826774bb5b6b"
+                },
+                {
+                    "path": "$.pending_changes[2].proposer_nonce",
+                    "type": "string",
+                    "value": "1101"
+                },
+                {
+                    "path": "$.pending_changes[2].executable_after_unix_timestamp",
+                    "type": "string",
+                    "value": "0"
+                },
+                {
+                    "path": "$.pending_changes[2].expires_at_unix_timestamp",
+                    "type": "string",
+                    "value": "0"
+                },
+                {
+                    "path": "$.pending_changes[2].status",
+                    "type": "string",
+                    "value": "CONSUMED"
+                }
+            ]
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/mainnet-activation-evidence.json",
+            "json_path": "$.pending_changes[0]",
+            "label": "register USDC reserve destination",
+            "kind": null,
+            "status": "CONSUMED",
+            "target": "52TpQFnzy6kBUyZTwbdLwGLhD7Mo7mpnN6XYXtT2WJW1",
+            "authority": null,
+            "change_id": "35bcd6ac139bf86021d59abeaa46aa51922c9fedd46b54b8a4eb495fda843321",
+            "details": [
+                {
+                    "path": "$.pending_changes[0].address",
+                    "type": "string",
+                    "value": "52TpQFnzy6kBUyZTwbdLwGLhD7Mo7mpnN6XYXtT2WJW1"
+                },
+                {
+                    "path": "$.pending_changes[0].description",
+                    "type": "string",
+                    "value": "register USDC reserve destination"
+                },
+                {
+                    "path": "$.pending_changes[0].change_id",
+                    "type": "string",
+                    "value": "35bcd6ac139bf86021d59abeaa46aa51922c9fedd46b54b8a4eb495fda843321"
+                },
+                {
+                    "path": "$.pending_changes[0].status",
+                    "type": "string",
+                    "value": "CONSUMED"
+                }
+            ]
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/mainnet-activation-evidence.json",
+            "json_path": "$.pending_changes[1]",
+            "label": "grant canary permission to 4dppPdVdjVyoi4KrAvSeARDdPchWjW8cHJzCkxhkkuCP",
+            "kind": null,
+            "status": "CONSUMED",
+            "target": "Eb1AyYPAFeBWcZBKy4wTDtTZ83YbbZgvcWgvuMRG4f8f",
+            "authority": null,
+            "change_id": "81437790d8b51cfb198a699ccc68d1a3d95ce0da3f411ac82f6ebffb0917119e",
+            "details": [
+                {
+                    "path": "$.pending_changes[1].address",
+                    "type": "string",
+                    "value": "Eb1AyYPAFeBWcZBKy4wTDtTZ83YbbZgvcWgvuMRG4f8f"
+                },
+                {
+                    "path": "$.pending_changes[1].description",
+                    "type": "string",
+                    "value": "grant canary permission to 4dppPdVdjVyoi4KrAvSeARDdPchWjW8cHJzCkxhkkuCP"
+                },
+                {
+                    "path": "$.pending_changes[1].change_id",
+                    "type": "string",
+                    "value": "81437790d8b51cfb198a699ccc68d1a3d95ce0da3f411ac82f6ebffb0917119e"
+                },
+                {
+                    "path": "$.pending_changes[1].status",
+                    "type": "string",
+                    "value": "CONSUMED"
+                }
+            ]
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/mainnet-activation-evidence.json",
+            "json_path": "$.pending_changes[2]",
+            "label": "activate USDC canary AssetConfig",
+            "kind": null,
+            "status": "CONSUMED",
+            "target": "5XdHssreHRC8wfuh4e9WTgcbSEWLtFDpPiPW64uLma3a",
+            "authority": null,
+            "change_id": "f0938014224c26253b3621dff55c5c500244ba9b487b41508e4889f0ea0b45c2",
+            "details": [
+                {
+                    "path": "$.pending_changes[2].address",
+                    "type": "string",
+                    "value": "5XdHssreHRC8wfuh4e9WTgcbSEWLtFDpPiPW64uLma3a"
+                },
+                {
+                    "path": "$.pending_changes[2].description",
+                    "type": "string",
+                    "value": "activate USDC canary AssetConfig"
+                },
+                {
+                    "path": "$.pending_changes[2].change_id",
+                    "type": "string",
+                    "value": "f0938014224c26253b3621dff55c5c500244ba9b487b41508e4889f0ea0b45c2"
+                },
+                {
+                    "path": "$.pending_changes[2].status",
+                    "type": "string",
+                    "value": "CONSUMED"
+                }
+            ]
+        }
+    ],
+    "receipts": [
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/deployment-batch-preparation.json",
+            "artifact_type": "deployment-batch-preparation",
+            "stage": "preflight",
+            "schema_name": "deployment-release-batch-preparation",
+            "schema_version": "1",
+            "timestamp": null,
+            "outcomes": [
+                {
+                    "path": "$.network_writes_performed",
+                    "type": "boolean",
+                    "value": "false"
+                }
+            ],
+            "sha256": "d8bfcd5df9ef92779199f19b019b770b1a427651abf1cf7e8cbed46ece531121"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/release-test-receipt.json",
+            "artifact_type": "release-test-receipt",
+            "stage": "release",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:12:11.439Z",
+            "outcomes": [],
+            "sha256": "f81d5a87d7dc28eb5ec511796a9c49f036bc225c98edef8ca03ff1afb3fa9eef"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/release/release-evidence.json",
+            "artifact_type": "release-evidence",
+            "stage": "release",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:12:22.620Z",
+            "outcomes": [],
+            "sha256": "766e5d37025fa40b15869773e7716a90223b00b3732ca758827bb25a70ebb199"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/assurance/formal-verification-evidence.json",
+            "artifact_type": "formal-verification-evidence",
+            "stage": "assurance",
+            "schema_name": null,
+            "schema_version": "2",
+            "timestamp": "2026-07-30T17:11:46.887Z",
+            "outcomes": [],
+            "sha256": "718cc7fdb042b59867b8e9cf6eefad12ff18dac4ec4d6a7f56704aa9efb61a83"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/assurance/qed-readiness.json",
+            "artifact_type": "formal-readiness-receipt",
+            "stage": "assurance",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:11:46.782Z",
+            "outcomes": [
+                {
+                    "path": "$.raw_exit_status",
+                    "type": "number",
+                    "value": "2"
+                }
+            ],
+            "sha256": "0162e2f9bdb6217b9de030c4e79f3e5442c461ba6d6d85b037a735cd0d1d6232"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/assurance/release-readiness.json",
+            "artifact_type": "release-readiness",
+            "stage": "assurance",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-29T00:00:00.000Z",
+            "outcomes": [
+                {
+                    "path": "$.runtime_readiness",
+                    "type": "string",
+                    "value": "derived_from_checksum_verified_mainnet_evidence"
+                }
+            ],
+            "sha256": "53d5386fa436b03ca7e1801b797e4b70333778b862edd6279a963d3d8b63642d"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/preflight-evidence.json",
+            "artifact_type": "mainnet-preflight-evidence",
+            "stage": "preflight",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": "2026-07-30T17:20:02.639Z",
+            "outcomes": [
+                {
+                    "path": "$.collateral_inventory_verified",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.network_writes_performed",
+                    "type": "boolean",
+                    "value": "false"
+                }
+            ],
+            "sha256": "77d73dd5be79b0ae8683f0e0c2243b3fb2ee8b412f06c3369ad9671f3c040ae6"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/inert-binary-deployment-approval.json",
+            "artifact_type": "inert-binary-deployment-approval",
+            "stage": "deployment-plan",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "INERT_BINARY_DEPLOYMENT"
+                },
+                {
+                    "path": "$.approved",
+                    "type": "boolean",
+                    "value": "true"
+                }
+            ],
+            "sha256": "b9e81a8d0bc93e2f5af9b4c83cbc7779cabc988c1f068eaab2685cd3770e83a3"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/inert-binary-deployment-evidence.json",
+            "artifact_type": "inert-binary-deployment-evidence",
+            "stage": "inert-deployment",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:23:51.338Z",
+            "outcomes": [],
+            "sha256": "68a0ca969f2228582437f281b9d1073a9be989ab7a47f0b6538c1c0bb7bc78c0"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/pmp-inert-deployment-evidence.json",
+            "artifact_type": "inert-program-metadata-evidence",
+            "stage": "inert-deployment",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:23:41.750Z",
+            "outcomes": [],
+            "sha256": "7a5d8ed930f86cfa5348def43f303ccde4fbef8bad1d06f0d9e6fcdf4874dc66"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/ceremony-lookup-table.json",
+            "artifact_type": "ceremony-lookup-table-manifest",
+            "stage": "inert-deployment",
+            "schema_name": null,
+            "schema_version": "2",
+            "timestamp": null,
+            "outcomes": [],
+            "sha256": "bcc9edd8fa3323b685a1b9acbc6ba5b6e36db9418497c7769a07dfdfb69ede48"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/ceremony-lookup-table-journal.json",
+            "artifact_type": "ceremony-lookup-table-journal",
+            "stage": "inert-deployment",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-28T02:18:04.634Z",
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "COMPLETE"
+                }
+            ],
+            "sha256": "f96cdd6b5cda3e79db35cebd5e3627869bb74f50167080c06a076ee68b11ab28"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/pmp-evidence.json",
+            "artifact_type": "program-metadata-evidence",
+            "stage": "bootstrap",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-28T02:27:48.675Z",
+            "outcomes": [],
+            "sha256": "bf173fee1cd6ebd193fa82f2150b00be79a25926a336894526987fbdbf73cb94"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/bootstrap-evidence.json",
+            "artifact_type": "bootstrap-evidence",
+            "stage": "bootstrap",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-28T02:27:54.706Z",
+            "outcomes": [
+                {
+                    "path": "$.asset_posture",
+                    "type": "string",
+                    "value": "REGISTERED_WIND_DOWN"
+                }
+            ],
+            "sha256": "2f0a2454806b122eef0760f0b456cf0c8f67dbb8636a197ad8c9020dcf25a278"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-preflight-evidence.json",
+            "artifact_type": "activation-preflight-evidence",
+            "stage": "activation",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-28T02:32:12.556Z",
+            "outcomes": [
+                {
+                    "path": "$.current_authority_posture",
+                    "type": "string",
+                    "value": "SETUP_AUTHORITY_CONTROLS_ALL_CHANCERY_ROLES"
+                },
+                {
+                    "path": "$.monitoring_and_reconciliation_ready",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.network_writes_performed",
+                    "type": "boolean",
+                    "value": "false"
+                }
+            ],
+            "sha256": "32201e2a761f1b5b3364256b560049a426991e422d26af4e76e79c1114fa0786"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-approval.json",
+            "artifact_type": "activation-gate-approval",
+            "stage": "activation",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "ACTIVATION"
+                },
+                {
+                    "path": "$.approved",
+                    "type": "boolean",
+                    "value": "true"
+                }
+            ],
+            "sha256": "9c21bbd0f1b493d461c4f16cc965931e99d22bed241a7c9edbde5b4876d5c0dc"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/activation-preparation-evidence.json",
+            "artifact_type": "activation-preparation-evidence",
+            "stage": "activation",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T17:59:14.357Z",
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "POLICIES_AND_ACTIVATION_CHANGES_APPLIED"
+                }
+            ],
+            "sha256": "0adb71e4ab158014a4eb0544a82f10cb5a304453f1d9a0c68208a2280d7ed5d1"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-approval.json",
+            "artifact_type": "canary-gate-approval",
+            "stage": "canary",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "CANARY"
+                },
+                {
+                    "path": "$.approved",
+                    "type": "boolean",
+                    "value": "true"
+                }
+            ],
+            "sha256": "8a181a40b2ee136ce1fc6459e61f07bd15b798f3c9b8aa30d9ebcf8772aa1fd9"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-transaction-journal.json",
+            "artifact_type": "canary-transaction-journal",
+            "stage": "canary",
+            "schema_name": null,
+            "schema_version": "4",
+            "timestamp": "2026-07-30T18:07:31.003Z",
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "COMPLETE"
+                }
+            ],
+            "sha256": "52a03ada2bfab05068496979b487c34bcd639bef685c12f17eecc9abfc43c276"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-execution-evidence.json",
+            "artifact_type": "canary-execution-evidence",
+            "stage": "canary",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": "2026-07-30T18:07:34.006Z",
+            "outcomes": [
+                {
+                    "path": "$.performed",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.reconciliation",
+                    "type": "string",
+                    "value": "CHAIN_DERIVED_EXACT_ROUND_TRIP_VERIFIED"
+                }
+            ],
+            "sha256": "45e6d52185bbf62b70e7e9864304a48baa4b905283e4a8b1e21229603a822c49"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/canary-independent-verification-evidence.json",
+            "artifact_type": "canary-independent-verification-evidence",
+            "stage": "canary",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": "2026-07-30T18:16:29.998Z",
+            "outcomes": [
+                {
+                    "path": "$.performed",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.reconciliation",
+                    "type": "string",
+                    "value": "CHAIN_DERIVED_EXACT_ROUND_TRIP_VERIFIED"
+                }
+            ],
+            "sha256": "2df826f575d321f809d4becfb3f75391faecd40c9a66642861136abd5ca546dc"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/mainnet-activation-evidence.json",
+            "artifact_type": "activation-verification-evidence",
+            "stage": "activation",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-07-30T18:16:36.313Z",
+            "outcomes": [
+                {
+                    "path": "$.current_authority_posture",
+                    "type": "string",
+                    "value": "SETUP_AUTHORITY_CONTROLS_ALL_CHANCERY_ROLES"
+                },
+                {
+                    "path": "$.monitoring_and_reconciliation_ready",
+                    "type": "boolean",
+                    "value": "true"
+                },
+                {
+                    "path": "$.reserve_outflow_posture",
+                    "type": "string",
+                    "value": "DISABLED_CANARY"
+                },
+                {
+                    "path": "$.asset_posture",
+                    "type": "string",
+                    "value": "CANARY_ACTIVE"
+                }
+            ],
+            "sha256": "617f22971656047da3d3d974d79b511966e24f6257895ccc6c89e346f88a8a1f"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/authority-handoff-approval.json",
+            "artifact_type": "authority-handoff-approval",
+            "stage": "authority-handoff",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "outcomes": [
+                {
+                    "path": "$.approved",
+                    "type": "boolean",
+                    "value": "true"
+                }
+            ],
+            "sha256": "140308f4620df2c7656302478ad1d9c27da63d7a7e69885e12dcc93638e73337"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/authority-ceremony-progress.json",
+            "artifact_type": "authority-ceremony-progress",
+            "stage": "authority-handoff",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-08-06T14:03:34.876Z",
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "NON_GOVERNANCE_FINAL_GOVERNANCE_PENDING"
+                }
+            ],
+            "sha256": "315f6d675b6b1b10639c7cfd132fe269f45f0a276163439e64b09c63d7479a91"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/authority-ceremony.json",
+            "artifact_type": "authority-ceremony-evidence",
+            "stage": "authority-handoff",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": "2026-08-06T14:10:53.446Z",
+            "outcomes": [],
+            "sha256": "3d5b40b43cfef9415446fc9e28d5106f57a769aeecedfa1b400b061a578e7cbb"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/programdata-handoff-approval.json",
+            "artifact_type": "programdata-handoff-approval",
+            "stage": "authority-handoff",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": null,
+            "outcomes": [
+                {
+                    "path": "$.stage",
+                    "type": "string",
+                    "value": "PROGRAMDATA_HANDOFF"
+                },
+                {
+                    "path": "$.approved",
+                    "type": "boolean",
+                    "value": "true"
+                }
+            ],
+            "sha256": "f3525a890bc71ee0d1cc81647f4287ea920df95a57dd1db19bb7b7ea29d837fd"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/program-upgrade-authority-control-proof.json",
+            "artifact_type": "programdata-control-proof",
+            "stage": "authority-handoff",
+            "schema_name": null,
+            "schema_version": "2",
+            "timestamp": null,
+            "outcomes": [],
+            "sha256": "2922f55a121128c5709fd1ccc1bc2a07dd90a0b5b1d41264ca836627d5af0012"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/program-upgrade-authority.json",
+            "artifact_type": "programdata-authority-evidence",
+            "stage": "authority-handoff",
+            "schema_name": null,
+            "schema_version": "3",
+            "timestamp": null,
+            "outcomes": [],
+            "sha256": "ea43737e2892c3b82d4762d5e651bedc49a563db4fd8ffc3d36942202cfbf517"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/pmp-final-evidence.json",
+            "artifact_type": "final-program-metadata-evidence",
+            "stage": "final-verification",
+            "schema_name": null,
+            "schema_version": "1",
+            "timestamp": "2026-08-06T18:13:10.149Z",
+            "outcomes": [],
+            "sha256": "90b36b28c5049cb433cf972f26915a0a31aac233100f783eae43f921f196db9e"
+        },
+        {
+            "artifact_path": "records/DEP-00001-chancery-mainnet-initial-deployment/payload/deployment/final-deployment-evidence.json",
+            "artifact_type": "final-deployment-evidence",
+            "stage": "final-verification",
+            "schema_name": null,
+            "schema_version": "2",
+            "timestamp": "2026-08-06T18:15:07.658Z",
+            "outcomes": [
+                {
+                    "path": "$.reserve_outflow_posture",
+                    "type": "string",
+                    "value": "DISABLED_CANARY"
+                },
+                {
+                    "path": "$.asset_posture",
+                    "type": "string",
+                    "value": "CANARY_ACTIVE"
+                },
+                {
+                    "path": "$.production_runtime_readiness",
+                    "type": "string",
+                    "value": "EVIDENCED"
+                }
+            ],
+            "sha256": "6fcccd19da2d763375152401f8b4d817558d567be3d64d64fc2448bfbe31891d"
+        }
+    ],
+    "omitted_optional_artifacts": []
+}
